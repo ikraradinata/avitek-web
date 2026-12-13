@@ -683,6 +683,8 @@
     "pending": "Profil penasihat menyusul setelah data dan persetujuan lengkap."
   },
   "programs": {
+    "metaTitle": "Program — AVITEK KUKM",
+    "metaDescription": "Program AVITEK KUKM yang sudah terlaksana dan yang direncanakan, termasuk pelatihan smart factory untuk empat level peserta.",
     "kicker": "Program",
     "title": "Dari peluncuran ke pelaksanaan",
     "intro": "Apa yang sudah dikerjakan AVITEK dan apa yang sedang direncanakan.",
@@ -757,7 +759,8 @@
         "title": "Operator dan teknisi",
         "text": "Pelaksana yang mengoperasikan dan merawat sistem sehari-hari."
       }
-    ]
+    ],
+    "cta": "Daftar minat pelatihan"
   },
   "launchRecap": {
     "kicker": "Peluncuran",

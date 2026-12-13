@@ -4,7 +4,6 @@ import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
 import { MobileMenu } from "@/components/layout/MobileMenu";
 import { NavDropdown } from "@/components/layout/NavDropdown";
 import { Link } from "@/i18n/navigation";
-import { SHOW_PROPOSED } from "@/lib/flags";
 
 const MENU_ITEM =
   "block w-full cursor-pointer rounded-lg px-3.5 py-2.5 text-left md:px-2 lg:px-3 text-[.95rem] font-semibold text-navy no-underline hover:bg-mist md:w-auto";
@@ -54,13 +53,22 @@ export function SiteHeader() {
               </Link>
             </NavDropdown>
           </li>
-          {SHOW_PROPOSED && (
-            <li>
-              <Link href={{ pathname: "/", hash: "program" }} className={MENU_ITEM}>
-                {t("program")}
+          <li>
+            <NavDropdown label={t("program")} buttonClassName={MENU_ITEM}>
+              <Link href="/program" className={DROPDOWN_LINK}>
+                <span>{t("programs")}</span>
+                <small className="block text-[.8rem] text-slate-muted">
+                  {t("programsSub")}
+                </small>
               </Link>
-            </li>
-          )}
+              <Link href={{ pathname: "/program", hash: "pelatihan" }} className={DROPDOWN_LINK}>
+                <span>{t("training")}</span>
+                <small className="block text-[.8rem] text-slate-muted">
+                  {t("trainingSub")}
+                </small>
+              </Link>
+            </NavDropdown>
+          </li>
           <li>
             <Link href={{ pathname: "/", hash: "kemitraan" }} className={MENU_ITEM}>
               {t("partnership")}
@@ -81,11 +89,6 @@ export function SiteHeader() {
                 </small>
               </Link>
             </NavDropdown>
-          </li>
-          <li>
-            <Link href={{ pathname: "/", hash: "acara" }} className={MENU_ITEM}>
-              {t("events")}
-            </Link>
           </li>
           <li>
             <Link

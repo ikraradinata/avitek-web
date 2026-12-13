@@ -683,6 +683,8 @@
     "pending": "Advisor profiles will follow once details and consent are complete."
   },
   "programs": {
+    "metaTitle": "Programs — AVITEK KUKM",
+    "metaDescription": "AVITEK KUKM's completed and planned programs, including smart factory training for four participant levels.",
     "kicker": "Programs",
     "title": "From launch to delivery",
     "intro": "What AVITEK has done so far, and what is planned next.",
@@ -757,7 +759,8 @@
         "title": "Operators and technicians",
         "text": "Staff who run and maintain the systems day to day."
       }
-    ]
+    ],
+    "cta": "Register training interest"
   },
   "launchRecap": {
     "kicker": "Launch",

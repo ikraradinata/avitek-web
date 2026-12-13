@@ -23,10 +23,9 @@ export const CONTACT_EMAIL = "asosiasi.avitek@gmail.com";
 export const FOOTER_MENU = [
   { labelKey: "homeLink", href: { pathname: "/", hash: "top" } },
   { labelKey: "about", href: { pathname: "/tentang" } },
-  { labelKey: "program", href: { pathname: "/", hash: "program" } },
+  { labelKey: "program", href: { pathname: "/program" } },
   { labelKey: "partnership", href: { pathname: "/", hash: "kemitraan" } },
   { labelKey: "insights", href: { pathname: "/", hash: "penerima" } },
-  { labelKey: "events", href: { pathname: "/", hash: "acara" } },
 ] as const;
 
 // Tujuan kolom Lainnya, urutannya sama dengan footer.moreLinks.
