@@ -60,6 +60,29 @@ Tenggat keras: **tayang sebelum Selasa, 3 November 2026, pukul 09.00 WIB.**
 - [ ] **T-28** Pendiri ke-5 sampai ke-19, bertahap sesuai data dan izin (lembar isian `docs/09-DATA-PENDIRI.md`, kartu penanda sudah ada)
 - [ ] **T-29** Halaman Tata kelola (struktur pengurus, dokumen resmi)
 
+## M7–M10 — Pembaruan v0.5: konten resmi pengurus
+Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di dokumen paket (bentrok dengan M6).
+
+### M7 — Persiapan
+- [x] **T-37** Salin paket v0.5 ke repo, tempel blok CLAUDE.md, buat branch `feat/v0.5-konten-resmi` (paket T-25)
+- [x] **T-38** Audit repo tanpa mengubah kode → `docs/AUDIT-v0.5.md` (paket T-26)
+- [ ] **T-39** Gabungkan `messages-patch` ke `messages/*.json`, lalu cek paritas (paket T-27)
+
+### M8 — Konten resmi
+- [ ] **T-40** `/tentang`: Tujuan, Fungsi, Anggota awal, Status legal (paket T-28)
+- [ ] **T-41** `/tentang/pendiri`: angka pendiri, bagian Penasihat Kehormatan Internasional (paket T-29)
+- [ ] **T-42** Halaman baru `/program` (`/en/programs`) dan menu Program (paket T-30)
+- [ ] **T-43** Beranda: 4 Fungsi, ringkasan program, ringkasan pelatihan (paket T-31)
+- [ ] **T-44** Beranda: Rekap peluncuran, koreksi linimasa Nov 2026 (paket T-32)
+
+### M9 — Formulir pelatihan (opsional)
+- [ ] **T-45** Jalur formulir "Minat pelatihan": Zod, Server Action, UI, kolom Google Sheet, `Code.gs` (paket T-33)
+
+### M10 — Rilis
+- [ ] **T-46** SEO: metadata `/program`, sitemap, hreflang, `meta.description` (paket T-34)
+- [ ] **T-47** Bersihkan kunci messages lama yang tidak terpakai (paket T-35)
+- [ ] **T-48** QA dan deploy preview (paket T-36)
+
 ## Catatan risiko jadwal
 - Jika peninjau EN belum selesai pada Senin sore, **tayangkan dengan EN draf**. Draf sudah disusun hati-hati dan lebih baik daripada tidak ada halaman EN saat delegasi Korea hadir. Perbaiki setelah acara.
 - Jika M3 tidak selesai Senin siang, tayangkan dulu dengan formulir sementara Google Form (ID dan EN).

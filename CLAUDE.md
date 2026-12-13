@@ -63,3 +63,35 @@ node scripts/check-i18n.mjs    # cek paritas kunci ID/EN
 - Data formulir: Google Sheet di akun `asosiasi.avitek@gmail.com`, lewat Apps Script (menggantikan Supabase). Notifikasi email dan batas kiriman ada di skrip yang sama.
 - Flag `SHOW_PROPOSED` hanya menyembunyikan Program dan Lima Langkah (opsi B). Konten Usulan lain harus disetujui pengurus sebelum tayang.
 - Terjemahan EN masih draf Claude dan **menunggu peninjau** (T-22)
+
+## Pembaruan v0.5 (13 Des 2026)
+
+**Konteks:** Pengurus memberi dokumen resmi *Penjelasan Singkat AVITEK KUKM* (tujuan, fungsi, anggota awal, program). Konten yang dulu berstatus Usulan sekarang **diganti konten resmi**. Peluncuran 3 Nov 2026 **sudah berlangsung**, jadi situs tidak lagi berada dalam mode "menjelang acara".
+
+**Dokumen v0.5 (baca sesuai kebutuhan):**
+- `docs/00-RINGKASAN-PEMBARUAN-v0.5.md`: apa yang berubah dan kenapa
+- `docs/01-PRD-ADDENDUM-v0.5.md`: F-18 s/d F-27, arsitektur informasi baru
+- `docs/02-CONTENT-v0.5.md`: teks baru ID ↔ EN, status, dan koreksi konten live
+- `docs/05-TASKS-v0.5.md`: rincian task; di repo bernomor **T-37 s/d T-48** (lihat `docs/05-TASKS.md`)
+- `docs/AUDIT-v0.5.md`: hasil audit repo terhadap rencana v0.5
+- `messages-patch/*.json` + `scripts/merge-messages.mjs`: teks baru dan alat penggabungnya
+
+**Fakta yang dikunci (jangan diubah tanpa instruksi pemilik):**
+- Anggota awal: **15 pendiri**, **4 Penasihat Kehormatan Internasional** (WN Korea Selatan), **10 koperasi** dan **20 UKM** penerima manfaat (total 30)
+- Status legal: akta notaris **dalam penyelesaian**. Jangan menulis "resmi berbadan hukum" atau "terdaftar di Kemenkumham".
+- Peluncuran: 3 Nov 2026 bersama Menteri Koperasi Ferry Juliantono; MoU dengan INNOBIZ Association
+- Semua butir "Rencana program" adalah rencana. Jangan memberi tanggal, kata "segera", atau menyiratkan sudah berjalan.
+- `FOUNDER_TOTAL` baru diubah dari 19 ke 15 setelah pengurus mengonfirmasi bahwa 4 profil yang tampil termasuk dalam 15.
+
+**Larangan konten tambahan:**
+- Jangan menulis klaim "Korea penghasil sapi terbesar ke-5" (tidak akurat).
+- Jangan menulis "sertifikat inovasi sebagai agunan kredit"; pakai rumusan "kajian … mendukung akses pembiayaan".
+- Jangan menulis contoh barter business matching (baterai/ikan).
+- Jangan menambah nama penasihat, pendiri, atau penerima manfaat yang tidak ada di `src/config/founders.ts` atau messages.
+- Teks berlabel **Rumusan web** di 02-CONTENT perlu dicek pengurus sebelum digabung ke `main`.
+
+**Teknis:**
+- Route baru: `/[locale]/program` (EN: `/programs`)
+- Data orang: `src/config/founders.ts` (diperluas dengan `group: 'founder' | 'advisor'` dan `consent`), render hanya `consent: true`
+- Formulir tetap lewat Google Sheet + Apps Script. Jalur `pelatihan` = tambah nilai di `JOIN_PATHS`, Zod, Server Action, kolom Sheet, dan `Code.gs`. **Tidak ada Supabase atau migrasi SQL.**
+- Hapus kunci messages lama hanya di T-47, setelah pemilik menyetujui daftarnya
