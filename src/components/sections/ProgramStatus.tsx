@@ -4,7 +4,7 @@ type DoneItem = { title: string; text: string };
 type PlannedGroup = { title: string; items: string[] };
 
 // Penanda selesai: lingkaran teal penuh dengan centang
-function DoneMark() {
+export function DoneMark() {
   return (
     <span
       aria-hidden="true"
@@ -18,7 +18,7 @@ function DoneMark() {
 }
 
 // Penanda rencana: lingkaran garis putus-putus tanpa isi, sengaja berbeda dari selesai
-function PlannedMark() {
+export function PlannedMark() {
   return (
     <span
       aria-hidden="true"
