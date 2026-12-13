@@ -88,7 +88,7 @@ node scripts/check-i18n.mjs    # cek paritas kunci ID/EN
 - Jangan menulis "sertifikat inovasi sebagai agunan kredit"; pakai rumusan "kajian … mendukung akses pembiayaan".
 - Jangan menulis contoh barter business matching (baterai/ikan).
 - Jangan menambah nama penasihat, pendiri, atau penerima manfaat yang tidak ada di `src/config/founders.ts` atau messages.
-- Teks berlabel **Rumusan web** di 02-CONTENT perlu dicek pengurus sebelum digabung ke `main`.
+- Teks berlabel **Rumusan web** di 02-CONTENT-v0.5 dan perubahan Kebijakan Privasi untuk minat pelatihan **disetujui pengurus** (13 Des 2026). Teks EN tetap draf sampai T-22.
 
 **Teknis:**
 - Route baru: `/[locale]/program` (EN: `/programs`)

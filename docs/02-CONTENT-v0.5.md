@@ -1,5 +1,7 @@
 # Konten Pembaruan v0.5 — Website AVITEK KUKM (ID/EN)
 
+
+> **Status 13 Des 2026:** semua teks berlabel **Rumusan web** di dokumen ini, beserta perubahan Kebijakan Privasi untuk minat pelatihan, **sudah disetujui pengurus**. Teks EN tetap berstatus draf sampai ditinjau penutur fasih (T-22).
 Versi baca dari `messages-patch/id.json` dan `messages-patch/en.json`. Ketiganya dibangun dari sumber yang sama, jadi isinya sinkron.
 
 **Sumber utama:** **[P1]** dokumen *Penjelasan Singkat Asosiasi Inovasi Teknologi Koperasi dan UKM (AVITEK KUKM)* dari pengurus (diterima 13 Des 2026).

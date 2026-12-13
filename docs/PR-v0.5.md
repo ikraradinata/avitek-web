@@ -48,8 +48,8 @@ Dari dokumen pengurus, tiga hal berikut tidak dimasukkan ke situs:
 ## Wajib sebelum merge
 
 - [x] **Apps Script diperbarui** di akun asosiasi, mengikuti `docs/07-GOOGLE-SHEET-SETUP.md` bagian "Pembaruan v0.5". Tanpa ini, kiriman jalur pelatihan akan ditolak. Jalur lain tetap berjalan.
-- [ ] **Teks berlabel "Rumusan web"** di `docs/02-CONTENT-v0.5.md` sudah dicek pengurus. Teks ini berupa judul, pengantar, label peran fungsi, dan deskripsi level pelatihan.
-- [ ] **Perubahan Kebijakan Privasi** sudah diketahui pengurus
+- [x] **Teks berlabel "Rumusan web"** di `docs/02-CONTENT-v0.5.md` sudah dicek pengurus. Teks ini berupa judul, pengantar, label peran fungsi, dan deskripsi level pelatihan. Disetujui semua pada 13 Des 2026.
+- [x] **Perubahan Kebijakan Privasi** sudah diketahui pengurus. Disetujui pada 13 Des 2026.
 - [x] Uji satu kiriman nyata untuk setiap jalur (keanggotaan, kemitraan, pelatihan), lalu hapus baris ujinya dari Sheet. Ketiganya berhasil pada 13 Des 2026 dengan Apps Script Version 4; baris uji bernama "Uji Coba AVITEK - …".
 
 Terjemahan EN masih berupa draf dan menunggu peninjau (T-22), sama seperti versi sebelumnya.
