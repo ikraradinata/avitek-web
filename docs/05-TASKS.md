@@ -66,7 +66,7 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 ### M7 — Persiapan
 - [x] **T-37** Salin paket v0.5 ke repo, tempel blok CLAUDE.md, buat branch `feat/v0.5-konten-resmi` (paket T-25)
 - [x] **T-38** Audit repo tanpa mengubah kode → `docs/AUDIT-v0.5.md` (paket T-26)
-- [ ] **T-39** Gabungkan `messages-patch` ke `messages/*.json`, lalu cek paritas (paket T-27)
+- [x] **T-39** Gabungkan `messages-patch` ke `messages/*.json`, lalu cek paritas (paket T-27)
 
 ### M8 — Konten resmi
 - [ ] **T-40** `/tentang`: Tujuan, Fungsi, Anggota awal, Status legal (paket T-28)
