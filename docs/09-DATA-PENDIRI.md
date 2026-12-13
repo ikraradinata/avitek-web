@@ -1,6 +1,6 @@
 # Data Pendiri AVITEK KUKM
 
-Lembar isian untuk menambah kartu pendiri di halaman `/id/tentang/pendiri` dan `/en/about/founders`. Total pendiri: **19**. Nomor 1–4 sudah tayang.
+Lembar isian untuk menambah kartu pendiri di halaman `/id/tentang/pendiri` dan `/en/about/founders`. Total pendiri: **15** (Penjelasan Singkat AVITEK KUKM, dikonfirmasi pemilik 13 Des 2026). Nomor 1–4 sudah tayang.
 
 Satu baris = satu kartu. Setelah baris terisi dan izinnya ada, minta Claude Code memasukkannya ke `src/config/founders.ts` dan kedua file messages. Kartu penanda "pendiri lainnya" otomatis berkurang.
 
@@ -35,7 +35,3 @@ Data nomor 1–4 bersumber dari poster peluncuran 3 November 2026. Izin di sini 
 | 13 | | | | | | | | ☐ |
 | 14 | | | | | | | | ☐ |
 | 15 | | | | | | | | ☐ |
-| 16 | | | | | | | | ☐ |
-| 17 | | | | | | | | ☐ |
-| 18 | | | | | | | | ☐ |
-| 19 | | | | | | | | ☐ |

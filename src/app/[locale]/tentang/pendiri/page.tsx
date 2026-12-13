@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { AdvisorsSection } from "@/components/sections/AdvisorsSection";
 import { FoundersGrid } from "@/components/sections/FoundersGrid";
 import { PageHeader } from "@/components/ui/page-header";
 import { pageMetadata } from "@/lib/seo";
@@ -33,6 +34,7 @@ export default async function FoundersPage({ params: { locale } }: PageProps) {
           </p>
         </div>
       </section>
+      <AdvisorsSection />
     </main>
   );
 }

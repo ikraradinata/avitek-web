@@ -81,7 +81,7 @@ node scripts/check-i18n.mjs    # cek paritas kunci ID/EN
 - Status legal: akta notaris **dalam penyelesaian**. Jangan menulis "resmi berbadan hukum" atau "terdaftar di Kemenkumham".
 - Peluncuran: 3 Nov 2026 bersama Menteri Koperasi Ferry Juliantono; MoU dengan INNOBIZ Association
 - Semua butir "Rencana program" adalah rencana. Jangan memberi tanggal, kata "segera", atau menyiratkan sudah berjalan.
-- `FOUNDER_TOTAL` baru diubah dari 19 ke 15 setelah pengurus mengonfirmasi bahwa 4 profil yang tampil termasuk dalam 15.
+- `FOUNDER_TOTAL = 15` (dikonfirmasi pemilik 13 Des 2026; 4 profil yang tampil termasuk di dalamnya).
 
 **Larangan konten tambahan:**
 - Jangan menulis klaim "Korea penghasil sapi terbesar ke-5" (tidak akurat).
