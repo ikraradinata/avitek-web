@@ -215,6 +215,8 @@ Nama dan gelar pendiri ada di `src/config/founders.ts` (nama diri, tidak diterje
 
 ## 7. Program strategis
 
+> **Dihapus di v0.5 (13 Des 2026, T-47).** Bagian ini diganti konten resmi pengurus (lihat `docs/02-CONTENT-v0.5.md`). Kuncinya sudah tidak ada di messages; tabel di bawah hanya arsip.
+
 | Kunci | Bahasa Indonesia | English | Status |
 |---|---|---|---|
 | `program.kicker` | Program strategis | Strategic programs | UI |
@@ -235,6 +237,8 @@ Nama dan gelar pendiri ada di `src/config/founders.ts` (nama diri, tidak diterje
 | `program.cards.3.text` | Kelas dan sertifikasi tenaga ahli smart factory bersama Smart Factory Training Center. | Smart factory expert classes and certification with the Smart Factory Training Center. | **Usulan** |
 
 ## 8. Lima langkah awal
+
+> **Dihapus di v0.5 (13 Des 2026, T-47).** Bagian ini diganti konten resmi pengurus (lihat `docs/02-CONTENT-v0.5.md`). Kuncinya sudah tidak ada di messages; tabel di bawah hanya arsip.
 
 | Kunci | Bahasa Indonesia | English | Status |
 |---|---|---|---|

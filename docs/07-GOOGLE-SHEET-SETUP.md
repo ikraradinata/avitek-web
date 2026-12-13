@@ -59,10 +59,9 @@ Buat file `.env.local` di folder proyek, lalu isi seperti ini:
 GOOGLE_SCRIPT_URL=URL dari langkah 5
 GOOGLE_SCRIPT_SECRET=kode rahasia skrip dari langkah 2
 IP_HASH_SALT=garam IP dari langkah 2
-NEXT_PUBLIC_SHOW_PROPOSED=true
 ```
 
-Isi yang sama perlu dimasukkan ke Vercel di **Settings → Environment Variables** saat deploy. `NEXT_PUBLIC_SHOW_PROPOSED` di produksi mengikuti keputusan pengurus.
+Isi yang sama perlu dimasukkan ke Vercel di **Settings → Environment Variables** saat deploy.
 
 ## 7. Uji coba
 

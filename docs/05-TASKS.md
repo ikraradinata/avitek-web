@@ -80,7 +80,7 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 
 ### M10 — Rilis
 - [x] **T-46** SEO: metadata `/program`, sitemap, hreflang, `meta.description` (paket T-34)
-- [ ] **T-47** Bersihkan kunci messages lama yang tidak terpakai (paket T-35)
+- [x] **T-47** Bersihkan kunci messages lama yang tidak terpakai (paket T-35)
 - [ ] **T-48** QA dan deploy preview (paket T-36)
 
 ## Catatan risiko jadwal

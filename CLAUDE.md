@@ -58,10 +58,10 @@ node scripts/check-i18n.mjs    # cek paritas kunci ID/EN
 - Palet: **Palet Warna Resmi AVITEK KUKM** (Digital Teal `#087F8C`, menunggu konfirmasi hex)
 - Font: Plus Jakarta Sans
 - Satu momen animasi: 30 stasiun di hero
-- Flag `NEXT_PUBLIC_SHOW_PROPOSED` menyembunyikan konten Usulan di **kedua** bahasa
+- Flag `NEXT_PUBLIC_SHOW_PROPOSED` **dihapus di v0.5** (T-47): Program dan Lima Langkah Usulan diganti konten resmi pengurus
 - Jumlah tenaga ahli **tidak ditampilkan** sampai ada angka realisasi
 - Data formulir: Google Sheet di akun `asosiasi.avitek@gmail.com`, lewat Apps Script (menggantikan Supabase). Notifikasi email dan batas kiriman ada di skrip yang sama.
-- Flag `SHOW_PROPOSED` hanya menyembunyikan Program dan Lima Langkah (opsi B). Konten Usulan lain harus disetujui pengurus sebelum tayang.
+- Konten Usulan baru harus disetujui pengurus sebelum tayang (tidak ada lagi flag yang menyembunyikannya)
 - Terjemahan EN masih draf Claude dan **menunggu peninjau** (T-22)
 
 ## Pembaruan v0.5 (13 Des 2026)

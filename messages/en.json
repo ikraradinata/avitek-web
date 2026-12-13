@@ -16,7 +16,6 @@
     "insightsStoriesSub": "Cooperatives and SMEs already running smart factories",
     "insightsTrack": "ODA project timeline",
     "insightsTrackSub": "The 2023–2026 journey",
-    "events": "Events",
     "join": "Join AVITEK",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
@@ -32,8 +31,7 @@
     "programs": "Programs",
     "programsSub": "What we've done and what's next",
     "training": "Training",
-    "trainingSub": "Smart factory for 4 participant levels",
-    "advisors": "Advisors"
+    "trainingSub": "Smart factory for 4 participant levels"
   },
   "hero": {
     "badge": "Launched 3 November 2026",
@@ -232,67 +230,6 @@
       }
     ]
   },
-  "program": {
-    "kicker": "Strategic programs",
-    "title": "AVITEK's four work areas",
-    "intro": "Each area has a clear role, from producing knowledge to developing experts.",
-    "more": "Learn more",
-    "cards": [
-      {
-        "role": "Think tank",
-        "title": "Research & Technology Innovation",
-        "text": "Studies on smart factory, IoT, and data analytics suited to the scale of cooperatives and SMEs."
-      },
-      {
-        "role": "Implementer",
-        "title": "Implementation Support",
-        "text": "Continued support for the 30 beneficiaries and expansion to new cooperatives and SMEs."
-      },
-      {
-        "role": "Network builder",
-        "title": "Partnerships & International Cooperation",
-        "text": "Cooperation with the INNOBIZ Association, national industry, and government agencies."
-      },
-      {
-        "role": "Capacity builder",
-        "title": "Training & Certification",
-        "text": "Smart factory expert classes and certification with the Smart Factory Training Center."
-      }
-    ]
-  },
-  "steps": {
-    "kicker": "First-year priorities",
-    "title": "Five first steps",
-    "intro": "AVITEK's sequence of work from launch to a running collaboration platform.",
-    "more": "See all programs",
-    "items": [
-      {
-        "title": "Launch & MoU with INNOBIZ",
-        "text": "The official launch of AVITEK KUKM and the signing of an MoU with Korea's INNOBIZ Association.",
-        "tag": "3 November 2026"
-      },
-      {
-        "title": "Association roadmap",
-        "text": "Setting five-year priorities with founding members, partners, and government.",
-        "tag": "Planned"
-      },
-      {
-        "title": "Continued support for the 30 beneficiaries",
-        "text": "Making sure the installed smart factory systems stay in use and keep improving.",
-        "tag": "Planned"
-      },
-      {
-        "title": "Public Smart Factory Training Center classes",
-        "text": "Opening training to cooperatives, SMEs, and industry beyond the project's beneficiaries.",
-        "tag": "Open for collaboration"
-      },
-      {
-        "title": "Member platform & directory",
-        "text": "An online space for the member directory, shared case studies, and finding project partners.",
-        "tag": "Planned"
-      }
-    ]
-  },
   "bene": {
     "kicker": "From the factory floor",
     "title": "Cooperatives that have done it",
@@ -384,8 +321,6 @@
     "cta": "Propose a partnership"
   },
   "agenda": {
-    "kicker": "Event archive",
-    "title": "The AVITEK KUKM launch",
     "intro": "AVITEK KUKM was launched during the Korea–Indonesia Smart Factory Project Report, Dissemination and Appreciation Forum.",
     "day": "03",
     "month": "November 2026",
@@ -464,7 +399,6 @@
         "sub": ""
       }
     ],
-    "showAll": "Show full agenda",
     "hideAll": "Hide full agenda",
     "note": "This is the agenda as planned before the event. What took place on the day may differ."
   },
@@ -542,8 +476,7 @@
     ],
     "colContact": "Contact",
     "copyright": "© 2026 AVITEK KUKM – Association of Technology Innovation for Cooperatives and SMEs",
-    "privacy": "Privacy policy",
-    "mockFlag": "Mockup v0.4 bilingual, not final"
+    "privacy": "Privacy policy"
   },
   "privacy": {
     "metaTitle": "Privacy Policy — AVITEK KUKM",
