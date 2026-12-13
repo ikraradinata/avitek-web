@@ -14,9 +14,6 @@ export const STEP_STATES: readonly StepState[] = [
 // Indeks baris agenda yang disorot, dihitung dari 0
 export const KEY_AGENDA_ROWS: readonly number[] = [5, 6];
 
-// Jumlah baris agenda yang tampil sebelum tombol "agenda lengkap" dibuka
-export const VISIBLE_AGENDA_ROWS = 7;
-
 export const CONTACT_EMAIL = "asosiasi.avitek@gmail.com";
 
 // Kolom Menu di footer, labelnya dari namespace nav

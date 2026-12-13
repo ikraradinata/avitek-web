@@ -73,7 +73,7 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 - [x] **T-41** `/tentang/pendiri`: angka pendiri, bagian Penasihat Kehormatan Internasional (paket T-29)
 - [x] **T-42** Halaman baru `/program` (`/en/programs`) dan menu Program (paket T-30)
 - [x] **T-43** Beranda: 4 Fungsi, ringkasan program, ringkasan pelatihan (paket T-31)
-- [ ] **T-44** Beranda: Rekap peluncuran, koreksi linimasa Nov 2026 (paket T-32)
+- [x] **T-44** Beranda: Rekap peluncuran, koreksi linimasa Nov 2026 (paket T-32)
 
 ### M9 — Formulir pelatihan (opsional)
 - [ ] **T-45** Jalur formulir "Minat pelatihan": Zod, Server Action, UI, kolom Google Sheet, `Code.gs` (paket T-33)

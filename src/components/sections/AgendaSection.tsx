@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { AgendaToggle } from "@/components/sections/AgendaToggle";
 import { SectionHead } from "@/components/ui/section-head";
-import { KEY_AGENDA_ROWS, VISIBLE_AGENDA_ROWS } from "@/config/structure";
+import { KEY_AGENDA_ROWS } from "@/config/structure";
 import { cn } from "@/lib/utils";
 
 type AgendaRowData = { time: string; title: string; sub: string };
@@ -32,6 +32,7 @@ function AgendaRow({
 
 export function AgendaSection() {
   const t = useTranslations("agenda");
+  const recap = useTranslations("launchRecap");
   const rows = (t.raw("rows") as AgendaRowData[]).map((row, index) => (
     <AgendaRow
       key={row.time}
@@ -41,12 +42,14 @@ export function AgendaSection() {
   ));
 
   return (
-    <section id="acara" aria-labelledby="agenda-title" className="section bg-white">
+    <section id="peluncuran" aria-labelledby="agenda-title" className="section bg-white">
+      {/* Anchor lama, agar tautan dan QR code ke /#acara tetap sampai di sini */}
+      <span id="acara" aria-hidden="true" className="absolute top-0" />
       <div className="wrap">
         <SectionHead
           titleId="agenda-title"
-          kicker={t("kicker")}
-          title={t("title")}
+          kicker={recap("kicker")}
+          title={recap("title")}
           intro={t("intro")}
         />
         <article className="grid grid-cols-1 overflow-hidden rounded-lg border border-mist bg-ice lg:grid-cols-[260px_1fr]">
@@ -62,11 +65,12 @@ export function AgendaSection() {
           <div className="min-w-0 px-[34px] pb-[30px] pt-[34px]">
             <h3 className="mb-2 text-[1.45rem]">{t("eventTitle")}</h3>
             <p className="mb-6 text-slate-muted">{t("where")}</p>
-            <AgendaToggle
-              firstRows={rows.slice(0, VISIBLE_AGENDA_ROWS)}
-              moreRows={rows.slice(VISIBLE_AGENDA_ROWS)}
-            />
-            <p className="mt-4 text-[.85rem] text-slate-muted">{t("note")}</p>
+            <p className="mb-4">{recap("text")}</p>
+            <p className="mb-6 text-[.9rem] italic text-slate-muted">{recap("photosPending")}</p>
+            <AgendaToggle>
+              <div className="border-t border-mist">{rows}</div>
+              <p className="mt-4 text-[.85rem] text-slate-muted">{t("note")}</p>
+            </AgendaToggle>
           </div>
         </article>
       </div>
