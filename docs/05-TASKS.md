@@ -69,7 +69,7 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 - [x] **T-39** Gabungkan `messages-patch` ke `messages/*.json`, lalu cek paritas (paket T-27)
 
 ### M8 — Konten resmi
-- [ ] **T-40** `/tentang`: Tujuan, Fungsi, Anggota awal, Status legal (paket T-28)
+- [x] **T-40** `/tentang`: Tujuan, Fungsi, Anggota awal, Status legal (paket T-28)
 - [ ] **T-41** `/tentang/pendiri`: angka pendiri, bagian Penasihat Kehormatan Internasional (paket T-29)
 - [ ] **T-42** Halaman baru `/program` (`/en/programs`) dan menu Program (paket T-30)
 - [ ] **T-43** Beranda: 4 Fungsi, ringkasan program, ringkasan pelatihan (paket T-31)

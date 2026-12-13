@@ -13,6 +13,7 @@ export function SiteFooter() {
   const t = useTranslations("footer");
   const nav = useTranslations("nav");
   const meta = useTranslations("meta");
+  const legal = useTranslations("legal");
   const moreLinks = t.raw("moreLinks") as string[];
   const values = t.raw("values") as string[];
   // Bagian Program ikut disembunyikan oleh SHOW_PROPOSED
@@ -118,7 +119,8 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="mt-[52px] border-t border-white/[.12] pt-[22px] text-[.88rem]">
-          {t("copyright")}
+          <p className="mb-1.5 text-[.82rem]">{legal("status")}</p>
+          <p>{t("copyright")}</p>
         </div>
       </div>
     </footer>
