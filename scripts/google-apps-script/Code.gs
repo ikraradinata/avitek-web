@@ -3,16 +3,25 @@
 // Panduan lengkap: docs/07-GOOGLE-SHEET-SETUP.md
 // Kode rahasia disimpan di Script Properties, jangan ditulis di file ini.
 
-var TABS = { anggota: 'Anggota', mitra: 'Mitra', hadir: 'Hadir' };
+var TABS = { anggota: 'Anggota', mitra: 'Mitra', pelatihan: 'Pelatihan', hadir: 'Hadir' };
 var PATH_LABELS = {
   anggota: 'Pendaftaran anggota',
   mitra: 'Pengajuan kemitraan',
+  pelatihan: 'Minat pelatihan',
   hadir: 'Konfirmasi kehadiran',
 };
 var HEADERS = [
   'Waktu', 'Bahasa', 'Nama', 'Institusi', 'Email', 'WhatsApp',
   'Kategori', 'Pesan', 'Persetujuan', 'User agent', 'Hash IP',
 ];
+// Kolom tambahan khusus tab Pelatihan, di ujung kanan agar tab lain tidak bergeser
+var TRAINING_HEADERS = HEADERS.concat(['Level pelatihan']);
+var TRAINING_LEVEL_LABELS = {
+  ceo: 'CEO',
+  strategis: 'Tim strategis',
+  supervisor: 'Supervisor',
+  operator: 'Operator dan teknisi',
+};
 var HOURLY_LIMITS = { hadir: 30, lainnya: 5 };
 var DEFAULT_NOTIFY_EMAIL = 'asosiasi.avitek@gmail.com';
 
@@ -69,8 +78,13 @@ function appendSubmission(data) {
     data.locale, data.nama, data.institusi, data.email, data.wa,
     data.kategori, data.pesan, data.consent ? 'Ya' : 'Tidak',
     data.userAgent, data.ipHash,
-  ].map(asPlainText);
-  getTab(data.path).appendRow(row);
+  ];
+  if (data.path === 'pelatihan') row.push(trainingLevelLabel(data.trainingLevel));
+  getTab(data.path).appendRow(row.map(asPlainText));
+}
+
+function trainingLevelLabel(code) {
+  return TRAINING_LEVEL_LABELS[code] || code || '';
 }
 
 // Paksa menjadi teks: awalan = + - @ bisa dijalankan sebagai rumus, dan angka
@@ -86,7 +100,7 @@ function getTab(path) {
   var sheet = spreadsheet.getSheetByName(name);
   if (!sheet) {
     sheet = spreadsheet.insertSheet(name);
-    sheet.appendRow(HEADERS);
+    sheet.appendRow(path === 'pelatihan' ? TRAINING_HEADERS : HEADERS);
     sheet.setFrozenRows(1);
   }
   return sheet;
@@ -102,8 +116,10 @@ function notifySecretariat(data, to) {
     'Email: ' + data.email,
     'WhatsApp: ' + (data.wa || '-'),
     'Kategori: ' + (data.kategori || '-'),
-    'Pesan: ' + (data.pesan || '-'),
-  ].join('\n');
+  ];
+  if (data.path === 'pelatihan') body.push('Level pelatihan: ' + (trainingLevelLabel(data.trainingLevel) || '-'));
+  body.push('Pesan: ' + (data.pesan || '-'));
+  body = body.join('\n');
   MailApp.sendEmail({
     to: to,
     replyTo: data.email,
@@ -117,7 +133,7 @@ function respond(payload) {
     .setMimeType(ContentService.MimeType.JSON);
 }
 
-// Jalankan sekali dari editor untuk membuat tiga tab dan memberi izin akses
+// Jalankan sekali dari editor untuk membuat semua tab dan memberi izin akses
 function setup() {
   Object.keys(TABS).forEach(getTab);
 }

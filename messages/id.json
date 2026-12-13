@@ -491,6 +491,15 @@
         "msg": "Usulan kerja sama",
         "submit": "Kirim pengajuan",
         "ok": "Pengajuan kemitraan terkirim"
+      },
+      "pelatihan": {
+        "label": "Daftar minat pelatihan",
+        "hint": "Smart factory untuk 4 level peserta",
+        "title": "Daftar minat pelatihan smart factory",
+        "sub": "Pilih level peserta dan ceritakan kebutuhan pelatihan Anda. Pengisian formulir ini belum berarti terdaftar di kelas. Kolom bertanda * wajib diisi.",
+        "msg": "Apa yang ingin dipelajari tim Anda?",
+        "submit": "Kirim minat pelatihan",
+        "ok": "Minat pelatihan Anda telah diterima"
       }
     },
     "fields": {
@@ -499,7 +508,9 @@
       "email": "Email",
       "wa": "Nomor WhatsApp",
       "category": "Kategori",
-      "consent": "Saya setuju data ini diproses AVITEK KUKM untuk keperluan keanggotaan dan komunikasi, sesuai <link>Kebijakan Privasi</link>."
+      "trainingLevel": "Level peserta",
+      "trainingLevelPlaceholder": "Pilih level",
+      "consent": "Saya setuju data ini diproses AVITEK KUKM untuk keperluan keanggotaan, pelatihan, dan komunikasi, sesuai <link>Kebijakan Privasi</link>."
     },
     "categories": [
       "Koperasi",
@@ -556,9 +567,9 @@
         "title": "Tujuan penggunaan",
         "text": "Data dipakai untuk:",
         "items": [
-          "Memproses pendaftaran anggota dan pengajuan kemitraan.",
+          "Memproses pendaftaran anggota, pengajuan kemitraan, dan minat pelatihan.",
           "Mencatat konfirmasi kehadiran acara.",
-          "Menghubungi Anda tentang keanggotaan, kemitraan, dan acara AVITEK KUKM.",
+          "Menghubungi Anda tentang keanggotaan, kemitraan, pelatihan, dan acara AVITEK KUKM.",
           "Mencegah spam dan penyalahgunaan formulir."
         ]
       },
@@ -579,6 +590,7 @@
         "text": "Data disimpan selama diperlukan:",
         "items": [
           "Pendaftaran anggota dan pengajuan kemitraan: selama keanggotaan atau kerja sama berjalan, atau sampai Anda meminta penghapusan.",
+          "Minat pelatihan: selama program pelatihan berjalan, atau sampai Anda meminta penghapusan.",
           "Konfirmasi kehadiran: dihapus 1 tahun setelah acara."
         ]
       },

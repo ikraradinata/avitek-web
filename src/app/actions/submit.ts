@@ -3,6 +3,7 @@
 import { createHash } from "node:crypto";
 import { getTranslations } from "next-intl/server";
 import { headers } from "next/headers";
+import { JOIN_PATHS, type JoinPath } from "@/config/structure";
 import { appendSubmission } from "@/lib/google-sheet";
 import {
   invalidFields,
@@ -25,8 +26,8 @@ export async function submitJoin(input: SubmissionInput): Promise<SubmitResult> 
 
   const parsed = submissionSchema.safeParse(input);
   if (!parsed.success) {
-    const fields = invalidFields(parsed.error);
-    const path = input?.path === "mitra" ? "mitra" : "anggota";
+    const fields = invalidFields(parsed.error, input);
+    const path: JoinPath = JOIN_PATHS.includes(input?.path) ? input.path : "anggota";
     const message = validationMessage(fields, path, (key, values) => t(key, values));
     return {
       ok: false,

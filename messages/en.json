@@ -491,6 +491,15 @@
         "msg": "Proposed cooperation",
         "submit": "Send proposal",
         "ok": "Partnership proposal sent"
+      },
+      "pelatihan": {
+        "label": "Register training interest",
+        "hint": "Smart factory for 4 participant levels",
+        "title": "Register interest in smart factory training",
+        "sub": "Choose a participant level and tell us about your training needs. Submitting this form does not yet enrol you in a class. Fields marked * are required.",
+        "msg": "What would your team like to learn?",
+        "submit": "Send training interest",
+        "ok": "Your training interest has been received"
       }
     },
     "fields": {
@@ -499,7 +508,9 @@
       "email": "Email",
       "wa": "WhatsApp number",
       "category": "Category",
-      "consent": "I agree to AVITEK KUKM processing this data for membership and communication purposes, as described in the <link>Privacy Policy</link>."
+      "trainingLevel": "Participant level",
+      "trainingLevelPlaceholder": "Choose a level",
+      "consent": "I agree to AVITEK KUKM processing this data for membership, training, and communication purposes, as described in the <link>Privacy Policy</link>."
     },
     "categories": [
       "Cooperative",
@@ -556,9 +567,9 @@
         "title": "How we use it",
         "text": "We use this data to:",
         "items": [
-          "Process member registrations and partnership proposals.",
+          "Process member registrations, partnership proposals, and training interest.",
           "Record event attendance confirmations.",
-          "Contact you about AVITEK KUKM membership, partnerships, and events.",
+          "Contact you about AVITEK KUKM membership, partnerships, training, and events.",
           "Prevent spam and misuse of the form."
         ]
       },
@@ -579,6 +590,7 @@
         "text": "We keep data for as long as it is needed:",
         "items": [
           "Member registrations and partnership proposals: for as long as the membership or cooperation continues, or until you ask us to delete them.",
+          "Training interest: for as long as the training programme continues, or until you ask us to delete it.",
           "Attendance confirmations: deleted 1 year after the event."
         ]
       },

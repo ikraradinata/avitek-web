@@ -8,6 +8,7 @@ type SheetRecord = {
   email: string;
   wa?: string;
   kategori?: string;
+  trainingLevel?: string;
   pesan?: string;
   consent: boolean;
   userAgent: string;

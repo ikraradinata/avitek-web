@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
+import { JoinPathLink } from "@/components/sections/JoinPathLink";
 import { buttonVariants } from "@/components/ui/button";
 import { SectionHead } from "@/components/ui/section-head";
-import { Link } from "@/i18n/navigation";
 
 type Level = { title: string; text: string };
 
@@ -43,9 +43,9 @@ export function TrainingLevels() {
           ))}
         </ol>
         <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-4 border-t border-white/[.16] pt-8">
-          <Link href={{ pathname: "/", hash: "gabung" }} className={buttonVariants({ variant: "cta" })}>
+          <JoinPathLink path="pelatihan" className={buttonVariants({ variant: "cta" })}>
             {t("cta")}
-          </Link>
+          </JoinPathLink>
           <p className="text-on-dark-muted">{t("status")}</p>
         </div>
       </div>

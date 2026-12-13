@@ -63,9 +63,13 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   // Kirim hanya teks yang dipakai komponen klien agar bundle tetap kecil
-  const { nav, join, agenda, launchRecap } = await getMessages();
+  const { nav, join, agenda, launchRecap, training } = await getMessages();
   const { hideAll } = agenda as Record<string, string>;
   const { agendaToggle } = launchRecap as Record<string, string>;
+  // Hanya judul level, untuk pilihan level di formulir
+  const levelTitles = (training as { levels: { title: string }[] }).levels.map(
+    ({ title }) => ({ title }),
+  );
 
   return (
     <html
@@ -74,7 +78,13 @@ export default async function LocaleLayout({
     >
       <body>
         <NextIntlClientProvider
-          messages={{ nav, join, agenda: { hideAll }, launchRecap: { agendaToggle } }}
+          messages={{
+            nav,
+            join,
+            agenda: { hideAll },
+            launchRecap: { agendaToggle },
+            training: { levels: levelTitles },
+          }}
         >
           <SiteHeader />
           {children}

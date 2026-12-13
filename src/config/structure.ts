@@ -42,8 +42,14 @@ export const WHY_CARD_BORDERS = [
   "border-t-blue",
 ] as const;
 
-export const JOIN_PATHS = ["anggota", "mitra"] as const;
+export const JOIN_PATHS = ["anggota", "mitra", "pelatihan"] as const;
 export type JoinPath = (typeof JOIN_PATHS)[number];
+
+// Parameter URL untuk membuka formulir langsung di jalur tertentu, misalnya /id?jalur=pelatihan#gabung
+export const JOIN_PATH_PARAM = "jalur";
+
+// Kode level pelatihan disimpan ke Google Sheet, urutannya sama dengan training.levels
+export const TRAINING_LEVEL_CODES = ["ceo", "strategis", "supervisor", "operator"] as const;
 
 // Peristiwa browser untuk memilih jalur formulir dari tombol CTA di luar formulir
 export const JOIN_PATH_EVENT = "avitek:join-path";

@@ -76,7 +76,7 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 - [x] **T-44** Beranda: Rekap peluncuran, koreksi linimasa Nov 2026 (paket T-32)
 
 ### M9 — Formulir pelatihan (opsional)
-- [ ] **T-45** Jalur formulir "Minat pelatihan": Zod, Server Action, UI, kolom Google Sheet, `Code.gs` (paket T-33)
+- [x] **T-45** Jalur formulir "Minat pelatihan": Zod, Server Action, UI, kolom Google Sheet, `Code.gs` (paket T-33)
 
 ### M10 — Rilis
 - [ ] **T-46** SEO: metadata `/program`, sitemap, hreflang, `meta.description` (paket T-34)
