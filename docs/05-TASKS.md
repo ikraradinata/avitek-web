@@ -79,7 +79,7 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 - [x] **T-45** Jalur formulir "Minat pelatihan": Zod, Server Action, UI, kolom Google Sheet, `Code.gs` (paket T-33)
 
 ### M10 — Rilis
-- [ ] **T-46** SEO: metadata `/program`, sitemap, hreflang, `meta.description` (paket T-34)
+- [x] **T-46** SEO: metadata `/program`, sitemap, hreflang, `meta.description` (paket T-34)
 - [ ] **T-47** Bersihkan kunci messages lama yang tidak terpakai (paket T-35)
 - [ ] **T-48** QA dan deploy preview (paket T-36)
 
