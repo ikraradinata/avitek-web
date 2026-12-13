@@ -81,7 +81,8 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 ### M10 — Rilis
 - [x] **T-46** SEO: metadata `/program`, sitemap, hreflang, `meta.description` (paket T-34)
 - [x] **T-47** Bersihkan kunci messages lama yang tidak terpakai (paket T-35)
-- [ ] **T-48** QA dan deploy preview (paket T-36)
+- [x] **T-48** QA lokal selesai, deskripsi PR di `docs/PR-v0.5.md` (paket T-36)
+- [ ] **T-48b** Push branch, cek deploy preview Vercel, lalu merge (oleh pemilik, setelah syarat di PR terpenuhi)
 
 ## Catatan risiko jadwal
 - Jika peninjau EN belum selesai pada Senin sore, **tayangkan dengan EN draf**. Draf sudah disusun hati-hati dan lebih baik daripada tidak ada halaman EN saat delegasi Korea hadir. Perbaiki setelah acara.
