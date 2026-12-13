@@ -47,10 +47,10 @@ Dari dokumen pengurus, tiga hal berikut tidak dimasukkan ke situs:
 
 ## Wajib sebelum merge
 
-- [ ] **Apps Script diperbarui** di akun asosiasi, mengikuti `docs/07-GOOGLE-SHEET-SETUP.md` bagian "Pembaruan v0.5". Tanpa ini, kiriman jalur pelatihan akan ditolak. Jalur lain tetap berjalan.
+- [x] **Apps Script diperbarui** di akun asosiasi, mengikuti `docs/07-GOOGLE-SHEET-SETUP.md` bagian "Pembaruan v0.5". Tanpa ini, kiriman jalur pelatihan akan ditolak. Jalur lain tetap berjalan.
 - [ ] **Teks berlabel "Rumusan web"** di `docs/02-CONTENT-v0.5.md` sudah dicek pengurus. Teks ini berupa judul, pengantar, label peran fungsi, dan deskripsi level pelatihan.
 - [ ] **Perubahan Kebijakan Privasi** sudah diketahui pengurus
-- [ ] Uji satu kiriman nyata untuk setiap jalur (keanggotaan, kemitraan, pelatihan), lalu hapus baris ujinya dari Sheet
+- [x] Uji satu kiriman nyata untuk setiap jalur (keanggotaan, kemitraan, pelatihan), lalu hapus baris ujinya dari Sheet. Ketiganya berhasil pada 13 Des 2026 dengan Apps Script Version 4; baris uji bernama "Uji Coba AVITEK - …".
 
 Terjemahan EN masih berupa draf dan menunggu peninjau (T-22), sama seperti versi sebelumnya.
 
@@ -64,7 +64,8 @@ Terjemahan EN masih berupa draf dan menunggu peninjau (T-22), sama seperti versi
 | Frasa terlarang ("berbadan hukum", klaim sapi, "agunan", contoh barter, "segera", "dapat berubah") | Tidak ditemukan |
 | Sisa bahasa lain di halaman ID/EN | Tidak ada, selain nama diri |
 | 10 halaman × 3 lebar layar (360, 390, 1366 px) | Tidak ada guliran ke samping, 1 judul utama per halaman, semua gambar punya teks alternatif |
-| Menu HP, tombol susunan acara, 3 jalur formulir × 2 bahasa | Berfungsi. Kiriman diuji sampai validasi, tanpa koneksi ke Sheet. |
+| Menu HP, tombol susunan acara, 3 jalur formulir × 2 bahasa | Berfungsi |
+| Kiriman nyata ke Google Sheet (Apps Script Version 4), 3 jalur | Berhasil, masuk ke tab Anggota, Mitra, dan Pelatihan |
 | Sitemap, hreflang, canonical | Lengkap untuk 10 halaman |
 | Lighthouse mobile `/id` | Performa 97 · Aksesibilitas 100 · Praktik terbaik 100 · SEO 100 |
 | Lighthouse mobile `/id/program` | Performa 98 · Aksesibilitas 100 · Praktik terbaik 100 · SEO 100 |

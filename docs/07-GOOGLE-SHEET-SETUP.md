@@ -75,6 +75,14 @@ Isi yang sama perlu dimasukkan ke Vercel di **Settings → Environment Variables
 
 Setelah menyimpan perubahan, pilih **Terapkan → Kelola deployment → ikon pensil → Versi: Versi baru → Terapkan**. Tanpa langkah ini, website tetap memakai skrip lama. URL-nya tidak berubah.
 
+> **Penting: menyimpan kode belum berarti website memakainya.** Website hanya menjalankan *versi* yang diterbitkan di deployment, bukan kode yang sedang terbuka di editor. Pada 13 Des 2026, kode baru sudah tersimpan tetapi deployment masih di versi lama, sehingga jalur baru ditolak dengan galat `bad_request`.
+>
+> Agar tidak terulang:
+> 1. Di **Kelola deployment** (*Manage deployments*), pilih deployment yang URL-nya sama dengan `GOOGLE_SCRIPT_URL`. Saat ini namanya **AVITEK KUKM NEW**. Deployment lain tidak dipakai website.
+> 2. Kolom **Versi** baru bisa diubah setelah **ikon pensil** di kanan atas diklik. Pilih **Versi baru** (*New version*) di paling atas daftar, jangan nomor versi yang sudah ada.
+> 3. Setelah **Terapkan** (*Deploy*), pastikan muncul nomor versi yang bertambah dengan **tanggal hari ini**, misalnya "Version 4 on Dec 13, 2026".
+> 4. Setelah uji kiriman, buka panel **Eksekusi** (*Executions*). Eksekusi `doPost` harus berlabel versi terbaru. Label "Head" hanya untuk fungsi yang dijalankan dari editor, seperti `setup`.
+
 ## Pembaruan v0.5: jalur "Minat pelatihan" (13 Des 2026)
 
 Website versi v0.5 mengirim jalur baru `pelatihan` beserta level peserta. Skrip lama akan **menolak** kiriman ini, jadi skrip harus diperbarui **sebelum atau bersamaan** dengan tayangnya website v0.5. Jalur keanggotaan dan kemitraan tetap berjalan seperti biasa.
@@ -82,7 +90,7 @@ Website versi v0.5 mengirim jalur baru `pelatihan` beserta level peserta. Skrip 
 1. Masuk ke akun `asosiasi.avitek@gmail.com`, buka Google Sheet formulir, lalu pilih **Ekstensi → Apps Script**.
 2. Hapus seluruh isi `Code.gs` di editor, lalu tempel isi terbaru dari `scripts/google-apps-script/Code.gs` di repo. Tekan ikon simpan.
 3. Pilih fungsi `setup`, lalu tekan **Jalankan**. Tab baru **Pelatihan** akan muncul di Sheet. Tab lain tidak berubah.
-4. Pilih **Terapkan → Kelola deployment → ikon pensil → Versi: Versi baru → Terapkan**. URL tidak berubah, jadi `.env.local` dan Vercel tidak perlu diubah.
+4. Pilih **Terapkan → Kelola deployment**, pilih deployment **AVITEK KUKM NEW**, lalu **ikon pensil → Versi: Versi baru → Terapkan**. Pastikan nomor versinya bertambah dengan tanggal hari ini (lihat catatan di bagian "Kalau mengubah skrip"). URL tidak berubah, jadi `.env.local` dan Vercel tidak perlu diubah.
 5. Uji dari http://localhost:3000/id/program: tekan **Daftar minat pelatihan**. Formulir harus terbuka di jalur pelatihan. Kirim data uji, lalu pastikan baris masuk ke tab **Pelatihan** dengan level terisi, dan email notifikasi menyebut level.
 6. Hapus baris uji dari Sheet.
 
