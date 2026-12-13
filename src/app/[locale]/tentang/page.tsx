@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { FoundersTeaser } from "@/components/sections/FoundersTeaser";
+import { FunctionGrid } from "@/components/sections/FunctionGrid";
+import { GoalList } from "@/components/sections/GoalList";
 import { LogoMeaningSection } from "@/components/sections/LogoMeaningSection";
+import { MembershipStats } from "@/components/sections/MembershipStats";
 import { ProjectTimeline } from "@/components/sections/ProjectTimeline";
 import { PageHeader } from "@/components/ui/page-header";
 import { pageMetadata } from "@/lib/seo";
@@ -22,6 +25,9 @@ export default async function AboutPage({ params: { locale } }: PageProps) {
   return (
     <main id="top">
       <PageHeader kicker={t("kicker")} title={t("title")} intro={t("intro")} />
+      <GoalList />
+      <FunctionGrid />
+      <MembershipStats />
       <ProjectTimeline />
       <LogoMeaningSection />
       <FoundersTeaser />

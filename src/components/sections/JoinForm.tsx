@@ -10,7 +10,9 @@ import { Textarea } from "@/components/ui/textarea";
 import {
   CATEGORY_CODES,
   JOIN_PATH_EVENT,
+  JOIN_PATH_PARAM,
   JOIN_PATHS,
+  TRAINING_LEVEL_CODES,
   type JoinPath,
 } from "@/config/structure";
 import {
@@ -30,6 +32,7 @@ export function JoinForm({
   intro: React.ReactNode;
 }>) {
   const t = useTranslations("join");
+  const levels = useTranslations("training");
   const [path, setPath] = useState<JoinPath>("anggota");
   const locale = useLocale();
   const [notice, setNotice] = useState<Notice>(null);
@@ -39,6 +42,13 @@ export function JoinForm({
     setPath(nextPath);
     setNotice(null);
   }
+
+  // Tautan dari halaman lain membawa jalur lewat URL, misalnya ?jalur=pelatihan
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get(JOIN_PATH_PARAM);
+    const match = JOIN_PATHS.find((option) => option === requested);
+    if (match) selectPath(match);
+  }, []);
 
   useEffect(() => {
     function handlePathEvent(event: Event) {
@@ -64,6 +74,8 @@ export function JoinForm({
       email: data.get("email"),
       wa: data.get("wa"),
       kategori: data.get("kategori") ?? undefined,
+      trainingLevel:
+        path === "pelatihan" ? data.get("trainingLevel") || undefined : undefined,
       pesan: data.get("pesan"),
       consent: data.get("consent") === "on",
       website: data.get("website"),
@@ -71,7 +83,7 @@ export function JoinForm({
 
     const parsed = submissionSchema.safeParse(input);
     if (!parsed.success) {
-      const fields = invalidFields(parsed.error);
+      const fields = invalidFields(parsed.error, input);
       showError(validationMessage(fields, path, (key, values) => t(key, values)));
       (form.elements.namedItem(fields[0]) as HTMLElement | null)?.focus();
       return;
@@ -198,6 +210,35 @@ export function JoinForm({
             </span>
           </div>
         </div>
+        {path === "pelatihan" && (
+          <div className="mb-4 grid gap-1.5">
+            <Label htmlFor="join-level">{t("fields.trainingLevel")} *</Label>
+            <div className="relative">
+              <select
+                id="join-level"
+                name="trainingLevel"
+                required
+                defaultValue=""
+                className={cn(fieldControlClass, "appearance-none pr-10")}
+              >
+                <option value="" disabled>
+                  {t("fields.trainingLevelPlaceholder")}
+                </option>
+                {TRAINING_LEVEL_CODES.map((code, index) => (
+                  <option key={code} value={code}>
+                    {levels(`levels.${index}.title`)}
+                  </option>
+                ))}
+              </select>
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 text-navy"
+              >
+                ▾
+              </span>
+            </div>
+          </div>
+        )}
         <div className="mb-4 grid gap-1.5">
           <Label htmlFor="join-message">{t(`paths.${path}.msg`)}</Label>
           <Textarea id="join-message" name="pesan" />

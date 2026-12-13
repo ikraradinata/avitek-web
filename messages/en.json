@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AVITEK KUKM | Technology Innovation Ecosystem for Cooperatives and SMEs",
-    "description": "AVITEK KUKM brings together cooperatives, SMEs, universities, industry, government, and partners to apply technology innovation that is relevant and lasting.",
+    "description": "AVITEK KUKM carries forward the Korea–Indonesia Smart Factory ODA project to drive the digital transformation of cooperatives and SMEs through technology collaboration and training.",
     "fullName": "Association of Technology Innovation for Cooperatives and SMEs",
     "tagline": "Collaboration, innovation, business"
   },
@@ -16,7 +16,6 @@
     "insightsStoriesSub": "Cooperatives and SMEs already running smart factories",
     "insightsTrack": "ODA project timeline",
     "insightsTrackSub": "The 2023–2026 journey",
-    "events": "Events",
     "join": "Join AVITEK",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
@@ -27,8 +26,12 @@
     },
     "aboutProfile": "AVITEK profile",
     "aboutProfileSub": "Project journey and logo meaning",
-    "aboutFounders": "Founders",
-    "aboutFoundersSub": "The people behind AVITEK KUKM"
+    "aboutFounders": "Founders & Advisors",
+    "aboutFoundersSub": "The people behind AVITEK KUKM",
+    "programs": "Programs",
+    "programsSub": "What we've done and what's next",
+    "training": "Training",
+    "trainingSub": "Smart factory for 4 participant levels"
   },
   "hero": {
     "badge": "Launched 3 November 2026",
@@ -166,14 +169,14 @@
   },
   "about": {
     "metaTitle": "About — AVITEK KUKM",
-    "metaDescription": "About AVITEK KUKM: the Korea–Indonesia Smart Factory project journey, the meaning of the logo, and the founders.",
+    "metaDescription": "About AVITEK KUKM: goals, functions, founding members, the Korea–Indonesia Smart Factory project journey, the meaning of the logo, and the founders.",
     "kicker": "About AVITEK KUKM",
     "title": "Keeping the learning, widening the collaboration.",
     "intro": "AVITEK KUKM was built as a hub for technology innovation and collaboration among Indonesian cooperatives and SMEs. We connect field experience, expertise, technology, research, and partnership opportunities so that digital transformation can be more focused and lasting."
   },
   "founders": {
-    "metaTitle": "Founders — AVITEK KUKM",
-    "metaDescription": "Meet the founders of AVITEK KUKM, the Association of Technology Innovation for Cooperatives and SMEs.",
+    "metaTitle": "Founders & Advisors — AVITEK KUKM",
+    "metaDescription": "Meet the founders and International Honorary Advisors of AVITEK KUKM, the Association of Technology Innovation for Cooperatives and SMEs.",
     "kicker": "Founders",
     "title": "The people behind AVITEK KUKM",
     "intro": "AVITEK KUKM's founders come from academia and technology businesses. Here are some of them.",
@@ -224,67 +227,6 @@
       {
         "title": "Policy advocacy",
         "text": "Member data and experience are passed to government as input for digitalization programs."
-      }
-    ]
-  },
-  "program": {
-    "kicker": "Strategic programs",
-    "title": "AVITEK's four work areas",
-    "intro": "Each area has a clear role, from producing knowledge to developing experts.",
-    "more": "Learn more",
-    "cards": [
-      {
-        "role": "Think tank",
-        "title": "Research & Technology Innovation",
-        "text": "Studies on smart factory, IoT, and data analytics suited to the scale of cooperatives and SMEs."
-      },
-      {
-        "role": "Implementer",
-        "title": "Implementation Support",
-        "text": "Continued support for the 30 beneficiaries and expansion to new cooperatives and SMEs."
-      },
-      {
-        "role": "Network builder",
-        "title": "Partnerships & International Cooperation",
-        "text": "Cooperation with the INNOBIZ Association, national industry, and government agencies."
-      },
-      {
-        "role": "Capacity builder",
-        "title": "Training & Certification",
-        "text": "Smart factory expert classes and certification with the Smart Factory Training Center."
-      }
-    ]
-  },
-  "steps": {
-    "kicker": "First-year priorities",
-    "title": "Five first steps",
-    "intro": "AVITEK's sequence of work from launch to a running collaboration platform.",
-    "more": "See all programs",
-    "items": [
-      {
-        "title": "Launch & MoU with INNOBIZ",
-        "text": "The official launch of AVITEK KUKM and the signing of an MoU with Korea's INNOBIZ Association.",
-        "tag": "3 November 2026"
-      },
-      {
-        "title": "Association roadmap",
-        "text": "Setting five-year priorities with founding members, partners, and government.",
-        "tag": "Planned"
-      },
-      {
-        "title": "Continued support for the 30 beneficiaries",
-        "text": "Making sure the installed smart factory systems stay in use and keep improving.",
-        "tag": "Planned"
-      },
-      {
-        "title": "Public Smart Factory Training Center classes",
-        "text": "Opening training to cooperatives, SMEs, and industry beyond the project's beneficiaries.",
-        "tag": "Open for collaboration"
-      },
-      {
-        "title": "Member platform & directory",
-        "text": "An online space for the member directory, shared case studies, and finding project partners.",
-        "tag": "Planned"
       }
     ]
   },
@@ -379,9 +321,7 @@
     "cta": "Propose a partnership"
   },
   "agenda": {
-    "kicker": "Event archive",
-    "title": "The AVITEK KUKM launch",
-    "intro": "AVITEK KUKM launches during the Korea–Indonesia Smart Factory Project Report, Dissemination and Appreciation Forum.",
+    "intro": "AVITEK KUKM was launched during the Korea–Indonesia Smart Factory Project Report, Dissemination and Appreciation Forum.",
     "day": "03",
     "month": "November 2026",
     "when": "Tuesday, 09:30–14:30 WIB",
@@ -459,7 +399,6 @@
         "sub": ""
       }
     ],
-    "showAll": "Show full agenda",
     "hideAll": "Hide full agenda",
     "note": "This is the agenda as planned before the event. What took place on the day may differ."
   },
@@ -486,6 +425,15 @@
         "msg": "Proposed cooperation",
         "submit": "Send proposal",
         "ok": "Partnership proposal sent"
+      },
+      "pelatihan": {
+        "label": "Register training interest",
+        "hint": "Smart factory for 4 participant levels",
+        "title": "Register interest in smart factory training",
+        "sub": "Choose a participant level and tell us about your training needs. Submitting this form does not yet enrol you in a class. Fields marked * are required.",
+        "msg": "What would your team like to learn?",
+        "submit": "Send training interest",
+        "ok": "Your training interest has been received"
       }
     },
     "fields": {
@@ -494,7 +442,9 @@
       "email": "Email",
       "wa": "WhatsApp number",
       "category": "Category",
-      "consent": "I agree to AVITEK KUKM processing this data for membership and communication purposes, as described in the <link>Privacy Policy</link>."
+      "trainingLevel": "Participant level",
+      "trainingLevelPlaceholder": "Choose a level",
+      "consent": "I agree to AVITEK KUKM processing this data for membership, training, and communication purposes, as described in the <link>Privacy Policy</link>."
     },
     "categories": [
       "Cooperative",
@@ -526,8 +476,7 @@
     ],
     "colContact": "Contact",
     "copyright": "© 2026 AVITEK KUKM – Association of Technology Innovation for Cooperatives and SMEs",
-    "privacy": "Privacy policy",
-    "mockFlag": "Mockup v0.4 bilingual, not final"
+    "privacy": "Privacy policy"
   },
   "privacy": {
     "metaTitle": "Privacy Policy — AVITEK KUKM",
@@ -551,9 +500,9 @@
         "title": "How we use it",
         "text": "We use this data to:",
         "items": [
-          "Process member registrations and partnership proposals.",
+          "Process member registrations, partnership proposals, and training interest.",
           "Record event attendance confirmations.",
-          "Contact you about AVITEK KUKM membership, partnerships, and events.",
+          "Contact you about AVITEK KUKM membership, partnerships, training, and events.",
           "Prevent spam and misuse of the form."
         ]
       },
@@ -574,6 +523,7 @@
         "text": "We keep data for as long as it is needed:",
         "items": [
           "Member registrations and partnership proposals: for as long as the membership or cooperation continues, or until you ask us to delete them.",
+          "Training interest: for as long as the training programme continues, or until you ask us to delete it.",
           "Attendance confirmations: deleted 1 year after the event."
         ]
       },
@@ -590,5 +540,179 @@
         "text": "If this policy changes, the latest version and its effective date will appear on this page."
       }
     ]
+  },
+  "aboutGoals": {
+    "kicker": "Our goals",
+    "title": "AVITEK KUKM's four goals",
+    "intro": "These goals were set by the founders to guide the association's work.",
+    "items": [
+      {
+        "title": "Drive the digital transformation of cooperatives and SMEs",
+        "text": "Encourage and facilitate the adoption of smart factories, Industry 4.0, IoT, AI, automation, and other current technologies to raise productivity, efficiency, product quality, and competitiveness in national and global markets."
+      },
+      {
+        "title": "Be a platform for technology collaboration between Indonesia and other countries, especially South Korea",
+        "text": "Bring together Indonesian cooperatives and SMEs, government, universities, industry, technology providers, and partners from South Korea and other countries to develop, adopt, and replicate smart factory technology and best practices."
+      },
+      {
+        "title": "Build a smart factory learning ecosystem and hub",
+        "text": "Develop learning and mentoring through training, certification, consulting, knowledge sharing, demonstration factories/living labs, and technology transfer, so cooperatives and SMEs can transform step by step and sustainably."
+      },
+      {
+        "title": "Strengthen innovation, standards, and technology policy",
+        "text": "Promote applied research, innovation, standardization, smart factory implementation models, and policy recommendations for government and stakeholders to widen adoption among Indonesia's cooperatives and SMEs."
+      }
+    ]
+  },
+  "aboutFunctions": {
+    "kicker": "What we do",
+    "title": "AVITEK KUKM's four functions",
+    "intro": "How AVITEK puts its goals into practice.",
+    "items": [
+      {
+        "role": "Accelerator",
+        "title": "Technology facilitation and acceleration",
+        "text": "Speeding up the adoption of smart factories, AI, IoT, automation, and digitalization to fit each member's needs and readiness."
+      },
+      {
+        "role": "Connector",
+        "title": "Collaboration and technology transfer",
+        "text": "Connecting cooperatives, SMEs, government, universities, industry, technology providers, and overseas partners for business matching, technology transfer, and sharing best practices."
+      },
+      {
+        "role": "Capacity builder",
+        "title": "Capacity building and mentoring",
+        "text": "Training, certification, consulting, mentoring, and knowledge sharing for cooperative boards, SME owners, technical staff, and facilitators."
+      },
+      {
+        "role": "Ecosystem builder",
+        "title": "Advocacy, innovation, and ecosystem development",
+        "text": "Applied research, standards, smart factory models, and policy recommendations, while helping replicate and sustain the results of South Korean ODA and other grants across Indonesia."
+      }
+    ]
+  },
+  "membership": {
+    "kicker": "Founding membership",
+    "title": "Who makes up AVITEK",
+    "intro": "Our founding members bring together universities, government, business, Korean partners, and ODA project beneficiaries.",
+    "items": [
+      {
+        "value": "15",
+        "label": "Founders",
+        "text": "From BINUS University, the Ministry of Cooperatives, the Ministry of MSMEs, KADIN, APINDO, and business owners"
+      },
+      {
+        "value": "4",
+        "label": "International Honorary Advisors",
+        "text": "South Korean nationals"
+      },
+      {
+        "value": "10",
+        "label": "Cooperatives",
+        "text": "Beneficiaries of the Smart Factory ODA project"
+      },
+      {
+        "value": "20",
+        "label": "SMEs",
+        "text": "Beneficiaries of the Smart Factory ODA project"
+      }
+    ]
+  },
+  "legal": {
+    "status": "Legal status: the notarial deed establishing the association is being finalized."
+  },
+  "advisors": {
+    "kicker": "Advisors",
+    "title": "International Honorary Advisors",
+    "intro": "Four advisors from South Korea guide AVITEK's international cooperation.",
+    "pending": "Advisor profiles will follow once details and consent are complete."
+  },
+  "programs": {
+    "metaTitle": "Programs — AVITEK KUKM",
+    "metaDescription": "AVITEK KUKM's completed and planned programs, including smart factory training for four participant levels.",
+    "kicker": "Programs",
+    "title": "From launch to delivery",
+    "intro": "What AVITEK has done so far, and what is planned next.",
+    "doneTitle": "Done",
+    "done": [
+      {
+        "title": "Establishing the association",
+        "text": "AVITEK KUKM was established by notarial deed, which is now being finalized."
+      },
+      {
+        "title": "Launch with the Minister of Cooperatives",
+        "text": "Launched with Indonesia's Minister of Cooperatives, Ferry Juliantono, on 3 November 2026 at the closing of the Smart Factory ODA project, attended by the South Korean Ambassador and the Chairman of the INNOBIZ Association."
+      },
+      {
+        "title": "MoU with the INNOBIZ Association",
+        "text": "Signing of a memorandum of understanding with the INNOBIZ Association, South Korea."
+      }
+    ],
+    "plannedTitle": "Planned programs",
+    "plannedNote": "Everything below is still planned and not yet under way.",
+    "groups": [
+      {
+        "title": "Institutional partnerships",
+        "items": [
+          "Cooperation agreements with the Ministry of Cooperatives and the Ministry of MSMEs so AVITEK can act as an implementing partner for government programs.",
+          "A cooperation agreement with BINUS @Bekasi to use the Smart Factory Training Center (SFTC).",
+          "An MoU with the Ministry of Industry to use PIDI 4.0 as a training venue for cooperatives and SMEs.",
+          "MoUs with KADIN, APINDO, and PII to widen the programs' reach."
+        ]
+      },
+      {
+        "title": "International business matching",
+        "items": [
+          "Exploring business matching with cooperatives and SMEs in South Korea, China, and Japan, for example in fisheries, livestock, and agriculture."
+        ]
+      },
+      {
+        "title": "Training and certification",
+        "items": [
+          "Smart factory training at the SFTC, with ready-made material for four participant levels.",
+          "Further training modules based on cooperative and SME needs, such as PLC.",
+          "Competency certification in smart factory and current technologies to raise the competitiveness of cooperatives and SMEs."
+        ]
+      },
+      {
+        "title": "Access to innovation finance",
+        "items": [
+          "Studying an innovation certificate that could support access to finance, drawing on practice in South Korea."
+        ]
+      }
+    ],
+    "seeAll": "See all programs"
+  },
+  "training": {
+    "kicker": "Smart factory training",
+    "title": "One curriculum, four participant levels",
+    "intro": "Training material at the Smart Factory Training Center is ready for every role in a cooperative or SME.",
+    "status": "Class dates will be announced.",
+    "levels": [
+      {
+        "title": "CEO",
+        "text": "Owners and leaders who set the direction of transformation."
+      },
+      {
+        "title": "Strategy team",
+        "text": "The development team that builds the roadmap with the CEO."
+      },
+      {
+        "title": "Supervisors",
+        "text": "Production supervisors who lead change on the factory floor."
+      },
+      {
+        "title": "Operators and technicians",
+        "text": "Staff who run and maintain the systems day to day."
+      }
+    ],
+    "cta": "Register training interest"
+  },
+  "launchRecap": {
+    "kicker": "Launch",
+    "title": "AVITEK KUKM has launched",
+    "text": "On 3 November 2026, AVITEK KUKM was launched with Indonesia's Minister of Cooperatives, Ferry Juliantono, in the 2nd Floor Auditorium of the Ministry of Cooperatives, at the closing of the Smart Factory ODA project. The South Korean Ambassador to Indonesia and the Chairman of the INNOBIZ Association attended, and AVITEK and INNOBIZ signed an MoU.",
+    "agendaToggle": "See the launch programme",
+    "photosPending": "Photos will follow."
   }
 }

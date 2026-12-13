@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AVITEK KUKM | Ekosistem Inovasi Teknologi untuk Koperasi dan UKM",
-    "description": "AVITEK KUKM mempertemukan koperasi, UKM, kampus, industri, pemerintah, dan mitra untuk menerapkan inovasi teknologi yang relevan dan berkelanjutan.",
+    "description": "AVITEK KUKM melanjutkan hasil proyek ODA Smart Factory Korea–Indonesia untuk mendorong transformasi digital koperasi dan UKM lewat kolaborasi teknologi dan pelatihan.",
     "fullName": "Asosiasi Inovasi Teknologi Koperasi dan UKM",
     "tagline": "Kolaborasi, inovasi, bisnis"
   },
@@ -16,7 +16,6 @@
     "insightsStoriesSub": "Koperasi dan UKM yang sudah menerapkan smart factory",
     "insightsTrack": "Jejak proyek ODA",
     "insightsTrackSub": "Perjalanan 2023–2026",
-    "events": "Acara",
     "join": "Gabung AVITEK",
     "menuOpen": "Buka menu",
     "menuClose": "Tutup menu",
@@ -27,8 +26,12 @@
     },
     "aboutProfile": "Profil AVITEK",
     "aboutProfileSub": "Jejak proyek dan makna logo",
-    "aboutFounders": "Pendiri",
-    "aboutFoundersSub": "Orang-orang di balik AVITEK KUKM"
+    "aboutFounders": "Pendiri & Penasihat",
+    "aboutFoundersSub": "Orang-orang di balik AVITEK KUKM",
+    "programs": "Program",
+    "programsSub": "Yang sudah dan akan dikerjakan",
+    "training": "Pelatihan",
+    "trainingSub": "Smart factory untuk 4 level peserta"
   },
   "hero": {
     "badge": "Diluncurkan 3 November 2026",
@@ -166,14 +169,14 @@
   },
   "about": {
     "metaTitle": "Tentang — AVITEK KUKM",
-    "metaDescription": "Profil AVITEK KUKM: jejak proyek Smart Factory Korea–Indonesia, makna logo, dan para pendiri.",
+    "metaDescription": "Profil AVITEK KUKM: tujuan, fungsi, anggota awal, jejak proyek Smart Factory Korea–Indonesia, makna logo, dan para pendiri.",
     "kicker": "Tentang AVITEK KUKM",
     "title": "Menjaga pembelajaran, memperluas kolaborasi.",
     "intro": "AVITEK KUKM dibangun sebagai wadah kolaborasi inovasi teknologi untuk koperasi dan UKM Indonesia. Kami menghubungkan pengalaman lapangan, keahlian, teknologi, riset, dan peluang kemitraan agar transformasi digital dapat berlangsung lebih terarah dan berkelanjutan."
   },
   "founders": {
-    "metaTitle": "Pendiri — AVITEK KUKM",
-    "metaDescription": "Mengenal para pendiri AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
+    "metaTitle": "Pendiri & Penasihat — AVITEK KUKM",
+    "metaDescription": "Mengenal para pendiri dan Penasihat Kehormatan Internasional AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
     "kicker": "Pendiri",
     "title": "Orang-orang di balik AVITEK KUKM",
     "intro": "Para pendiri AVITEK KUKM berasal dari kalangan akademisi dan pelaku usaha teknologi. Berikut sebagian dari mereka.",
@@ -224,67 +227,6 @@
       {
         "title": "Advokasi kebijakan",
         "text": "Data dan pengalaman anggota disampaikan ke pemerintah sebagai masukan program digitalisasi."
-      }
-    ]
-  },
-  "program": {
-    "kicker": "Program strategis",
-    "title": "Empat bidang kerja AVITEK",
-    "intro": "Setiap bidang punya peran yang jelas, dari menghasilkan pengetahuan sampai mencetak tenaga ahli.",
-    "more": "Selengkapnya",
-    "cards": [
-      {
-        "role": "Pusat kajian",
-        "title": "Riset & Inovasi Teknologi",
-        "text": "Kajian penerapan smart factory, IoT, dan analitik data yang pas untuk skala koperasi dan UKM."
-      },
-      {
-        "role": "Pelaksana",
-        "title": "Pendampingan Implementasi",
-        "text": "Pendampingan lanjutan bagi 30 penerima manfaat dan perluasan ke koperasi dan UKM baru."
-      },
-      {
-        "role": "Pembangun jejaring",
-        "title": "Kemitraan & Kerja Sama Internasional",
-        "text": "Kerja sama dengan INNOBIZ Association, industri nasional, dan lembaga pemerintah."
-      },
-      {
-        "role": "Penguat kapasitas",
-        "title": "Pelatihan & Sertifikasi",
-        "text": "Kelas dan sertifikasi tenaga ahli smart factory bersama Smart Factory Training Center."
-      }
-    ]
-  },
-  "steps": {
-    "kicker": "Program prioritas tahun pertama",
-    "title": "Lima langkah awal",
-    "intro": "Urutan kerja AVITEK sejak peluncuran sampai platform kolaborasi berjalan.",
-    "more": "Lihat semua program",
-    "items": [
-      {
-        "title": "Peluncuran & MoU dengan INNOBIZ",
-        "text": "Peresmian AVITEK KUKM dan penandatanganan nota kesepahaman dengan INNOBIZ Association Korea.",
-        "tag": "3 November 2026"
-      },
-      {
-        "title": "Peta jalan asosiasi",
-        "text": "Menyusun prioritas lima tahun bersama anggota pendiri, mitra, dan pemerintah.",
-        "tag": "Direncanakan"
-      },
-      {
-        "title": "Pendampingan lanjutan 30 penerima manfaat",
-        "text": "Memastikan sistem smart factory yang sudah terpasang tetap dipakai dan dikembangkan.",
-        "tag": "Direncanakan"
-      },
-      {
-        "title": "Kelas publik Smart Factory Training Center",
-        "text": "Membuka pelatihan untuk koperasi, UKM, dan industri di luar penerima manfaat proyek.",
-        "tag": "Terbuka untuk kolaborasi"
-      },
-      {
-        "title": "Platform anggota & direktori",
-        "text": "Ruang daring untuk direktori anggota, berbagi studi kasus, dan mencari mitra proyek.",
-        "tag": "Direncanakan"
       }
     ]
   },
@@ -379,8 +321,6 @@
     "cta": "Ajukan kemitraan"
   },
   "agenda": {
-    "kicker": "Arsip acara",
-    "title": "Peluncuran AVITEK KUKM",
     "intro": "Peluncuran AVITEK KUKM berlangsung dalam Korea–Indonesia Smart Factory Project Report, Dissemination and Appreciation Forum.",
     "day": "03",
     "month": "November 2026",
@@ -459,7 +399,6 @@
         "sub": ""
       }
     ],
-    "showAll": "Tampilkan agenda lengkap",
     "hideAll": "Sembunyikan agenda lengkap",
     "note": "Ini adalah susunan acara yang direncanakan sebelum hari pelaksanaan. Pelaksanaannya dapat berbeda."
   },
@@ -486,6 +425,15 @@
         "msg": "Usulan kerja sama",
         "submit": "Kirim pengajuan",
         "ok": "Pengajuan kemitraan terkirim"
+      },
+      "pelatihan": {
+        "label": "Daftar minat pelatihan",
+        "hint": "Smart factory untuk 4 level peserta",
+        "title": "Daftar minat pelatihan smart factory",
+        "sub": "Pilih level peserta dan ceritakan kebutuhan pelatihan Anda. Pengisian formulir ini belum berarti terdaftar di kelas. Kolom bertanda * wajib diisi.",
+        "msg": "Apa yang ingin dipelajari tim Anda?",
+        "submit": "Kirim minat pelatihan",
+        "ok": "Minat pelatihan Anda telah diterima"
       }
     },
     "fields": {
@@ -494,7 +442,9 @@
       "email": "Email",
       "wa": "Nomor WhatsApp",
       "category": "Kategori",
-      "consent": "Saya setuju data ini diproses AVITEK KUKM untuk keperluan keanggotaan dan komunikasi, sesuai <link>Kebijakan Privasi</link>."
+      "trainingLevel": "Level peserta",
+      "trainingLevelPlaceholder": "Pilih level",
+      "consent": "Saya setuju data ini diproses AVITEK KUKM untuk keperluan keanggotaan, pelatihan, dan komunikasi, sesuai <link>Kebijakan Privasi</link>."
     },
     "categories": [
       "Koperasi",
@@ -526,8 +476,7 @@
     ],
     "colContact": "Kontak",
     "copyright": "© 2026 AVITEK KUKM – Asosiasi Inovasi Teknologi Koperasi & UKM",
-    "privacy": "Kebijakan privasi",
-    "mockFlag": "Mockup v0.4 bilingual, belum final"
+    "privacy": "Kebijakan privasi"
   },
   "privacy": {
     "metaTitle": "Kebijakan Privasi — AVITEK KUKM",
@@ -551,9 +500,9 @@
         "title": "Tujuan penggunaan",
         "text": "Data dipakai untuk:",
         "items": [
-          "Memproses pendaftaran anggota dan pengajuan kemitraan.",
+          "Memproses pendaftaran anggota, pengajuan kemitraan, dan minat pelatihan.",
           "Mencatat konfirmasi kehadiran acara.",
-          "Menghubungi Anda tentang keanggotaan, kemitraan, dan acara AVITEK KUKM.",
+          "Menghubungi Anda tentang keanggotaan, kemitraan, pelatihan, dan acara AVITEK KUKM.",
           "Mencegah spam dan penyalahgunaan formulir."
         ]
       },
@@ -574,6 +523,7 @@
         "text": "Data disimpan selama diperlukan:",
         "items": [
           "Pendaftaran anggota dan pengajuan kemitraan: selama keanggotaan atau kerja sama berjalan, atau sampai Anda meminta penghapusan.",
+          "Minat pelatihan: selama program pelatihan berjalan, atau sampai Anda meminta penghapusan.",
           "Konfirmasi kehadiran: dihapus 1 tahun setelah acara."
         ]
       },
@@ -590,5 +540,179 @@
         "text": "Jika kebijakan ini berubah, versi terbaru dan tanggal berlakunya akan ditampilkan di halaman ini."
       }
     ]
+  },
+  "aboutGoals": {
+    "kicker": "Tujuan perkumpulan",
+    "title": "Empat tujuan AVITEK KUKM",
+    "intro": "Tujuan ini dirumuskan para pendiri sebagai arah kerja asosiasi.",
+    "items": [
+      {
+        "title": "Mendorong transformasi digital koperasi dan UKM",
+        "text": "Mendorong dan memfasilitasi adopsi smart factory, Industry 4.0, IoT, AI, otomasi, dan teknologi terkini lainnya untuk meningkatkan produktivitas, efisiensi, kualitas produk, dan daya saing di pasar nasional maupun global."
+      },
+      {
+        "title": "Menjadi platform kolaborasi teknologi Indonesia dengan negara lain, terutama Korea Selatan",
+        "text": "Menjadi wadah kolaborasi koperasi dan UKM Indonesia, pemerintah, perguruan tinggi, industri, penyedia teknologi, serta mitra Korea Selatan atau negara lain untuk mengembangkan, mengadopsi, dan mereplikasi teknologi dan praktik baik smart factory."
+      },
+      {
+        "title": "Membangun ekosistem dan pusat pembelajaran smart factory",
+        "text": "Mengembangkan pembelajaran dan pendampingan melalui pelatihan, sertifikasi, konsultasi, knowledge sharing, demonstration factory/living lab, dan transfer teknologi, agar koperasi dan UKM bertransformasi secara bertahap dan berkelanjutan."
+      },
+      {
+        "title": "Memperkuat inovasi, standardisasi, dan kebijakan teknologi",
+        "text": "Mendorong riset terapan, inovasi, standardisasi, model implementasi smart factory, serta rekomendasi kebijakan bagi pemerintah dan pemangku kepentingan untuk memperluas penerapannya di koperasi dan UKM Indonesia."
+      }
+    ]
+  },
+  "aboutFunctions": {
+    "kicker": "Fungsi perkumpulan",
+    "title": "Empat fungsi AVITEK KUKM",
+    "intro": "Cara AVITEK menjalankan tujuannya sehari-hari.",
+    "items": [
+      {
+        "role": "Akselerator",
+        "title": "Fasilitasi dan akselerasi teknologi",
+        "text": "Mempercepat adopsi smart factory, AI, IoT, otomasi, dan digitalisasi sesuai kebutuhan dan tingkat kesiapan tiap anggota."
+      },
+      {
+        "role": "Penghubung",
+        "title": "Kolaborasi dan transfer teknologi",
+        "text": "Menghubungkan koperasi, UKM, pemerintah, perguruan tinggi, industri, penyedia teknologi, dan mitra luar negeri untuk business matching, transfer teknologi, dan berbagi praktik baik."
+      },
+      {
+        "role": "Penguat kapasitas",
+        "title": "Pengembangan kapasitas dan pendampingan",
+        "text": "Pelatihan, sertifikasi, konsultasi, pendampingan, dan knowledge sharing bagi pengurus koperasi, pelaku UKM, tenaga teknis, dan pendamping."
+      },
+      {
+        "role": "Penggerak ekosistem",
+        "title": "Advokasi, inovasi, dan pengembangan ekosistem",
+        "text": "Riset terapan, standardisasi, model smart factory, dan rekomendasi kebijakan, sekaligus mendukung replikasi dan keberlanjutan hasil hibah ODA Korea Selatan dan hibah lainnya di berbagai daerah."
+      }
+    ]
+  },
+  "membership": {
+    "kicker": "Anggota awal",
+    "title": "Siapa saja yang membentuk AVITEK",
+    "intro": "Anggota awal mempertemukan kampus, pemerintah, dunia usaha, mitra Korea, dan penerima manfaat proyek ODA.",
+    "items": [
+      {
+        "value": "15",
+        "label": "Pendiri",
+        "text": "Dari BINUS University, Kementerian Koperasi, Kementerian UMKM, KADIN, APINDO, dan pelaku usaha"
+      },
+      {
+        "value": "4",
+        "label": "Penasihat Kehormatan Internasional",
+        "text": "Warga negara Korea Selatan"
+      },
+      {
+        "value": "10",
+        "label": "Koperasi",
+        "text": "Penerima manfaat proyek ODA Smart Factory"
+      },
+      {
+        "value": "20",
+        "label": "UKM",
+        "text": "Penerima manfaat proyek ODA Smart Factory"
+      }
+    ]
+  },
+  "legal": {
+    "status": "Status badan hukum: akta notaris pendirian perkumpulan sedang dalam tahap penyelesaian."
+  },
+  "advisors": {
+    "kicker": "Penasihat",
+    "title": "Penasihat Kehormatan Internasional",
+    "intro": "Empat penasihat dari Korea Selatan mendampingi arah kerja sama internasional AVITEK.",
+    "pending": "Profil penasihat menyusul setelah data dan persetujuan lengkap."
+  },
+  "programs": {
+    "metaTitle": "Program — AVITEK KUKM",
+    "metaDescription": "Program AVITEK KUKM yang sudah terlaksana dan yang direncanakan, termasuk pelatihan smart factory untuk empat level peserta.",
+    "kicker": "Program",
+    "title": "Dari peluncuran ke pelaksanaan",
+    "intro": "Apa yang sudah dikerjakan AVITEK dan apa yang sedang direncanakan.",
+    "doneTitle": "Sudah terlaksana",
+    "done": [
+      {
+        "title": "Pembentukan perkumpulan",
+        "text": "AVITEK KUKM dibentuk dengan akta notaris, yang saat ini dalam tahap penyelesaian."
+      },
+      {
+        "title": "Peluncuran bersama Menteri Koperasi",
+        "text": "Diluncurkan bersama Menteri Koperasi RI Ferry Juliantono pada 3 November 2026, bersamaan dengan penutupan proyek ODA Smart Factory, dihadiri Duta Besar Korea Selatan dan Chairman INNOBIZ Association."
+      },
+      {
+        "title": "MoU dengan INNOBIZ Association",
+        "text": "Penandatanganan nota kesepahaman dengan INNOBIZ Association, Korea Selatan."
+      }
+    ],
+    "plannedTitle": "Rencana program",
+    "plannedNote": "Semua butir di bawah masih rencana dan belum berjalan.",
+    "groups": [
+      {
+        "title": "Kemitraan kelembagaan",
+        "items": [
+          "PKS dengan Kementerian Koperasi dan Kementerian UMKM agar AVITEK menjadi mitra pelaksana program pemerintah.",
+          "PKS dengan BINUS @Bekasi untuk penggunaan Smart Factory Training Center (SFTC).",
+          "MoU dengan Kementerian Perindustrian untuk memakai PIDI 4.0 sebagai tempat pelatihan koperasi dan UKM.",
+          "MoU dengan KADIN, APINDO, dan PII untuk memperluas jangkauan program."
+        ]
+      },
+      {
+        "title": "Business matching internasional",
+        "items": [
+          "Penjajakan business matching dengan koperasi dan UKM di Korea Selatan, Tiongkok, dan Jepang, misalnya di sektor perikanan, peternakan, dan pertanian."
+        ]
+      },
+      {
+        "title": "Pelatihan dan sertifikasi",
+        "items": [
+          "Pelatihan smart factory di SFTC dengan materi yang sudah siap untuk empat level peserta.",
+          "Modul pelatihan tambahan sesuai kebutuhan koperasi dan UKM, misalnya PLC.",
+          "Sertifikasi kompetensi smart factory dan teknologi terkini untuk meningkatkan daya saing koperasi dan UKM."
+        ]
+      },
+      {
+        "title": "Akses pembiayaan inovasi",
+        "items": [
+          "Kajian sertifikat inovasi yang dapat mendukung akses pembiayaan, belajar dari praktik di Korea Selatan."
+        ]
+      }
+    ],
+    "seeAll": "Lihat semua program"
+  },
+  "training": {
+    "kicker": "Pelatihan smart factory",
+    "title": "Satu kurikulum, empat level peserta",
+    "intro": "Materi pelatihan di Smart Factory Training Center sudah siap untuk setiap peran di koperasi dan UKM.",
+    "status": "Jadwal kelas akan diumumkan.",
+    "levels": [
+      {
+        "title": "CEO",
+        "text": "Pemilik dan pimpinan usaha yang memutuskan arah transformasi."
+      },
+      {
+        "title": "Tim strategis",
+        "text": "Tim pengembangan yang menyusun peta jalan bersama CEO."
+      },
+      {
+        "title": "Supervisor",
+        "text": "Pengawas produksi yang memimpin perubahan di lantai pabrik."
+      },
+      {
+        "title": "Operator dan teknisi",
+        "text": "Pelaksana yang mengoperasikan dan merawat sistem sehari-hari."
+      }
+    ],
+    "cta": "Daftar minat pelatihan"
+  },
+  "launchRecap": {
+    "kicker": "Peluncuran",
+    "title": "AVITEK KUKM telah diluncurkan",
+    "text": "Pada 3 November 2026, AVITEK KUKM diluncurkan bersama Menteri Koperasi RI Ferry Juliantono di Auditorium Lantai 2 Kementerian Koperasi, bersamaan dengan penutupan proyek ODA Smart Factory. Acara dihadiri Duta Besar Korea Selatan untuk Indonesia dan Chairman INNOBIZ Association, serta ditandai penandatanganan MoU AVITEK–INNOBIZ.",
+    "agendaToggle": "Lihat susunan acara peluncuran",
+    "photosPending": "Dokumentasi foto menyusul."
   }
 }

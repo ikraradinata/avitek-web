@@ -5,7 +5,8 @@ import { cn } from "@/lib/utils";
 
 // Cincin emas untuk Ketua, teal untuk pendiri lain, mengikuti poster peluncuran
 export function FounderCard({ founder }: Readonly<{ founder: Founder }>) {
-  const t = useTranslations(`founders.items.${founder.slug}`);
+  const namespace = founder.group === "advisor" ? "advisors" : "founders";
+  const t = useTranslations(`${namespace}.items.${founder.slug}`);
   const ring = founder.chair ? "ring-gold" : "ring-teal";
 
   return (

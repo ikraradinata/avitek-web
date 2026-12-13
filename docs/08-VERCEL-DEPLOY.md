@@ -18,10 +18,9 @@ Masih di halaman yang sama, buka **Environment Variables**. Tambahkan satu per s
 | `GOOGLE_SCRIPT_URL` | Salin dari `.env.local` |
 | `GOOGLE_SCRIPT_SECRET` | Salin dari `.env.local` |
 | `IP_HASH_SALT` | Salin dari `.env.local` |
-| `NEXT_PUBLIC_SHOW_PROPOSED` | `false` |
 | `ENABLE_EXPERIMENTAL_COREPACK` | `1` |
 
-`NEXT_PUBLIC_SHOW_PROPOSED` bernilai `false` menyembunyikan Program dan Lima Langkah. Ganti menjadi `true` setelah pengurus menyetujui isinya, lalu deploy ulang.
+Variabel `NEXT_PUBLIC_SHOW_PROPOSED` tidak dipakai lagi sejak v0.5. Jika masih ada di Vercel, boleh dihapus.
 
 `ENABLE_EXPERIMENTAL_COREPACK` membuat Vercel memakai versi pnpm yang sama dengan laptop.
 

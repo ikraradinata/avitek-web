@@ -4,7 +4,6 @@ import { FooterWave } from "@/components/graphics/FooterWave";
 import { JoinPathLink } from "@/components/sections/JoinPathLink";
 import { CONTACT_EMAIL, FOOTER_MENU, FOOTER_MORE_HASHES } from "@/config/structure";
 import { Link } from "@/i18n/navigation";
-import { SHOW_PROPOSED } from "@/lib/flags";
 
 const FOOTER_LINK = "no-underline hover:text-white hover:underline";
 const COLUMN_TITLE = "mb-3.5 text-[.98rem] font-bold tracking-normal text-gold";
@@ -13,12 +12,9 @@ export function SiteFooter() {
   const t = useTranslations("footer");
   const nav = useTranslations("nav");
   const meta = useTranslations("meta");
+  const legal = useTranslations("legal");
   const moreLinks = t.raw("moreLinks") as string[];
   const values = t.raw("values") as string[];
-  // Bagian Program ikut disembunyikan oleh SHOW_PROPOSED
-  const menu = FOOTER_MENU.filter(
-    ({ labelKey }) => SHOW_PROPOSED || labelKey !== "program",
-  );
 
   return (
     <footer className="relative overflow-hidden bg-navy-deep pb-7 pt-16 text-[.95rem] text-on-dark-muted">
@@ -57,7 +53,7 @@ export function SiteFooter() {
           <div>
             <h2 className={COLUMN_TITLE}>{t("colMenu")}</h2>
             <ul className="grid gap-[9px]">
-              {menu.map(({ labelKey, href }) => (
+              {FOOTER_MENU.map(({ labelKey, href }) => (
                 <li key={labelKey}>
                   <Link href={href} className={FOOTER_LINK}>
                     {nav(labelKey)}
@@ -118,7 +114,8 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="mt-[52px] border-t border-white/[.12] pt-[22px] text-[.88rem]">
-          {t("copyright")}
+          <p className="mb-1.5 text-[.82rem]">{legal("status")}</p>
+          <p>{t("copyright")}</p>
         </div>
       </div>
     </footer>

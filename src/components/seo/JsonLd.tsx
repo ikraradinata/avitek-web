@@ -30,7 +30,7 @@ export async function JsonLd({ locale }: Readonly<{ locale: string }>) {
         eventStatus: "https://schema.org/EventScheduled",
         eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
         inLanguage: locale,
-        url: `${SITE_URL}/${locale}#acara`,
+        url: `${SITE_URL}/${locale}#peluncuran`,
         image: `${SITE_URL}/og-${locale}.png`,
         location: { "@type": "Place", name: agenda("where"), address: agenda("where") },
         organizer: { "@id": organization["@id"] },

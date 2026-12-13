@@ -3,15 +3,15 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { AgendaSection } from "@/components/sections/AgendaSection";
 import { Beneficiaries } from "@/components/sections/Beneficiaries";
 import { EcosystemSection } from "@/components/sections/EcosystemSection";
-import { FirstSteps } from "@/components/sections/FirstSteps";
 import { FoundersTeaser } from "@/components/sections/FoundersTeaser";
+import { FunctionGrid } from "@/components/sections/FunctionGrid";
 import { Hero } from "@/components/sections/Hero";
 import { JoinSection } from "@/components/sections/JoinSection";
 import { PartnerGroups } from "@/components/sections/PartnerGroups";
-import { ProgramSection } from "@/components/sections/ProgramSection";
+import { ProgramHighlights } from "@/components/sections/ProgramHighlights";
 import { ProjectTimeline } from "@/components/sections/ProjectTimeline";
+import { TrainingLevels } from "@/components/sections/TrainingLevels";
 import { WhySection } from "@/components/sections/WhySection";
-import { SHOW_PROPOSED } from "@/lib/flags";
 
 // Beri waktu Server Action menunggu balasan Apps Script
 export const maxDuration = 20;
@@ -31,8 +31,9 @@ export default function HomePage({
       <WhySection />
       <FoundersTeaser />
       <EcosystemSection />
-      {SHOW_PROPOSED && <ProgramSection />}
-      {SHOW_PROPOSED && <FirstSteps />}
+      <FunctionGrid />
+      <ProgramHighlights />
+      <TrainingLevels />
       <Beneficiaries />
       <PartnerGroups />
       <AgendaSection />
