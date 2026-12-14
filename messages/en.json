@@ -28,6 +28,8 @@
     "aboutProfileSub": "Project journey and logo meaning",
     "aboutFounders": "Founders & Advisors",
     "aboutFoundersSub": "The people behind AVITEK KUKM",
+    "aboutBoard": "Board",
+    "aboutBoardSub": "Organization chart and board members",
     "programs": "Programs",
     "programsSub": "What we've done and what's next",
     "training": "Training",
@@ -201,6 +203,45 @@
       "sunardi": {
         "role": "Founder",
         "affiliation": "Co-Founder & CEO, SUNEDU ID"
+      }
+    },
+    "roleDefault": "Founder"
+  },
+  "board": {
+    "metaTitle": "Board — AVITEK KUKM",
+    "metaDescription": "Organization chart and board members of AVITEK KUKM, the Association of Technology Innovation for Cooperatives and SMEs.",
+    "kicker": "Organization",
+    "title": "AVITEK KUKM board",
+    "intro": "The founders and board members who run AVITEK KUKM together.",
+    "chartKicker": "Organization chart",
+    "chartTitle": "How the board is organized",
+    "chartIntro": "Lines of coordination from the chairperson to the working divisions.",
+    "membersKicker": "Board members",
+    "membersTitle": "The people on the board",
+    "membersIntro": "Listed in the order set by the board.",
+    "count": "{count, plural, one {# person} other {# people}}",
+    "pending": "Name to be announced",
+    "roles": {
+      "chair": "Chairperson",
+      "viceChair": "Vice Chairperson",
+      "secretary": "Secretary",
+      "treasurer": "Treasurer",
+      "divisionHead": "Head of Division"
+    },
+    "units": {
+      "division1": "Division 1",
+      "division2": "Division 2",
+      "division3": "Division 3",
+      "division4": "Division 4"
+    },
+    "groups": {
+      "founders": {
+        "title": "Founding board members",
+        "desc": "The fifteen founders of AVITEK KUKM."
+      },
+      "members": {
+        "title": "Board members",
+        "desc": "Board members from outside the founding group."
       }
     }
   },

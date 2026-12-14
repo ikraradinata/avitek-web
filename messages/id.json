@@ -28,6 +28,8 @@
     "aboutProfileSub": "Jejak proyek dan makna logo",
     "aboutFounders": "Pendiri & Penasihat",
     "aboutFoundersSub": "Orang-orang di balik AVITEK KUKM",
+    "aboutBoard": "Pengurus",
+    "aboutBoardSub": "Struktur organisasi dan susunan pengurus",
     "programs": "Program",
     "programsSub": "Yang sudah dan akan dikerjakan",
     "training": "Pelatihan",
@@ -201,6 +203,45 @@
       "sunardi": {
         "role": "Pendiri",
         "affiliation": "Salah satu Pendiri & CEO, SUNEDU ID"
+      }
+    },
+    "roleDefault": "Pendiri"
+  },
+  "board": {
+    "metaTitle": "Pengurus — AVITEK KUKM",
+    "metaDescription": "Struktur organisasi dan susunan pengurus AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
+    "kicker": "Struktur organisasi",
+    "title": "Pengurus AVITEK KUKM",
+    "intro": "Para pendiri dan pengurus yang bersama-sama menjalankan AVITEK KUKM.",
+    "chartKicker": "Bagan organisasi",
+    "chartTitle": "Pembagian peran pengurus",
+    "chartIntro": "Garis koordinasi dari ketua hingga bidang kerja.",
+    "membersKicker": "Susunan pengurus",
+    "membersTitle": "Orang-orang di dalamnya",
+    "membersIntro": "Urutan mengikuti susunan yang ditetapkan pengurus.",
+    "count": "{count, plural, other {# orang}}",
+    "pending": "Nama menyusul",
+    "roles": {
+      "chair": "Ketua",
+      "viceChair": "Wakil Ketua",
+      "secretary": "Sekretaris",
+      "treasurer": "Bendahara",
+      "divisionHead": "Ketua Bidang"
+    },
+    "units": {
+      "division1": "Bidang 1",
+      "division2": "Bidang 2",
+      "division3": "Bidang 3",
+      "division4": "Bidang 4"
+    },
+    "groups": {
+      "founders": {
+        "title": "Pengurus pendiri",
+        "desc": "Lima belas pendiri AVITEK KUKM."
+      },
+      "members": {
+        "title": "Pengurus",
+        "desc": "Pengurus di luar jajaran pendiri."
       }
     }
   },

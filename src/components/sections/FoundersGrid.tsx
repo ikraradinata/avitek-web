@@ -2,13 +2,16 @@ import { useTranslations } from "next-intl";
 import { FounderCard } from "@/components/sections/FounderCard";
 import { FOUNDER_TOTAL, FOUNDERS } from "@/config/founders";
 
-export function FoundersGrid() {
+// `limit`: tampilkan hanya sekian pendiri pertama (potongan di beranda),
+// sisanya diringkas di kartu "+N"
+export function FoundersGrid({ limit }: Readonly<{ limit?: number }>) {
   const t = useTranslations("founders");
-  const remaining = FOUNDER_TOTAL - FOUNDERS.length;
+  const shown = limit ? FOUNDERS.slice(0, limit) : FOUNDERS;
+  const remaining = FOUNDER_TOTAL - shown.length;
 
   return (
     <ul className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
-      {FOUNDERS.map((founder) => (
+      {shown.map((founder) => (
         <FounderCard key={founder.slug} founder={founder} />
       ))}
       {/* Penanda pendiri yang profilnya belum diisi, hilang sendiri jika sudah lengkap */}
@@ -20,7 +23,10 @@ export function FoundersGrid() {
             </span>
           </div>
           <h3 className="text-[1.12rem]">{t("moreCard")}</h3>
-          <p className="mt-1 text-[.86rem] text-slate-muted">{t("moreCardSub")}</p>
+          {/* "Profil menyusul" hanya jika profilnya memang belum ada */}
+          {shown.length === FOUNDERS.length && (
+            <p className="mt-1 text-[.86rem] text-slate-muted">{t("moreCardSub")}</p>
+          )}
         </li>
       )}
     </ul>

@@ -51,6 +51,12 @@ export function SiteHeader() {
                   {t("aboutFoundersSub")}
                 </small>
               </Link>
+              <Link href="/tentang/pengurus" className={DROPDOWN_LINK}>
+                <span>{t("aboutBoard")}</span>
+                <small className="block text-[.8rem] text-slate-muted">
+                  {t("aboutBoardSub")}
+                </small>
+              </Link>
             </NavDropdown>
           </li>
           <li>

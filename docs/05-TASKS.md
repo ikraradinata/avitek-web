@@ -82,7 +82,12 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 - [x] **T-46** SEO: metadata `/program`, sitemap, hreflang, `meta.description` (paket T-34)
 - [x] **T-47** Bersihkan kunci messages lama yang tidak terpakai (paket T-35)
 - [x] **T-48** QA lokal selesai, deskripsi PR di `docs/PR-v0.5.md` (paket T-36)
-- [ ] **T-48b** Push branch, cek deploy preview Vercel, lalu merge (oleh pemilik, setelah syarat di PR terpenuhi)
+- [x] **T-48b** Push branch, cek deploy preview Vercel, lalu merge (oleh pemilik, setelah syarat di PR terpenuhi)
+
+## M11 — Halaman Pengurus
+- [x] **T-49** Layout halaman `/tentang/pengurus` (`/en/about/board`) mengikuti pola halaman pengurus INOPI: bagan organisasi, kartu per kelompok, penasihat. Nama dan urutan 21 pengurus masuk (branch `feat/halaman-pengurus`)
+- [ ] **T-50** Isi jabatan, gelar, instansi, foto, dan izin tampil dari `docs/10-DATA-PENGURUS.md`; ganti bagan contoh dengan struktur resmi
+- [ ] **T-51** Persetujuan teks halaman (bagian D), keputusan redirect `/tentang/pendiri`, lalu merge
 
 ## Catatan risiko jadwal
 - Jika peninjau EN belum selesai pada Senin sore, **tayangkan dengan EN draf**. Draf sudah disusun hati-hati dan lebih baik daripada tidak ada halaman EN saat delegasi Korea hadir. Perbaiki setelah acara.

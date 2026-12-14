@@ -20,7 +20,7 @@ export function FoundersTeaser() {
             {t("teaserCta")}
           </Link>
         </div>
-        <FoundersGrid />
+        <FoundersGrid limit={4} />
       </div>
     </section>
   );
