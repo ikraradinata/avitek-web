@@ -212,36 +212,62 @@
     "metaDescription": "Organization chart and board members of AVITEK KUKM, the Association of Technology Innovation for Cooperatives and SMEs.",
     "kicker": "Organization",
     "title": "AVITEK KUKM board",
-    "intro": "The founders and board members who run AVITEK KUKM together.",
-    "chartKicker": "Organization chart",
-    "chartTitle": "How the board is organized",
-    "chartIntro": "Lines of coordination from the chairperson to the working divisions.",
-    "membersKicker": "Board members",
-    "membersTitle": "The people on the board",
+    "intro": "The core board, councils, and directorates that run AVITEK KUKM together.",
+    "chartTitle": "Organization chart",
+    "councilsKicker": "Councils and Advisors",
+    "councilsIntro": "Advise, oversee, and guide the board.",
+    "membersKicker": "Founders and board members",
+    "membersTitle": "Board profiles",
     "membersIntro": "Listed in the order set by the board.",
     "count": "{count, plural, one {# person} other {# people}}",
     "pending": "Name to be announced",
     "roles": {
       "chair": "Chairperson",
       "viceChair": "Vice Chairperson",
-      "secretary": "Secretary",
+      "secretary": "Secretary General",
       "treasurer": "Treasurer",
-      "divisionHead": "Head of Division"
-    },
-    "units": {
-      "division1": "Division 1",
-      "division2": "Division 2",
-      "division3": "Division 3",
-      "division4": "Division 4"
+      "director": "Director",
+      "deputyDirector": "Deputy Director"
     },
     "groups": {
-      "founders": {
-        "title": "Founding board members",
-        "desc": "The fifteen founders of AVITEK KUKM."
+      "core": {
+        "title": "Core board"
       },
-      "members": {
-        "title": "Board members",
-        "desc": "Board members from outside the founding group."
+      "patrons": {
+        "title": "Board of Patrons",
+        "desc": "Provides direction and strategic counsel to the board."
+      },
+      "supervisors": {
+        "title": "Supervisory Board",
+        "desc": "Oversees program delivery and the association's finances."
+      },
+      "advisors": {
+        "title": "International Honorary Advisors",
+        "desc": "Four advisors from South Korea guide AVITEK's international cooperation."
+      },
+      "directorates": {
+        "title": "Directorates",
+        "desc": "Directorate names and members to be announced."
+      },
+      "directorate1": {
+        "title": "Directorate 1"
+      },
+      "directorate2": {
+        "title": "Directorate 2"
+      },
+      "directorate3": {
+        "title": "Directorate 3"
+      },
+      "directorate4": {
+        "title": "Directorate 4"
+      },
+      "otherFounders": {
+        "title": "Other founders",
+        "desc": "Positions to be announced."
+      },
+      "otherMembers": {
+        "title": "Other board members",
+        "desc": "Positions to be announced."
       }
     }
   },

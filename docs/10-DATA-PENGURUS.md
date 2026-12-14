@@ -3,92 +3,91 @@
 Lembar isian untuk halaman **Pengurus** di `/id/tentang/pengurus` dan `/en/about/board`. Layout halaman ini mengikuti pola halaman pengurus INOPI: bagan organisasi, lalu kartu orang per kelompok. Tempat datanya:
 
 - `src/config/founders.ts`: nama, gelar, inisial, izin tampil. **Urutan di file ini = urutan tampil.**
-- `src/config/board.ts`: jabatan per orang (`ROLE_BY_PERSON`) dan isi bagan (`CHART_LEVELS`).
-- `messages/id.json` dan `messages/en.json`: nama jabatan, nama bidang, judul kelompok, instansi.
+- `src/config/board.ts`: kursi Pengurus Inti, Dewan, dan Direktorat (`BOARD_CORE`, `BOARD_COUNCILS`, `BOARD_DIRECTORATES`).
+- `messages/id.json` dan `messages/en.json`: nama jabatan, nama dan fungsi kelompok.
 
-Status: **layout sudah jadi di branch `feat/halaman-pengurus`, belum di-merge.** Nama dan urutan sudah masuk (daftar dari pemilik, 15 Des 2026). Jabatan, gelar, instansi, dan izin tampil masih menunggu. Branch baru boleh di-merge setelah bagian A, C, dan D terisi.
+Status: **layout sudah jadi di branch `feat/halaman-pengurus`, belum di-merge.** Nama dan urutan sudah masuk (daftar dari pemilik, 15 Des 2026). Jabatan dan izin tampil masih menunggu. Branch baru boleh di-merge setelah bagian A, B/C (izin), dan D terisi.
 
 ## Aturan isi
 - **Nama** ditulis persis sesuai daftar dan tidak diterjemahkan. **Gelar hanya untuk Prof. Meyliana**; yang lain cukup nama tanpa gelar (arahan pemilik 15 Des 2026).
 - **Jabatan** memakai nama resmi sesuai AD/ART atau SK pengurus. Claude membuat draf EN untuk disetujui.
-- **Instansi** dalam ID dan EN. Jika hanya ada satu bahasa, Claude membuat draf bahasa lainnya.
+- **Instansi tidak ditampilkan** di halaman Pengurus (arahan pemilik 15 Des 2026).
 - **Foto:** persegi, minimal 800×800px, wajah di tengah, latar polos. Simpan di `public/founders/<slug>.jpg`.
 - **Izin:** persetujuan tertulis (email atau pesan) untuk menampilkan nama, gelar, jabatan, instansi, dan foto.
 
-## A. Bagan organisasi
-Bagan di layout masih **contoh**: Ketua → Wakil Ketua → Sekretaris + Bendahara → Bidang 1–4. Hanya Ketua yang sudah pasti. Isi struktur resminya di bawah. Tingkat dan jumlah kotak boleh berbeda dari contoh.
+## A. Struktur pengurus
+Layout memakai pola INOPI: **Pengurus Inti** (bagan), **Dewan Pembina** dan **Dewan Pengawas** (kolom samping), lalu **Direktorat**. Baru Ketua Umum yang pasti. Jumlah kursi dewan (3) dan direktorat (4 × 2) masih contoh tata letak. Tulis nama persis seperti di bagian B atau C.
 
-| Tingkat | Jabatan (nama resmi) | Nama pejabat | Atasan langsung |
-|---|---|---|---|
-| 1 | Ketua | Prof. Dr. Ir. Meyliana | – |
-| 2 | | | |
-| 3 | | | |
-| 3 | | | |
-| 4 | | | |
-| 4 | | | |
-| 4 | | | |
-| 4 | | | |
+**Pengurus Inti**
 
-Nama bidang kerja (jika ada):
+| Jabatan | Nama |
+|---|---|
+| Ketua Umum | Prof. Dr. Ir. Meyliana |
+| Wakil Ketua Umum | |
+| Sekretaris Jenderal | |
+| Bendahara Umum | |
 
-| No | Nama bidang (ID) | Nama bidang (EN, opsional) | Ketua bidang | Wakil/anggota bidang |
+**Dewan Pembina**: anggota (urut): ……
+
+**Dewan Pengawas**: anggota (urut): ……
+
+**Penasihat Kehormatan Internasional** (4 orang, WN Korea Selatan): kartunya sejajar dengan Dewan Pembina dan Dewan Pengawas. Nama, jabatan, dan izin tampil (urut): ……
+
+**Direktorat** (menyusul)
+
+| No | Nama direktorat (ID) | Nama direktorat (EN, opsional) | Direktur | Deputi Direktur |
 |---|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
 
-Apakah ada **dewan** (misalnya Dewan Pembina, Pengawas, atau Pakar)? ☐ Ya ☐ Tidak. Jika ya, sebutkan nama dewan, fungsinya dalam satu kalimat, dan anggotanya.
+Nama dan orang yang belum ditempatkan tampil di kelompok "Pendiri lainnya" atau "Pengurus lainnya", dan otomatis pindah setelah jabatannya diisi.
 
 ## B. Pengurus pendiri (15 orang)
-Urutan sesuai daftar dari pemilik. Nomor 1, 12, 13, dan 14 sudah punya instansi dari poster peluncuran 3 November 2026. Gelar hanya ditulis untuk Prof. Meyliana: S.Kom., MM, IPU, ASEAN Eng., CDMS, CBDMP, CME.
+Urutan sesuai daftar dari pemilik. Gelar hanya ditulis untuk Prof. Meyliana: S.Kom., MM, IPU, ASEAN Eng., CDMS, CBDMP, CME.
 
-| No | Nama | Jabatan di pengurus | Instansi (ID) | Instansi (EN) | Foto | Izin |
-|---|---|---|---|---|---|---|
-| 1 | Prof. Dr. Ir. Meyliana | Ketua | Profesor Sistem Informasi, BINUS University | Professor in Information Systems, BINUS University | ☐ | ☐ |
-| 2 | Daniel Asnur | | | | ☐ | ☐ |
-| 3 | Meliadi Sembiring | | | | ☐ | ☐ |
-| 4 | Nursidik | | | | ☐ | ☐ |
-| 5 | Rinto Pakungkas | | | | ☐ | ☐ |
-| 6 | Noerman Taufik | | | | ☐ | ☐ |
-| 7 | Subchan Gatot | | | | ☐ | ☐ |
-| 8 | Andre Mulpyana | | | | ☐ | ☐ |
-| 9 | Kieandy Susanto | | | | ☐ | ☐ |
-| 10 | Victor Osman | | | | ☐ | ☐ |
-| 11 | Anindhita Dewabharata | | | | ☐ | ☐ |
-| 12 | Ikrar Adinata Arin | | Dosen dan Peneliti, BINUS University | Lecturer & Researcher, BINUS University | ☐ | ☐ |
-| 13 | Idha Kristiana | | Pendiri & CEO, PT Viktori Aksara Teknologi Indonesia (V-TEKI) | Founder & CEO, PT Viktori Aksara Teknologi Indonesia (V-TEKI) | ☐ | ☐ |
-| 14 | Sunardi | | Salah satu Pendiri & CEO, SUNEDU ID | Co-Founder & CEO, SUNEDU ID | ☐ | ☐ |
-| 15 | Kevin Deniswara | | | | ☐ | ☐ |
+| No | Nama | Jabatan di pengurus | Foto | Izin |
+|---|---|---|---|---|
+| 1 | Prof. Dr. Ir. Meyliana | Ketua Umum | ☐ | ☐ |
+| 2 | Daniel Asnur | | ☐ | ☐ |
+| 3 | Meliadi Sembiring | | ☐ | ☐ |
+| 4 | Nursidik | | ☐ | ☐ |
+| 5 | Rinto Pakungkas | | ☐ | ☐ |
+| 6 | Noerman Taufik | | ☐ | ☐ |
+| 7 | Subchan Gatot | | ☐ | ☐ |
+| 8 | Andre Mulpyana | | ☐ | ☐ |
+| 9 | Kieandy Susanto | | ☐ | ☐ |
+| 10 | Victor Osman | | ☐ | ☐ |
+| 11 | Anindhita Dewabharata | | ☐ | ☐ |
+| 12 | Ikrar Adinata Arin | | ☐ | ☐ |
+| 13 | Idha Kristiana | | ☐ | ☐ |
+| 14 | Sunardi | | ☐ | ☐ |
+| 15 | Kevin Deniswara | | ☐ | ☐ |
 
 ## C. Pengurus non-pendiri (6 orang)
-| No | Nama | Jabatan di pengurus | Instansi (ID) | Instansi (EN) | Foto | Izin |
-|---|---|---|---|---|---|---|
-| 1 | M. Afivudin | | | | ☐ | ☐ |
-| 2 | Tutut Handayani | | | | ☐ | ☐ |
-| 3 | Noerlina | | | | ☐ | ☐ |
-| 4 | Robby Susanto | | | | ☐ | ☐ |
-| 5 | Maydian Sunarlie | | | | ☐ | ☐ |
-| 6 | Fadzal I. (nama lengkap: ………) | | | | ☐ | ☐ |
+| No | Nama | Jabatan di pengurus | Foto | Izin |
+|---|---|---|---|---|
+| 1 | M. Afivudin | | ☐ | ☐ |
+| 2 | Tutut Handayani | | ☐ | ☐ |
+| 3 | Noerlina | | ☐ | ☐ |
+| 4 | Robby Susanto | | ☐ | ☐ |
+| 5 | Maydian Sunarlie | | ☐ | ☐ |
+| 6 | Fadzal I. (nama lengkap: ………) | | ☐ | ☐ |
 
 ## D. Teks halaman yang perlu disetujui pengurus
-Semua teks di bawah masih **usulan Claude** (EN berstatus draf). Kunci messages ada di namespace `board` dan `nav`.
+Semua teks di bawah masih **usulan Claude** (EN berstatus draf). Nama jabatan mengikuti pola INOPI. Kunci messages ada di namespace `board` dan `nav`.
 
 | Kunci | ID (usulan) | EN (draf) |
 |---|---|---|
-| `nav.aboutBoard` | Pengurus | Board |
-| `nav.aboutBoardSub` | Struktur organisasi dan susunan pengurus | Organization chart and board members |
-| `board.kicker` | Struktur organisasi | Organization |
+| `nav.aboutBoard` | Pengurus · Struktur organisasi dan susunan pengurus | Board · Organization chart and board members |
 | `board.title` | Pengurus AVITEK KUKM | AVITEK KUKM board |
-| `board.intro` | Para pendiri dan pengurus yang bersama-sama menjalankan AVITEK KUKM. | The founders and board members who run AVITEK KUKM together. |
-| `board.chartTitle` | Pembagian peran pengurus | How the board is organized |
-| `board.chartIntro` | Garis koordinasi dari ketua hingga bidang kerja. | Lines of coordination from the chairperson to the working divisions. |
-| `board.membersTitle` | Orang-orang di dalamnya | The people on the board |
-| `board.membersIntro` | Urutan mengikuti susunan yang ditetapkan pengurus. | Listed in the order set by the board. |
-| `board.groups.founders` | Pengurus pendiri · Lima belas pendiri AVITEK KUKM. | Founding board members · The fifteen founders of AVITEK KUKM. |
-| `board.groups.members` | Pengurus · Pengurus di luar jajaran pendiri. | Board members · Board members from outside the founding group. |
-| `board.roles.*` | Ketua, Wakil Ketua, Sekretaris, Bendahara, Ketua Bidang | Chairperson, Vice Chairperson, Secretary, Treasurer, Head of Division |
+| `board.intro` | Pengurus inti, dewan, dan direktorat yang bersama-sama menjalankan AVITEK KUKM. | The core board, councils, and directorates that run AVITEK KUKM together. |
+| `board.councilsIntro` | Dewan dan Penasihat · Mendampingi, mengawasi, dan memberi arahan kepada pengurus. | Councils and Advisors · Advise, oversee, and guide the board. |
+| `board.groups.patrons` | Dewan Pembina · Memberi arahan dan pertimbangan strategis bagi pengurus. | Board of Patrons · Provides direction and strategic counsel to the board. |
+| `board.groups.supervisors` | Dewan Pengawas · Mengawasi pelaksanaan program dan pengelolaan keuangan asosiasi. | Supervisory Board · Oversees program delivery and the association's finances. |
+| `board.membersTitle` | Profil pengurus · Urutan mengikuti susunan yang ditetapkan pengurus. | Board profiles · Listed in the order set by the board. |
+| `board.roles.*` | Ketua Umum, Wakil Ketua Umum, Sekretaris Jenderal, Bendahara Umum, Direktur, Deputi Direktur | Chairperson, Vice Chairperson, Secretary General, Treasurer, Director, Deputy Director |
 
 ## E. Keputusan yang masih terbuka
 - **Halaman Pendiri:** setelah data lengkap, apakah `/tentang/pendiri` dialihkan ke halaman Pengurus? Usulan: ya, dengan redirect permanen, supaya tidak ada dua daftar yang sama.
-- **Penasihat Kehormatan Internasional:** tetap bagian tersendiri di bawah halaman Pengurus, atau masuk ke salah satu dewan?

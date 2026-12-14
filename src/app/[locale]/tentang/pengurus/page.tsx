@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { AdvisorsSection } from "@/components/sections/AdvisorsSection";
 import { BoardMembers } from "@/components/sections/BoardMembers";
 import { OrgChart } from "@/components/sections/OrgChart";
 import { PageHeader } from "@/components/ui/page-header";
@@ -20,7 +19,7 @@ export async function generateMetadata({
   );
 }
 
-// Halaman Pengurus: bagan organisasi, susunan pengurus, lalu penasihat
+// Halaman Pengurus: bagan organisasi (dengan Dewan dan Penasihat), lalu profil pengurus
 export default async function BoardPage({ params: { locale } }: PageProps) {
   setRequestLocale(locale);
   const t = await getTranslations("board");
@@ -30,7 +29,6 @@ export default async function BoardPage({ params: { locale } }: PageProps) {
       <PageHeader kicker={t("kicker")} title={t("title")} intro={t("intro")} />
       <OrgChart />
       <BoardMembers />
-      <AdvisorsSection />
     </main>
   );
 }

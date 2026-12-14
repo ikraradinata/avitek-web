@@ -209,39 +209,65 @@
   },
   "board": {
     "metaTitle": "Pengurus — AVITEK KUKM",
-    "metaDescription": "Struktur organisasi dan susunan pengurus AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
+    "metaDescription": "Bagan organisasi dan susunan pengurus AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
     "kicker": "Struktur organisasi",
     "title": "Pengurus AVITEK KUKM",
-    "intro": "Para pendiri dan pengurus yang bersama-sama menjalankan AVITEK KUKM.",
-    "chartKicker": "Bagan organisasi",
-    "chartTitle": "Pembagian peran pengurus",
-    "chartIntro": "Garis koordinasi dari ketua hingga bidang kerja.",
-    "membersKicker": "Susunan pengurus",
-    "membersTitle": "Orang-orang di dalamnya",
+    "intro": "Pengurus inti, dewan, dan direktorat yang bersama-sama menjalankan AVITEK KUKM.",
+    "chartTitle": "Bagan organisasi",
+    "councilsKicker": "Dewan dan Penasihat",
+    "councilsIntro": "Mendampingi, mengawasi, dan memberi arahan kepada pengurus.",
+    "membersKicker": "Para pendiri dan pengurus",
+    "membersTitle": "Profil pengurus",
     "membersIntro": "Urutan mengikuti susunan yang ditetapkan pengurus.",
     "count": "{count, plural, other {# orang}}",
     "pending": "Nama menyusul",
     "roles": {
-      "chair": "Ketua",
-      "viceChair": "Wakil Ketua",
-      "secretary": "Sekretaris",
-      "treasurer": "Bendahara",
-      "divisionHead": "Ketua Bidang"
-    },
-    "units": {
-      "division1": "Bidang 1",
-      "division2": "Bidang 2",
-      "division3": "Bidang 3",
-      "division4": "Bidang 4"
+      "chair": "Ketua Umum",
+      "viceChair": "Wakil Ketua Umum",
+      "secretary": "Sekretaris Jenderal",
+      "treasurer": "Bendahara Umum",
+      "director": "Direktur",
+      "deputyDirector": "Deputi Direktur"
     },
     "groups": {
-      "founders": {
-        "title": "Pengurus pendiri",
-        "desc": "Lima belas pendiri AVITEK KUKM."
+      "core": {
+        "title": "Pengurus Inti"
       },
-      "members": {
-        "title": "Pengurus",
-        "desc": "Pengurus di luar jajaran pendiri."
+      "patrons": {
+        "title": "Dewan Pembina",
+        "desc": "Memberi arahan dan pertimbangan strategis bagi pengurus."
+      },
+      "supervisors": {
+        "title": "Dewan Pengawas",
+        "desc": "Mengawasi pelaksanaan program dan pengelolaan keuangan asosiasi."
+      },
+      "advisors": {
+        "title": "Penasihat Kehormatan Internasional",
+        "desc": "Empat penasihat dari Korea Selatan mendampingi arah kerja sama internasional AVITEK."
+      },
+      "directorates": {
+        "title": "Direktorat",
+        "desc": "Nama direktorat dan pengurusnya menyusul."
+      },
+      "directorate1": {
+        "title": "Direktorat 1"
+      },
+      "directorate2": {
+        "title": "Direktorat 2"
+      },
+      "directorate3": {
+        "title": "Direktorat 3"
+      },
+      "directorate4": {
+        "title": "Direktorat 4"
+      },
+      "otherFounders": {
+        "title": "Pendiri lainnya",
+        "desc": "Penempatan jabatan menyusul."
+      },
+      "otherMembers": {
+        "title": "Pengurus lainnya",
+        "desc": "Penempatan jabatan menyusul."
       }
     }
   },
