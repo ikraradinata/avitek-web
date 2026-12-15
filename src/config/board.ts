@@ -103,6 +103,9 @@ export const BOARD_DIRECTORATES: readonly BoardGroup[] = [
       { person: "andre-mulpyana" },
       { person: "tutut-handayani" },
       { person: "sunardi" },
+      // Sementara di Direktorat 4 atas arahan pemilik 15 Des 2026; tidak ada di
+      // materi Rapat Perdana (docs/11 §4 no. 2), menunggu konfirmasi pengurus
+      { person: "fadzal-i" },
     ],
   },
 ];
@@ -117,8 +120,8 @@ const SEATED = new Set(
 export const SEATED_TOTAL = SEATED.size;
 
 // Pendiri dan pengurus yang belum ada di struktur resmi, urut sesuai daftar
-// pemilik. Saat ini hanya "Fadzal I." (docs/11 §4 no. 2). Kelompok kosong
-// tidak ditampilkan.
+// pemilik. Saat ini kosong (Fadzal I. sudah ditempatkan di Direktorat 4).
+// Kelompok kosong tidak ditampilkan.
 export const UNSEATED_GROUPS: readonly Readonly<{
   id: "otherFounders" | "otherMembers";
   people: readonly Founder[];
