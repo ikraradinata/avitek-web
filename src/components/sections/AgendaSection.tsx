@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import { AgendaToggle } from "@/components/sections/AgendaToggle";
+import { LaunchPhotos } from "@/components/sections/LaunchPhotos";
 import { SectionHead } from "@/components/ui/section-head";
 import { KEY_AGENDA_ROWS } from "@/config/structure";
 import { cn } from "@/lib/utils";
@@ -66,13 +67,13 @@ export function AgendaSection() {
             <h3 className="mb-2 text-[1.45rem]">{t("eventTitle")}</h3>
             <p className="mb-6 text-slate-muted">{t("where")}</p>
             <p className="mb-4">{recap("text")}</p>
-            <p className="mb-6 text-[.9rem] italic text-slate-muted">{recap("photosPending")}</p>
             <AgendaToggle>
               <div className="border-t border-mist">{rows}</div>
               <p className="mt-4 text-[.85rem] text-slate-muted">{t("note")}</p>
             </AgendaToggle>
           </div>
         </article>
+        <LaunchPhotos />
       </div>
     </section>
   );

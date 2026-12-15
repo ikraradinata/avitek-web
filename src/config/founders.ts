@@ -48,8 +48,8 @@ export const FOUNDER_TOTAL = 15;
 // 15 Desember 2026 (15 pendiri, lalu 6 pengurus non-pendiri). Sesuai arahan
 // pemilik 15 Desember 2026, hanya Prof. Meyliana yang ditulis dengan gelar;
 // yang lain cukup nama tanpa gelar (credentials dikosongkan).
-// TODO(izin): consent: true untuk 17 nama baru berdasarkan daftar pengurus dari
-// pemilik; konfirmasi izin tampil sebelum branch feat/halaman-pengurus di-merge.
+// Izin tampil nama dan foto seluruh pengurus diberikan pengurus (disampaikan
+// pemilik 15 Desember 2026).
 const PEOPLE: readonly Founder[] = [
   {
     slug: "meyliana",
@@ -248,7 +248,7 @@ const PEOPLE: readonly Founder[] = [
   // Penasihat Kehormatan Internasional (WN Korea Selatan). Sumber: materi
   // Rapat Perdana 14 Des 2026, hlm. 27 (urutan Honorary Advisor 1–4). Fokus
   // kontribusi ada di messages advisors.items.<slug>.role.
-  // TODO(izin): konfirmasi izin tampil, sapaan, dan urutan sebelum merge.
+  // Izin tampil diberikan pengurus (15 Des 2026). Urutan mengikuti hlm. 27.
   {
     slug: "kwon-keewoon",
     group: "advisor",
