@@ -57,3 +57,13 @@ export const CATEGORY_CODES = [
 // Waktu acara peluncuran untuk data terstruktur, WIB
 export const EVENT_START = "2026-11-03T10:00:00+07:00";
 export const EVENT_END = "2026-11-03T14:30:00+07:00";
+
+// Urutan direktorat AVITEK KUKM (materi Rapat Perdana 14 Des 2026, hlm. 17).
+// Teks tiap direktorat ada di messages directorates.items.<id>; anggotanya di
+// src/config/board.ts.
+export const DIRECTORATE_IDS = [
+  "directorate1",
+  "directorate2",
+  "directorate3",
+  "directorate4",
+] as const;

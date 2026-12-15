@@ -1,47 +1,39 @@
 import { useTranslations } from "next-intl";
-import Image from "next/image";
-import type { Founder } from "@/config/founders";
+import { PersonAvatar } from "@/components/ui/person-avatar";
+import { institutionOf, type Founder } from "@/config/founders";
 import { cn } from "@/lib/utils";
 
-// Cincin emas untuk Ketua, teal untuk pendiri lain, mengikuti poster peluncuran
-export function FounderCard({ founder }: Readonly<{ founder: Founder }>) {
+// `showInstitution`: tampilkan institusi (hanya di halaman Pendiri, sesuai
+// persetujuan pemilik 15 Des 2026). Di tempat lain instansi tidak ditampilkan.
+export function FounderCard({
+  founder,
+  showInstitution = false,
+}: Readonly<{ founder: Founder; showInstitution?: boolean }>) {
   const namespace = founder.group === "advisor" ? "advisors" : "founders";
-  const t = useTranslations(`${namespace}.items.${founder.slug}`);
-  const ring = founder.chair ? "ring-gold" : "ring-teal";
+  const t = useTranslations(namespace);
+  const item = `items.${founder.slug}`;
+  // Profil tanpa teks peran memakai peran umum ("Pendiri")
+  const institution = showInstitution ? institutionOf(founder.slug) : "";
+  const role = t.has(`${item}.role`) ? t(`${item}.role`) : t("roleDefault");
 
   return (
     <li className="flex min-w-0 flex-col items-center text-center">
-      <div
-        className={cn(
-          "relative mb-5 grid size-[132px] place-items-center overflow-hidden rounded-full bg-mist ring-[5px] ring-offset-4 ring-offset-white",
-          ring,
-        )}
-      >
-        {founder.photo ? (
-          <Image
-            src={founder.photo}
-            alt={founder.name}
-            fill
-            sizes="132px"
-            className="object-cover"
-          />
-        ) : (
-          <span aria-hidden="true" className="text-[2.2rem] font-extrabold text-navy">
-            {founder.initials}
-          </span>
-        )}
-      </div>
+      <PersonAvatar person={founder} />
       <h3 className="text-[1.12rem]">{founder.name}</h3>
-      <p className="mt-1 text-[.82rem] text-slate-muted">{founder.credentials}</p>
+      {founder.credentials && (
+        <p className="mt-1 text-[.82rem] text-slate-muted">{founder.credentials}</p>
+      )}
+      {institution && (
+        <p className="mt-1 text-[.9rem] text-slate-muted">{institution}</p>
+      )}
       <p
         className={cn(
           "mt-3 text-[.86rem] font-bold",
           founder.chair ? "text-gold-ink" : "text-teal-ink",
         )}
       >
-        {t("role")}
+        {role}
       </p>
-      <p className="mt-2 text-[.93rem]">{t("affiliation")}</p>
     </li>
   );
 }

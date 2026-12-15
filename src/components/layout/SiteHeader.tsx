@@ -51,6 +51,12 @@ export function SiteHeader() {
                   {t("aboutFoundersSub")}
                 </small>
               </Link>
+              <Link href="/tentang/pengurus" className={DROPDOWN_LINK}>
+                <span>{t("aboutBoard")}</span>
+                <small className="block text-[.8rem] text-slate-muted">
+                  {t("aboutBoardSub")}
+                </small>
+              </Link>
             </NavDropdown>
           </li>
           <li>
@@ -76,7 +82,7 @@ export function SiteHeader() {
           </li>
           <li>
             <NavDropdown label={t("insights")} buttonClassName={MENU_ITEM}>
-              <Link href={{ pathname: "/", hash: "penerima" }} className={DROPDOWN_LINK}>
+              <Link href="/penerima-manfaat" className={DROPDOWN_LINK}>
                 <span>{t("insightsStories")}</span>
                 <small className="block text-[.8rem] text-slate-muted">
                   {t("insightsStoriesSub")}

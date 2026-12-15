@@ -29,7 +29,12 @@ export function openGraphFor(
 // Metadata halaman dalam: canonical dan hreflang mengikuti alamat per bahasa
 export function pageMetadata(
   locale: string,
-  href: "/tentang" | "/tentang/pendiri" | "/program",
+  href:
+    | "/tentang"
+    | "/tentang/pendiri"
+    | "/tentang/pengurus"
+    | "/program"
+    | "/penerima-manfaat",
   title: string,
   description: string,
 ): Metadata {

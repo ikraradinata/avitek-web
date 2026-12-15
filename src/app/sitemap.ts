@@ -7,7 +7,9 @@ const PAGES = [
   "/",
   "/tentang",
   "/tentang/pendiri",
+  "/tentang/pengurus",
   "/program",
+  "/penerima-manfaat",
   "/kebijakan-privasi",
 ] as const;
 

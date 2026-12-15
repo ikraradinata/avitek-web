@@ -2,6 +2,8 @@
 
 Lembar isian untuk menambah kartu pendiri di halaman `/id/tentang/pendiri` dan `/en/about/founders`. Total pendiri: **15** (Penjelasan Singkat AVITEK KUKM, dikonfirmasi pemilik 13 Des 2026). Nomor 1–4 sudah tayang.
 
+> **Pembaruan 15 Des 2026:** nama dan urutan 15 pendiri sudah diterima dan dimasukkan di branch `feat/halaman-pengurus`. Data lanjutan (gelar, jabatan, instansi, izin) dikumpulkan lewat `docs/10-DATA-PENGURUS.md`; lembar ini disimpan sebagai arsip.
+
 Satu baris = satu kartu. Setelah baris terisi dan izinnya ada, minta Claude Code memasukkannya ke `src/config/founders.ts` dan kedua file messages. Kartu penanda "pendiri lainnya" otomatis berkurang.
 
 ## Aturan isi

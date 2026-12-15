@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ProgramStatus } from "@/components/sections/ProgramStatus";
+import { DirectoratePrograms } from "@/components/sections/DirectoratePrograms";
+import { PriorityCards } from "@/components/sections/PriorityCards";
+import { ProgramDone, ProgramPlanned } from "@/components/sections/ProgramStatus";
 import { TrainingLevels } from "@/components/sections/TrainingLevels";
 import { PageHeader } from "@/components/ui/page-header";
 import { pageMetadata } from "@/lib/seo";
@@ -14,6 +16,8 @@ export async function generateMetadata({
   return pageMetadata(locale, "/program", t("metaTitle"), t("metaDescription"));
 }
 
+// Urutan: kepentingan utama, yang sudah terlaksana, empat direktorat (rencana),
+// pelatihan, lalu rencana program lain
 export default async function ProgramPage({ params: { locale } }: PageProps) {
   setRequestLocale(locale);
   const t = await getTranslations("programs");
@@ -21,8 +25,11 @@ export default async function ProgramPage({ params: { locale } }: PageProps) {
   return (
     <main id="top">
       <PageHeader kicker={t("kicker")} title={t("title")} intro={t("intro")} />
-      <ProgramStatus />
+      <PriorityCards />
+      <ProgramDone />
+      <DirectoratePrograms />
       <TrainingLevels />
+      <ProgramPlanned />
     </main>
   );
 }

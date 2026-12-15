@@ -12,8 +12,8 @@
     "program": "Program",
     "partnership": "Kemitraan",
     "insights": "Wawasan",
-    "insightsStories": "Kisah penerima manfaat",
-    "insightsStoriesSub": "Koperasi dan UKM yang sudah menerapkan smart factory",
+    "insightsStories": "Penerima manfaat",
+    "insightsStoriesSub": "Daftar penerima proyek ODA 2024–2026",
     "insightsTrack": "Jejak proyek ODA",
     "insightsTrackSub": "Perjalanan 2023–2026",
     "join": "Gabung AVITEK",
@@ -26,8 +26,10 @@
     },
     "aboutProfile": "Profil AVITEK",
     "aboutProfileSub": "Jejak proyek dan makna logo",
-    "aboutFounders": "Pendiri & Penasihat",
+    "aboutFounders": "Pendiri",
     "aboutFoundersSub": "Orang-orang di balik AVITEK KUKM",
+    "aboutBoard": "Pengurus",
+    "aboutBoardSub": "Struktur organisasi dan susunan pengurus",
     "programs": "Program",
     "programsSub": "Yang sudah dan akan dikerjakan",
     "training": "Pelatihan",
@@ -175,11 +177,11 @@
     "intro": "AVITEK KUKM dibangun sebagai wadah kolaborasi inovasi teknologi untuk koperasi dan UKM Indonesia. Kami menghubungkan pengalaman lapangan, keahlian, teknologi, riset, dan peluang kemitraan agar transformasi digital dapat berlangsung lebih terarah dan berkelanjutan."
   },
   "founders": {
-    "metaTitle": "Pendiri & Penasihat — AVITEK KUKM",
-    "metaDescription": "Mengenal para pendiri dan Penasihat Kehormatan Internasional AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
+    "metaTitle": "Pendiri — AVITEK KUKM",
+    "metaDescription": "Mengenal para pendiri AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
     "kicker": "Pendiri",
     "title": "Orang-orang di balik AVITEK KUKM",
-    "intro": "Para pendiri AVITEK KUKM berasal dari kalangan akademisi dan pelaku usaha teknologi. Berikut sebagian dari mereka.",
+    "intro": "AVITEK KUKM didirikan oleh 15 tokoh terkemuka dari berbagai institusi akademik, pemerintahan, industri, dan asosiasi bisnis, yang bersatu dengan visi bersama untuk mendorong inovasi teknologi bagi koperasi dan UKM Indonesia.",
     "more": "Profil pendiri lainnya akan ditambahkan setelah data dan persetujuannya lengkap.",
     "moreCard": "Pendiri lainnya",
     "moreCardSub": "Profil menyusul",
@@ -196,11 +198,107 @@
       },
       "ikrar-adinata-arin": {
         "role": "Pendiri",
-        "affiliation": "Dosen dan Peneliti, BINUS University"
+        "affiliation": "Integra Aplikasi Artifisial"
       },
       "sunardi": {
         "role": "Pendiri",
         "affiliation": "Salah satu Pendiri & CEO, SUNEDU ID"
+      }
+    },
+    "roleDefault": "Pendiri",
+    "sectors": {
+      "academia": "Akademisi",
+      "government": "Pemerintah",
+      "industry": "Industri"
+    },
+    "sectorCount": "{count, plural, other {# pendiri}}"
+  },
+  "board": {
+    "metaTitle": "Pengurus — AVITEK KUKM",
+    "metaDescription": "Struktur organisasi dan susunan pengurus AVITEK KUKM: Dewan Pembina, Dewan Pengawas, Penasihat Kehormatan Internasional, Pengurus Inti, dan empat direktorat.",
+    "kicker": "Struktur organisasi",
+    "title": "Pengurus AVITEK KUKM",
+    "intro": "Struktur organisasi AVITEK KUKM dirancang untuk memastikan tata kelola yang kuat, akuntabel, dan berorientasi pada hasil.",
+    "chartTitle": "Bagan organisasi",
+    "chartLabel": "Bagan organisasi AVITEK KUKM",
+    "membersKicker": "Susunan pengurus",
+    "membersTitle": "Profil pengurus",
+    "membersIntro": "Para pendiri, pengurus, dan penasihat yang menjalankan AVITEK KUKM.",
+    "count": "{count, plural, other {# orang}}",
+    "pending": "Nama menyusul",
+    "exOfficio": "ex officio",
+    "roles": {
+      "chair": "Ketua Umum",
+      "viceChair": "Wakil Ketua",
+      "secretary": "Sekretaris Jenderal",
+      "treasurer": "Bendahara Umum",
+      "supervisorChair": "Ketua Dewan Pengawas",
+      "supervisorMember": "Anggota Dewan Pengawas"
+    },
+    "duties": {
+      "chair": "Memimpin seluruh arah strategis dan kebijakan organisasi AVITEK KUKM.",
+      "secretary": "Bertanggung jawab atas koordinasi administrasi, komunikasi internal, dan pengelolaan sekretariat organisasi.",
+      "treasurer": "Mengelola keuangan, anggaran, dan pelaporan keuangan asosiasi secara akuntabel dan transparan."
+    },
+    "groups": {
+      "core": {
+        "title": "Pengurus Inti",
+        "desc": "Pimpinan yang bertanggung jawab atas arah strategis, koordinasi operasional, dan pengelolaan sumber daya asosiasi."
+      },
+      "patrons": {
+        "title": "Dewan Pembina",
+        "desc": "Pejabat kementerian terkait secara ex officio, yang menjaga sinergi kebijakan antara asosiasi dan agenda pemerintah dalam pengembangan koperasi dan UKM berbasis teknologi.",
+        "chartSub": "Ex officio dari Kementerian Koperasi dan Kementerian UMKM",
+        "note": "Keanggotaan Dewan Pembina bersifat ex officio, mengikuti jabatan struktural di kementerian terkait.",
+        "ministries": [
+          {
+            "name": "Kementerian Koperasi RI",
+            "posts": [
+              "Deputi Menteri Bidang Kelembagaan dan Digitalisasi Koperasi",
+              "Sekretaris Deputi"
+            ]
+          },
+          {
+            "name": "Kementerian UMKM RI",
+            "posts": [
+              "Deputi Menteri",
+              "Sekretaris Deputi"
+            ]
+          }
+        ]
+      },
+      "supervisors": {
+        "title": "Dewan Pengawas",
+        "desc": "Memastikan tata kelola organisasi berjalan sesuai anggaran dasar, prinsip transparansi, dan akuntabilitas, serta mengawasi pelaksanaan program dan keuangan asosiasi."
+      },
+      "advisors": {
+        "title": "Penasihat Kehormatan Internasional",
+        "desc": "Empat penasihat dari Korea Selatan yang membawa jaringan internasional, keahlian industri, dan pengalaman lintas negara.",
+        "chartSub": "Empat penasihat dari Korea Selatan"
+      },
+      "directorates": {
+        "title": "Direktorat",
+        "desc": "Empat direktorat yang saling melengkapi, dari teknologi hingga kelembagaan dan advokasi."
+      },
+      "directorate1": {
+        "title": "Direktorat 1"
+      },
+      "directorate2": {
+        "title": "Direktorat 2"
+      },
+      "directorate3": {
+        "title": "Direktorat 3"
+      },
+      "directorate4": {
+        "title": "Direktorat 4"
+      },
+      "otherFounders": {
+        "title": "Pendiri lainnya",
+        "desc": "Penempatan dalam struktur menyusul."
+      },
+      "otherMembers": {
+        "title": "Pengurus lainnya",
+        "desc": "Penempatan dalam struktur menyusul."
       }
     }
   },
@@ -232,25 +330,8 @@
   },
   "bene": {
     "kicker": "Dari lantai produksi",
-    "title": "Koperasi yang sudah menjalaninya",
-    "intro": "Tiga di antara 30 koperasi dan UKM penerima manfaat proyek ODA Smart Factory. Kisah lengkap mereka diterbitkan setelah mendapat persetujuan.",
-    "items": [
-      {
-        "loc": "Pangalengan, Jawa Barat",
-        "name": "Koperasi Peternak Bandung Selatan (KPBS) Pangalengan",
-        "text": "Koperasi susu yang membagikan pengalaman penerapan smart factory pada seminar Juni 2026."
-      },
-      {
-        "loc": "Tegal, Jawa Tengah",
-        "name": "Koperasi Tegal Manufaktur",
-        "text": "Koperasi manufaktur penerima manfaat proyek ODA Smart Factory."
-      },
-      {
-        "loc": "Kuningan, Jawa Barat",
-        "name": "Koperasi Produsen Susu Karya Nugraha Jaya",
-        "text": "Koperasi produsen susu penerima manfaat proyek ODA Smart Factory."
-      }
-    ],
+    "title": "31 penerima manfaat dalam tiga tahun",
+    "intro": "Koperasi, UKM, dan perguruan tinggi penerima manfaat teknologi proyek ODA Smart Factory Korea–Indonesia, 2024–2026.",
     "supportedBy": "Didukung oleh",
     "partners": [
       {
@@ -284,8 +365,75 @@
       {
         "name": "KMAC",
         "role": "Mitra proyek"
+      },
+      {
+        "name": "Zestech",
+        "role": "Mitra proyek"
+      },
+      {
+        "name": "Zin Cooperation",
+        "role": "Mitra proyek"
+      },
+      {
+        "name": "Internex",
+        "role": "Mitra proyek"
       }
-    ]
+    ],
+    "allCta": "Lihat semua penerima manfaat"
+  },
+  "beneficiaries": {
+    "metaTitle": "Penerima manfaat proyek ODA Smart Factory 2024–2026 | AVITEK KUKM",
+    "metaDescription": "Daftar koperasi, UKM, dan perguruan tinggi penerima manfaat proyek ODA Smart Factory Korea–Indonesia 2024–2026.",
+    "kicker": "Penerima manfaat",
+    "title": "Penerima manfaat 2024–2026",
+    "intro": "Koperasi, UKM, dan perguruan tinggi penerima manfaat proyek ODA Smart Factory Korea–Indonesia 2024–2026.",
+    "summaryTitle": "Ringkasan penerima manfaat",
+    "summary": {
+      "cooperative": "Koperasi",
+      "sme": "UKM",
+      "university": "Perguruan tinggi"
+    },
+    "categoryNote": "Kategori mengikuti pengelompokan dalam program, bukan bentuk badan usaha.",
+    "yearTitle": "Tahun {year}",
+    "yearCount": "{count, plural, other {# penerima}}",
+    "columns": {
+      "number": "No.",
+      "name": "Nama penerima",
+      "category": "Kategori program",
+      "city": "Wilayah",
+      "sector": "Bidang",
+      "partner": "Mitra pelaksana"
+    },
+    "categories": {
+      "cooperative": "Koperasi",
+      "sme": "UKM",
+      "university": "Perguruan tinggi"
+    },
+    "sectors": {
+      "automotive": "Otomotif",
+      "automotiveMetal": "Otomotif dan pabrikasi logam",
+      "foodBeverage": "Makanan dan minuman",
+      "foodBeverageLivestock": "Makanan, minuman, dan peternakan",
+      "food": "Makanan",
+      "beverage": "Minuman",
+      "textile": "Tekstil",
+      "electronics": "Elektronik",
+      "electronicsMetal": "Elektronik dan pabrikasi logam",
+      "metalFabrication": "Pabrikasi logam",
+      "logistics": "Logistik",
+      "plasticRecycling": "Daur ulang plastik",
+      "pharma": "Farmasi",
+      "agriculture": "Pertanian",
+      "smartFarming": "Pertanian (smart farming)",
+      "smartFarmingTractor": "Pertanian (smart farming, traktor)",
+      "cosmetics": "Kosmetik",
+      "medical": "Medis"
+    },
+    "categoryCount": {
+      "cooperative": "{count, plural, other {# koperasi}}",
+      "sme": "{count, plural, other {# UKM}}",
+      "university": "{count, plural, other {# perguruan tinggi}}"
+    }
   },
   "partners": {
     "kicker": "Ekosistem kolaborasi",
@@ -625,7 +773,21 @@
     "kicker": "Penasihat",
     "title": "Penasihat Kehormatan Internasional",
     "intro": "Empat penasihat dari Korea Selatan mendampingi arah kerja sama internasional AVITEK.",
-    "pending": "Profil penasihat menyusul setelah data dan persetujuan lengkap."
+    "pending": "Profil penasihat menyusul setelah data dan persetujuan lengkap.",
+    "items": {
+      "kwon-keewoon": {
+        "role": "Smart Manufacturing & Industrial Technology"
+      },
+      "park-nojeong": {
+        "role": "International Business & Market Access"
+      },
+      "kim-heesoon": {
+        "role": "Technology Transfer & Human Capital"
+      },
+      "han-hyejeong": {
+        "role": "Investment & Strategic Partnership"
+      }
+    }
   },
   "programs": {
     "metaTitle": "Program — AVITEK KUKM",
@@ -682,6 +844,212 @@
       }
     ],
     "seeAll": "Lihat semua program"
+  },
+  "priorities": {
+    "kicker": "Kepentingan utama",
+    "title": "Tiga kepentingan utama AVITEK KUKM",
+    "intro": "AVITEK KUKM hadir untuk menjawab tiga tantangan mendasar koperasi dan UKM Indonesia: ketertinggalan dalam adopsi teknologi, terbatasnya akses pasar dan investasi, serta minimnya jembatan kolaborasi internasional.",
+    "items": [
+      {
+        "title": "Technology Adoption",
+        "text": "Membantu koperasi dan UKM mengadopsi teknologi terkini, termasuk smart factory, AI, IoT, otomasi, dan digitalisasi proses bisnis untuk meningkatkan produktivitas dan daya saing."
+      },
+      {
+        "title": "Business Development",
+        "text": "Membuka peluang bisnis, menarik investasi, membangun kemitraan strategis, dan memperluas akses pasar bagi koperasi dan UKM anggota AVITEK."
+      },
+      {
+        "title": "International Collaboration",
+        "text": "Menjadi jembatan technology and business matching antara Indonesia dan Korea Selatan, Jepang, Tiongkok, serta negara ASEAN lainnya untuk mempercepat transfer teknologi."
+      }
+    ]
+  },
+  "directorates": {
+    "kicker": "Direktorat",
+    "title": "Empat direktorat, satu ekosistem",
+    "intro": "Program AVITEK KUKM dijalankan oleh empat direktorat yang saling melengkapi, dari teknologi hingga kelembagaan dan advokasi.",
+    "navLabel": "Lompat ke direktorat",
+    "goalsTitle": "Tujuan",
+    "tasksTitle": "Tugas dan tanggung jawab",
+    "programsTitle": "Program unggulan",
+    "plannedNote": "Semua program unggulan di bawah masih rencana dan belum berjalan.",
+    "items": {
+      "directorate1": {
+        "label": "Direktorat 1",
+        "name": "Technology, Innovation & Digital Transformation",
+        "focus": "Smart Factory, AI, IoT, riset, standardisasi",
+        "goals": [
+          "Mempercepat penerapan smart factory dan teknologi manufaktur cerdas pada koperasi dan UKM.",
+          "Mendorong pemanfaatan AI dan teknologi digital untuk meningkatkan efisiensi operasional dan daya saing.",
+          "Menjadi pusat pemikiran dan pengembangan rekomendasi kebijakan ekosistem teknologi KUKM."
+        ],
+        "tasks": [
+          "Memfasilitasi adopsi smart factory, Industry 4.0, IoT, AI, robotika, dan otomasi.",
+          "Melakukan asesmen kesiapan teknologi koperasi dan UKM.",
+          "Mengembangkan peta jalan transformasi digital.",
+          "Melakukan riset terapan dan pengembangan inovasi teknologi.",
+          "Mengembangkan demonstration factory dan living lab.",
+          "Memfasilitasi transfer teknologi dengan mitra internasional."
+        ],
+        "programs": [
+          {
+            "title": "Smart Factory Adoption Program",
+            "text": "Pendampingan implementasi teknologi pabrik cerdas bagi koperasi dan UKM."
+          },
+          {
+            "title": "AI for Cooperatives & SMEs",
+            "text": "Penerapan kecerdasan buatan untuk meningkatkan efisiensi dan inovasi produk."
+          },
+          {
+            "title": "Smart Factory & AI Innovation Hub",
+            "text": "Pusat inovasi sebagai ruang kolaborasi riset dan pengembangan teknologi terapan."
+          },
+          {
+            "title": "Technology Assessment & Consulting",
+            "text": "Layanan konsultasi dan asesmen kesiapan teknologi bagi anggota."
+          },
+          {
+            "title": "Technology Demonstration & Expo",
+            "text": "Pameran dan demonstrasi teknologi terkini untuk memperluas wawasan industri."
+          },
+          {
+            "title": "Research & Technology Best Practices",
+            "text": "Publikasi riset dan panduan praktik terbaik implementasi teknologi di sektor KUKM."
+          }
+        ]
+      },
+      "directorate2": {
+        "label": "Direktorat 2",
+        "name": "Business Development, Investment & International Cooperation",
+        "focus": "Business matching, investasi, ekspor, kemitraan internasional",
+        "goals": [
+          "Memastikan adopsi teknologi menghasilkan manfaat ekonomi nyata, meningkatkan pendapatan, dan menciptakan peluang bisnis bagi anggota.",
+          "Menjadikan AVITEK KUKM penghubung koperasi dan UKM Indonesia dengan mitra bisnis, asosiasi, dan investor di negara lain."
+        ],
+        "tasks": [
+          "Mengembangkan peluang bisnis dan investasi bagi anggota.",
+          "Menyelenggarakan business matching nasional dan internasional.",
+          "Menjalin kerja sama dengan asosiasi koperasi dan UKM di Korea Selatan, Jepang, Tiongkok, dan ASEAN.",
+          "Memfasilitasi ekspor, impor, joint venture, dan transfer teknologi.",
+          "Mengembangkan basis data peluang bisnis dan mitra internasional."
+        ],
+        "programs": [
+          {
+            "title": "Indonesia–Korea Business Matching",
+            "text": ""
+          },
+          {
+            "title": "Indonesia–Japan Business Partnership",
+            "text": ""
+          },
+          {
+            "title": "Indonesia–China Business Connection",
+            "text": ""
+          },
+          {
+            "title": "ASEAN Cooperative & SME Network",
+            "text": ""
+          },
+          {
+            "title": "International Trade Mission",
+            "text": ""
+          },
+          {
+            "title": "Investment & Business Forum",
+            "text": ""
+          },
+          {
+            "title": "AVITEK International Business Directory",
+            "text": ""
+          }
+        ]
+      },
+      "directorate3": {
+        "label": "Direktorat 3",
+        "name": "Human Capital, Membership & Cooperative - SME Empowerment",
+        "focus": "Pelatihan, sertifikasi, keanggotaan, pendampingan",
+        "goals": [
+          "Meningkatkan kompetensi SDM koperasi dan UKM agar mampu mengadopsi dan mengoperasikan teknologi baru secara berkelanjutan.",
+          "Mengembangkan basis keanggotaan yang aktif dan memastikan koperasi serta UKM memperoleh manfaat nyata dari keberadaan asosiasi."
+        ],
+        "tasks": [
+          "Mengembangkan dan memperluas keanggotaan AVITEK KUKM.",
+          "Menyelenggarakan pelatihan smart factory, AI, IoT, dan digitalisasi.",
+          "Mengembangkan sertifikasi kompetensi bersama lembaga berwenang.",
+          "Menyelenggarakan training of trainers.",
+          "Melakukan konsultasi dan pendampingan koperasi dan UKM.",
+          "Mengembangkan platform digital keanggotaan dan layanan anggota."
+        ],
+        "programs": [
+          {
+            "title": "AVITEK Smart Factory Academy",
+            "text": "Pelatihan intensif penerapan teknologi smart factory bagi SDM koperasi dan UKM."
+          },
+          {
+            "title": "AI for SME Academy",
+            "text": "Pelatihan kecerdasan buatan yang dirancang khusus untuk kebutuhan usaha kecil dan menengah."
+          },
+          {
+            "title": "Cooperative Digital Leadership",
+            "text": "Pengembangan kepemimpinan digital bagi pengelola koperasi Indonesia."
+          },
+          {
+            "title": "Training of Trainers & International Benchmarking",
+            "text": "Menyiapkan fasilitator internal dan memberikan pengalaman studi banding di luar negeri."
+          },
+          {
+            "title": "Cooperative & SME Business Clinic",
+            "text": "Konsultasi dan pendampingan langsung bagi anggota yang membutuhkan bimbingan operasional."
+          },
+          {
+            "title": "AVITEK Membership Development & Member Mentoring",
+            "text": "Pengembangan keanggotaan dan mentoring terstruktur untuk mendorong pertumbuhan anggota."
+          }
+        ]
+      },
+      "directorate4": {
+        "label": "Direktorat 4",
+        "name": "Institutional Partnership, Communication & Advocacy",
+        "focus": "Hubungan kelembagaan, kebijakan, publikasi, acara",
+        "goals": [
+          "Membangun citra, reputasi, dan jejaring AVITEK KUKM serta memperluas kolaborasi dengan institusi nasional dan internasional untuk memperkuat posisi asosiasi sebagai mitra strategis pemerintah dan industri."
+        ],
+        "tasks": [
+          "Membangun hubungan kelembagaan dengan kementerian, pemerintah daerah, KADIN, perguruan tinggi, dan asosiasi.",
+          "Menyusun rekomendasi kebijakan teknologi koperasi dan UKM.",
+          "Mengembangkan komunikasi dan branding AVITEK KUKM.",
+          "Mengelola situs web, media sosial, newsletter, dan publikasi.",
+          "Menyelenggarakan konferensi, seminar, pameran, dan forum asosiasi.",
+          "Mengawal keberlanjutan dan replikasi hasil program ODA Smart Factory."
+        ],
+        "programs": [
+          {
+            "title": "AVITEK Annual Summit",
+            "text": "Forum tahunan untuk konsolidasi, berbagi inovasi, dan penguatan jejaring seluruh anggota."
+          },
+          {
+            "title": "AVITEK Technology Expo",
+            "text": "Pameran teknologi skala nasional yang mempertemukan penyedia solusi dan pelaku KUKM."
+          },
+          {
+            "title": "Government & Industry Partnership",
+            "text": "Kemitraan strategis dengan kementerian dan pelaku industri nasional."
+          },
+          {
+            "title": "Policy Advocacy Forum",
+            "text": "Wadah penyusunan dan penyampaian rekomendasi kebijakan kepada pemangku kepentingan."
+          },
+          {
+            "title": "AVITEK Media & Publication",
+            "text": "Pengelolaan komunikasi publik, media sosial, dan publikasi resmi asosiasi."
+          },
+          {
+            "title": "AVITEK Annual Report",
+            "text": "Laporan tahunan sebagai bentuk transparansi dan akuntabilitas kepada seluruh pemangku kepentingan."
+          }
+        ]
+      }
+    }
   },
   "training": {
     "kicker": "Pelatihan smart factory",

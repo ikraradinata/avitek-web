@@ -82,7 +82,21 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 - [x] **T-46** SEO: metadata `/program`, sitemap, hreflang, `meta.description` (paket T-34)
 - [x] **T-47** Bersihkan kunci messages lama yang tidak terpakai (paket T-35)
 - [x] **T-48** QA lokal selesai, deskripsi PR di `docs/PR-v0.5.md` (paket T-36)
-- [ ] **T-48b** Push branch, cek deploy preview Vercel, lalu merge (oleh pemilik, setelah syarat di PR terpenuhi)
+- [x] **T-48b** Push branch, cek deploy preview Vercel, lalu merge (oleh pemilik, setelah syarat di PR terpenuhi)
+
+## M11 — Halaman Pengurus
+- [x] **T-49** Layout halaman `/tentang/pengurus` (`/en/about/board`) mengikuti pola halaman pengurus INOPI: bagan organisasi, kartu per kelompok, penasihat. Nama dan urutan 21 pengurus masuk (branch `feat/halaman-pengurus`)
+- [ ] **T-50** Isi jabatan, gelar, instansi, foto, dan izin tampil dari `docs/10-DATA-PENGURUS.md`; ganti bagan contoh dengan struktur resmi
+- [ ] **T-51** Persetujuan teks halaman (bagian D), keputusan redirect `/tentang/pendiri`, lalu merge
+
+## M12 — Konten resmi Rapat Perdana (14 Des 2026)
+Analisis materi dan pertanyaan terbuka: `docs/11-ANALISIS-MATERI-RAPAT-PERDANA.md`.
+- [x] **T-52** Halaman Pengurus sesuai bagan resmi: Dewan Pembina (ex officio), Dewan Pengawas, Penasihat, Pengurus Inti, 4 direktorat bernama (branch `feat/halaman-pengurus`; masih menunggu §4 no. 2–6 dan izin tampil)
+- [x] **T-53** Halaman Program per direktorat (kepentingan utama, 4 direktorat, program unggulan). Country Desk, target 2027–2029, dan daftar MoU baru ditunda sampai dijawab pengurus
+- [x] **T-54** Halaman Penerima manfaat 2024–2026 (`/penerima-manfaat`, EN `/beneficiaries`): 31 penerima per tahun, data di `src/config/beneficiaries.ts`. Kategori dan ejaan mengikuti materi; §4 no. 7–9 tetap perlu dijawab pengurus
+- [x] **T-55** Beranda: kartu 4 direktorat di ringkasan Program, penerima manfaat per tahun (31), mitra proyek + Zestech, Zin Cooperation, Internex. Tentang: 3 kepentingan utama. Angka "24 pengurus" ditunda sampai §4 no. 2 dijawab
+- [x] **T-56** Halaman Pendiri per sektor (Akademisi 3, Pemerintah 3, Industri 9) sesuai materi hlm. 2, dengan institusi dan urutan seperti materi (Ikrar: Integra Aplikasi Artifisial). Tidak dialihkan (keputusan pemilik 15 Des 2026)
+- [ ] **T-57** Foto acara 3 Nov (pendiri, penasihat, MoU)
 
 ## Catatan risiko jadwal
 - Jika peninjau EN belum selesai pada Senin sore, **tayangkan dengan EN draf**. Draf sudah disusun hati-hati dan lebih baik daripada tidak ada halaman EN saat delegasi Korea hadir. Perbaiki setelah acara.

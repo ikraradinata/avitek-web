@@ -1,22 +1,18 @@
 import { useTranslations } from "next-intl";
-import { DoneMark, PlannedMark } from "@/components/sections/ProgramStatus";
+import { DoneMark } from "@/components/sections/ProgramStatus";
 import { buttonVariants } from "@/components/ui/button";
 import { SectionHead } from "@/components/ui/section-head";
+import { DIRECTORATE_IDS } from "@/config/structure";
 import { Link } from "@/i18n/navigation";
 
 type DoneItem = { title: string };
-type PlannedGroup = { items: string[] };
 
-// Grup rencana yang disorot di beranda: Kemitraan, Pelatihan, Pembiayaan.
-// Diambil butir pertamanya saja; daftar lengkap ada di /program.
-const HIGHLIGHT_GROUPS = [0, 2, 3] as const;
-
-// Ringkasan program di beranda, menggantikan "Lima langkah awal"
+// Ringkasan program di beranda: yang sudah terlaksana dan 4 direktorat.
+// Tiap kartu direktorat menuju bagiannya di /program (#direktorat-1 s/d 4).
 export function ProgramHighlights() {
   const t = useTranslations("programs");
+  const tDir = useTranslations("directorates");
   const done = t.raw("done") as DoneItem[];
-  const groups = t.raw("groups") as PlannedGroup[];
-  const highlights = HIGHLIGHT_GROUPS.map((index) => groups[index].items[0]);
 
   return (
     <section id="program" aria-labelledby="program-highlights-title" className="section bg-white">
@@ -40,13 +36,21 @@ export function ProgramHighlights() {
             </ul>
           </div>
           <div className="min-w-0">
-            <h3 className="mb-2">{t("plannedTitle")}</h3>
-            <p className="mb-5 text-[.93rem] text-slate-muted">{t("plannedNote")}</p>
-            <ul className="grid gap-4">
-              {highlights.map((item) => (
-                <li key={item} className="flex gap-3 text-[.97rem]">
-                  <PlannedMark />
-                  <span className="min-w-0">{item}</span>
+            <h3 className="mb-5">{tDir("title")}</h3>
+            <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {DIRECTORATE_IDS.map((id, index) => (
+                <li key={id} className="min-w-0">
+                  <Link
+                    href={{ pathname: "/program", hash: `direktorat-${index + 1}` }}
+                    className="block h-full rounded-md border-t-[3px] border-teal bg-ice px-4 py-3 no-underline hover:bg-mist/60"
+                  >
+                    <span className="block text-[.72rem] font-bold uppercase tracking-[.1em] text-teal-ink">
+                      {tDir(`items.${id}.label`)}
+                    </span>
+                    <span className="mt-1 block text-[.95rem] font-bold text-navy">
+                      {tDir(`items.${id}.name`)}
+                    </span>
+                  </Link>
                 </li>
               ))}
             </ul>

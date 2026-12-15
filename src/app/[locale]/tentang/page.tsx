@@ -5,6 +5,7 @@ import { FunctionGrid } from "@/components/sections/FunctionGrid";
 import { GoalList } from "@/components/sections/GoalList";
 import { LogoMeaningSection } from "@/components/sections/LogoMeaningSection";
 import { MembershipStats } from "@/components/sections/MembershipStats";
+import { PriorityCards } from "@/components/sections/PriorityCards";
 import { ProjectTimeline } from "@/components/sections/ProjectTimeline";
 import { PageHeader } from "@/components/ui/page-header";
 import { pageMetadata } from "@/lib/seo";
@@ -26,6 +27,7 @@ export default async function AboutPage({ params: { locale } }: PageProps) {
     <main id="top">
       <PageHeader kicker={t("kicker")} title={t("title")} intro={t("intro")} />
       <GoalList />
+      <PriorityCards tone="ice" />
       <FunctionGrid />
       <MembershipStats />
       <ProjectTimeline />
