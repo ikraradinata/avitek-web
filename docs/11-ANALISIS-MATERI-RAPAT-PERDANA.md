@@ -69,7 +69,7 @@ Status: **Fakta** (sudah terjadi atau sudah ditetapkan), **Rencana** (belum berj
 Jawaban atas butir 1–6 diperlukan sebelum halaman Pengurus tayang.
 
 1. **Rinto Pamungkas atau Pakungkas?** Materi (hlm. 2, 13) menulis *Pamungkas*. Daftar dari pemilik (15 Des), yang kini dipakai situs, menulis *Pakungkas*. **Dijawab 15 Des 2026: Pamungkas** (sudah diperbaiki di data).
-2. **Fadzal I.** Ada di daftar pemilik sebagai pengurus non-pendiri ke-6, tetapi tidak ada di materi (5 non-pendiri, total 24). Apakah ia termasuk pengurus? **Sementara (arahan pemilik 15 Des 2026): ditempatkan di Direktorat 4**, menunggu konfirmasi pengurus.
+2. **Fadzal I.** Ada di daftar pemilik sebagai pengurus non-pendiri ke-6, tetapi tidak ada di materi (5 non-pendiri, total 24). Apakah ia termasuk pengurus? **Dijawab 15 Des 2026 (Prof. Meyliana, lewat pemilik): Direktorat 3** (Human Capital, Membership & Cooperative – SME Empowerment).
 3. **Wakil Ketua.** Ada di bagan (hlm. 10), tetapi tidak diberi nama, dan hlm. 13 menyebut Pengurus Inti terdiri dari "tiga pimpinan utama". Apakah jabatan ini kosong, belum diisi, atau tidak ada?
 4. **Dewan Pembina, Kementerian UMKM.** Jabatan tertulis "Deputi Menteri Bidang — Kementerian UMKM RI". Nama bidangnya belum lengkap.
 5. **Izin tampil 4 penasihat**, sapaan, dan urutannya. Urutan hlm. 4 (Park, Kwon, Kim, Han) berbeda dari hlm. 27 (Kwon, Park, Kim, Han). Perlu juga diputuskan apakah situs memakai nama panggilan Barat ("John", "Yuli", "Kelly") dan nama Hangeul. **Izin tampil nama dan foto seluruh pengurus dan penasihat diberikan pengurus (disampaikan pemilik 15 Des 2026).** Urutan tetap hlm. 27.
