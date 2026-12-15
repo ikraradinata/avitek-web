@@ -95,6 +95,9 @@ export const BOARD_DIRECTORATES: readonly BoardGroup[] = [
       { person: "noerlina" },
       { person: "robby-susanto" },
       { person: "maydian-sunarlie" },
+      // Ditetapkan Prof. Meyliana (disampaikan pemilik 15 Des 2026); tidak ada
+      // di materi Rapat Perdana (docs/11 §4 no. 2)
+      { person: "fadzal-i" },
     ],
   },
   {
@@ -103,9 +106,6 @@ export const BOARD_DIRECTORATES: readonly BoardGroup[] = [
       { person: "andre-mulpyana" },
       { person: "tutut-handayani" },
       { person: "sunardi" },
-      // Sementara di Direktorat 4 atas arahan pemilik 15 Des 2026; tidak ada di
-      // materi Rapat Perdana (docs/11 §4 no. 2), menunggu konfirmasi pengurus
-      { person: "fadzal-i" },
     ],
   },
 ];
