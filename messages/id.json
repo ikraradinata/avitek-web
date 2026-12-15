@@ -324,25 +324,8 @@
   },
   "bene": {
     "kicker": "Dari lantai produksi",
-    "title": "Koperasi yang sudah menjalaninya",
-    "intro": "Tiga di antara 30 koperasi dan UKM penerima manfaat proyek ODA Smart Factory. Kisah lengkap mereka diterbitkan setelah mendapat persetujuan.",
-    "items": [
-      {
-        "loc": "Pangalengan, Jawa Barat",
-        "name": "Koperasi Peternak Bandung Selatan (KPBS) Pangalengan",
-        "text": "Koperasi susu yang membagikan pengalaman penerapan smart factory pada seminar Juni 2026."
-      },
-      {
-        "loc": "Tegal, Jawa Tengah",
-        "name": "Koperasi Tegal Manufaktur",
-        "text": "Koperasi manufaktur penerima manfaat proyek ODA Smart Factory."
-      },
-      {
-        "loc": "Kuningan, Jawa Barat",
-        "name": "Koperasi Produsen Susu Karya Nugraha Jaya",
-        "text": "Koperasi produsen susu penerima manfaat proyek ODA Smart Factory."
-      }
-    ],
+    "title": "31 penerima manfaat dalam tiga tahun",
+    "intro": "Koperasi, UKM, dan perguruan tinggi penerima manfaat teknologi proyek ODA Smart Factory Korea–Indonesia, 2024–2026.",
     "supportedBy": "Didukung oleh",
     "partners": [
       {
@@ -375,6 +358,18 @@
       },
       {
         "name": "KMAC",
+        "role": "Mitra proyek"
+      },
+      {
+        "name": "Zestech",
+        "role": "Mitra proyek"
+      },
+      {
+        "name": "Zin Cooperation",
+        "role": "Mitra proyek"
+      },
+      {
+        "name": "Internex",
         "role": "Mitra proyek"
       }
     ],
@@ -427,6 +422,11 @@
       "smartFarmingTractor": "Pertanian (smart farming, traktor)",
       "cosmetics": "Kosmetik",
       "medical": "Medis"
+    },
+    "categoryCount": {
+      "cooperative": "{count, plural, other {# koperasi}}",
+      "sme": "{count, plural, other {# UKM}}",
+      "university": "{count, plural, other {# perguruan tinggi}}"
     }
   },
   "partners": {

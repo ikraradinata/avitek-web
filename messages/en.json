@@ -324,25 +324,8 @@
   },
   "bene": {
     "kicker": "From the factory floor",
-    "title": "Cooperatives that have done it",
-    "intro": "Three of the 30 cooperatives and SMEs that benefited from the Smart Factory ODA project. Their full stories will be published once approved.",
-    "items": [
-      {
-        "loc": "Pangalengan, West Java",
-        "name": "Koperasi Peternak Bandung Selatan (KPBS) Pangalengan",
-        "text": "A dairy cooperative that shared its smart factory experience at the June 2026 seminar."
-      },
-      {
-        "loc": "Tegal, Central Java",
-        "name": "Koperasi Tegal Manufaktur",
-        "text": "A manufacturing cooperative and beneficiary of the Smart Factory ODA project."
-      },
-      {
-        "loc": "Kuningan, West Java",
-        "name": "Koperasi Produsen Susu Karya Nugraha Jaya",
-        "text": "A dairy producers' cooperative and beneficiary of the Smart Factory ODA project."
-      }
-    ],
+    "title": "31 beneficiaries over three years",
+    "intro": "Cooperatives, SMEs, and a university that received technology support from the Korea–Indonesia Smart Factory ODA project, 2024–2026.",
     "supportedBy": "Supported by",
     "partners": [
       {
@@ -375,6 +358,18 @@
       },
       {
         "name": "KMAC",
+        "role": "Project partner"
+      },
+      {
+        "name": "Zestech",
+        "role": "Project partner"
+      },
+      {
+        "name": "Zin Cooperation",
+        "role": "Project partner"
+      },
+      {
+        "name": "Internex",
         "role": "Project partner"
       }
     ],
@@ -427,6 +422,11 @@
       "smartFarmingTractor": "Agriculture (smart farming, tractors)",
       "cosmetics": "Cosmetics",
       "medical": "Medical"
+    },
+    "categoryCount": {
+      "cooperative": "{count, plural, one {# cooperative} other {# cooperatives}}",
+      "sme": "{count, plural, one {# SME} other {# SMEs}}",
+      "university": "{count, plural, one {# university} other {# universities}}"
     }
   },
   "partners": {

@@ -3,13 +3,16 @@ import { SectionHead } from "@/components/ui/section-head";
 
 type Priority = { title: string; text: string };
 
-// Tiga kepentingan utama AVITEK KUKM (materi Rapat Perdana hlm. 16)
-export function PriorityCards() {
+// Tiga kepentingan utama AVITEK KUKM (materi Rapat Perdana hlm. 16).
+// Dipakai di /program (latar putih) dan /tentang (latar ice, agar berselang dengan Tujuan).
+export function PriorityCards({
+  tone = "white",
+}: Readonly<{ tone?: "white" | "ice" }>) {
   const t = useTranslations("priorities");
   const items = t.raw("items") as Priority[];
 
   return (
-    <section id="kepentingan" aria-labelledby="priorities-title" className="section bg-white">
+    <section id="kepentingan" aria-labelledby="priorities-title" className={`section ${tone === "ice" ? "bg-ice" : "bg-white"}`}>
       <div className="wrap">
         <SectionHead
           titleId="priorities-title"
