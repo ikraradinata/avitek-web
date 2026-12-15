@@ -72,7 +72,7 @@ Jawaban atas butir 1–6 diperlukan sebelum halaman Pengurus tayang.
 2. **Fadzal I.** Ada di daftar pemilik sebagai pengurus non-pendiri ke-6, tetapi tidak ada di materi (5 non-pendiri, total 24). Apakah ia termasuk pengurus? **Sementara (arahan pemilik 15 Des 2026): ditempatkan di Direktorat 4**, menunggu konfirmasi pengurus.
 3. **Wakil Ketua.** Ada di bagan (hlm. 10), tetapi tidak diberi nama, dan hlm. 13 menyebut Pengurus Inti terdiri dari "tiga pimpinan utama". Apakah jabatan ini kosong, belum diisi, atau tidak ada?
 4. **Dewan Pembina, Kementerian UMKM.** Jabatan tertulis "Deputi Menteri Bidang — Kementerian UMKM RI". Nama bidangnya belum lengkap.
-5. **Izin tampil 4 penasihat**, sapaan, dan urutannya. Urutan hlm. 4 (Park, Kwon, Kim, Han) berbeda dari hlm. 27 (Kwon, Park, Kim, Han). Perlu juga diputuskan apakah situs memakai nama panggilan Barat ("John", "Yuli", "Kelly") dan nama Hangeul.
+5. **Izin tampil 4 penasihat**, sapaan, dan urutannya. Urutan hlm. 4 (Park, Kwon, Kim, Han) berbeda dari hlm. 27 (Kwon, Park, Kim, Han). Perlu juga diputuskan apakah situs memakai nama panggilan Barat ("John", "Yuli", "Kelly") dan nama Hangeul. **Izin tampil nama dan foto seluruh pengurus dan penasihat diberikan pengurus (disampaikan pemilik 15 Des 2026).** Urutan tetap hlm. 27.
 6. **Ejaan nama:** "Anindhita" (hlm. 2) atau "Anindita" (hlm. 14)? Lalu "Muhammad Afivudin" (hlm. 15) atau "M. Afivudin" (hlm. 3)?
 7. **30 anggota pertama: anggota atau target?** Hlm. 6 menulis "menargetkan 30 anggota perdana". Situs menyebut 10 koperasi dan 20 UKM sebagai *anggota awal* dan *penerima manfaat*. Apakah ke-30 penerima manfaat sudah resmi menjadi anggota?
 8. **Kalimat pengantar penerima manfaat keliru.** Kalimat ini tidak boleh disalin:
@@ -150,6 +150,6 @@ Prinsip:
 | T-54 | Bagian Penerima manfaat 2024–2026 | Jawaban §4 no. 7–9 |
 | T-55 | Beranda dan Tentang: 3 kepentingan utama, kartu direktorat, angka 24 pengurus, mitra proyek | T-52, T-53 |
 | T-56 | Halaman Pendiri: per sektor atau dialihkan | Keputusan pemilik |
-| T-57 | Foto acara 3 Nov (pendiri, penasihat, MoU) | File asli dan izin |
+| T-57 | Foto acara 3 Nov (pendiri, penasihat, MoU) dan foto profil | File asli (izin sudah ada, 15 Des 2026) |
 
 T-52 bisa langsung dikerjakan di branch `feat/halaman-pengurus`. Data yang belum pasti dibiarkan "menyusul" sampai dijawab.

@@ -1081,6 +1081,22 @@
     "title": "AVITEK KUKM telah diluncurkan",
     "text": "Pada 3 November 2026, AVITEK KUKM diluncurkan bersama Menteri Koperasi RI Ferry Juliantono di Auditorium Lantai 2 Kementerian Koperasi, bersamaan dengan penutupan proyek ODA Smart Factory. Acara dihadiri Duta Besar Korea Selatan untuk Indonesia dan Chairman INNOBIZ Association, serta ditandai penandatanganan MoU AVITEK–INNOBIZ.",
     "agendaToggle": "Lihat susunan acara peluncuran",
-    "photosPending": "Dokumentasi foto menyusul."
+    "photos": {
+      "title": "Dokumentasi peluncuran",
+      "items": {
+        "founders": {
+          "caption": "Pendiri AVITEK KUKM pada acara peluncuran, 3 November 2026.",
+          "alt": "Sebelas orang berdiri berjajar di panggung, di depan layar bertuliskan Korea–Indonesia Smart Factory ODA Project."
+        },
+        "advisors": {
+          "caption": "Penyerahan sertifikat Penasihat Kehormatan Internasional, 3 November 2026.",
+          "alt": "Empat orang berdiri di panggung, tiga di antaranya memegang sertifikat."
+        },
+        "mou": {
+          "caption": "Penandatanganan MoU INNOBIZ Association dan AVITEK KUKM, 3 November 2026.",
+          "alt": "Dua penanda tangan menunjukkan dokumen MoU di depan layar bertuliskan MOU Signing Ceremony, disaksikan para tamu."
+        }
+      }
+    }
   }
 }

@@ -96,7 +96,7 @@ Analisis materi dan pertanyaan terbuka: `docs/11-ANALISIS-MATERI-RAPAT-PERDANA.m
 - [x] **T-54** Halaman Penerima manfaat 2024–2026 (`/penerima-manfaat`, EN `/beneficiaries`): 31 penerima per tahun, data di `src/config/beneficiaries.ts`. Kategori dan ejaan mengikuti materi; §4 no. 7–9 tetap perlu dijawab pengurus
 - [x] **T-55** Beranda: kartu 4 direktorat di ringkasan Program, penerima manfaat per tahun (31), mitra proyek + Zestech, Zin Cooperation, Internex. Tentang: 3 kepentingan utama. Angka "24 pengurus" ditunda sampai §4 no. 2 dijawab
 - [x] **T-56** Halaman Pendiri per sektor (Akademisi 3, Pemerintah 3, Industri 9) sesuai materi hlm. 2, dengan institusi dan urutan seperti materi (Ikrar: Integra Aplikasi Artifisial). Tidak dialihkan (keputusan pemilik 15 Des 2026)
-- [ ] **T-57** Foto acara 3 Nov (pendiri, penasihat, MoU)
+- [x] **T-57** Foto acara 3 Nov (pendiri, penasihat, MoU) di bagian Peluncuran Beranda, diambil dari materi Rapat Perdana hlm. 2, 4, 30 (izin pengurus 15 Des 2026). Foto profil per orang belum ada
 
 ## Catatan risiko jadwal
 - Jika peninjau EN belum selesai pada Senin sore, **tayangkan dengan EN draf**. Draf sudah disusun hati-hati dan lebih baik daripada tidak ada halaman EN saat delegasi Korea hadir. Perbaiki setelah acara.

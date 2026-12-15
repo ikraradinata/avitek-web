@@ -1081,6 +1081,22 @@
     "title": "AVITEK KUKM has launched",
     "text": "On 3 November 2026, AVITEK KUKM was launched with Indonesia's Minister of Cooperatives, Ferry Juliantono, in the 2nd Floor Auditorium of the Ministry of Cooperatives, at the closing of the Smart Factory ODA project. The South Korean Ambassador to Indonesia and the Chairman of the INNOBIZ Association attended, and AVITEK and INNOBIZ signed an MoU.",
     "agendaToggle": "See the launch programme",
-    "photosPending": "Photos will follow."
+    "photos": {
+      "title": "Launch photos",
+      "items": {
+        "founders": {
+          "caption": "AVITEK KUKM founders at the launch, 3 November 2026.",
+          "alt": "Eleven people standing in a row on stage, in front of a screen reading Korea–Indonesia Smart Factory ODA Project."
+        },
+        "advisors": {
+          "caption": "Certificates presented to the International Honorary Advisors, 3 November 2026.",
+          "alt": "Four people standing on stage, three of them holding certificates."
+        },
+        "mou": {
+          "caption": "Signing of the MoU between INNOBIZ Association and AVITEK KUKM, 3 November 2026.",
+          "alt": "Two signatories holding up MoU documents in front of a screen reading MOU Signing Ceremony, watched by guests."
+        }
+      }
+    }
   }
 }
