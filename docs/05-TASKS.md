@@ -89,6 +89,15 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 - [ ] **T-50** Isi jabatan, gelar, instansi, foto, dan izin tampil dari `docs/10-DATA-PENGURUS.md`; ganti bagan contoh dengan struktur resmi
 - [ ] **T-51** Persetujuan teks halaman (bagian D), keputusan redirect `/tentang/pendiri`, lalu merge
 
+## M12 — Konten resmi Rapat Perdana (14 Des 2026)
+Analisis materi dan pertanyaan terbuka: `docs/11-ANALISIS-MATERI-RAPAT-PERDANA.md`.
+- [x] **T-52** Halaman Pengurus sesuai bagan resmi: Dewan Pembina (ex officio), Dewan Pengawas, Penasihat, Pengurus Inti, 4 direktorat bernama (branch `feat/halaman-pengurus`; masih menunggu §4 no. 2–6 dan izin tampil)
+- [ ] **T-53** Halaman Program per direktorat, Country Desk, target, kemitraan
+- [ ] **T-54** Bagian Penerima manfaat 2024–2026
+- [ ] **T-55** Beranda dan Tentang: 3 kepentingan utama, kartu direktorat, angka pengurus, mitra proyek
+- [ ] **T-56** Halaman Pendiri: per sektor atau dialihkan
+- [ ] **T-57** Foto acara 3 Nov (pendiri, penasihat, MoU)
+
 ## Catatan risiko jadwal
 - Jika peninjau EN belum selesai pada Senin sore, **tayangkan dengan EN draf**. Draf sudah disusun hati-hati dan lebih baik daripada tidak ada halaman EN saat delegasi Korea hadir. Perbaiki setelah acara.
 - Jika M3 tidak selesai Senin siang, tayangkan dulu dengan formulir sementara Google Form (ID dan EN).

@@ -209,65 +209,98 @@
   },
   "board": {
     "metaTitle": "Board — AVITEK KUKM",
-    "metaDescription": "Organization chart and board members of AVITEK KUKM, the Association of Technology Innovation for Cooperatives and SMEs.",
+    "metaDescription": "Organization chart and board of AVITEK KUKM: Board of Patrons, Supervisory Board, International Honorary Advisors, core board, and four directorates.",
     "kicker": "Organization",
     "title": "AVITEK KUKM board",
-    "intro": "The core board, councils, and directorates that run AVITEK KUKM together.",
+    "intro": "AVITEK KUKM's organizational structure is designed for strong, accountable, results-oriented governance.",
     "chartTitle": "Organization chart",
-    "councilsKicker": "Councils and Advisors",
-    "councilsIntro": "Advise, oversee, and guide the board.",
-    "membersKicker": "Founders and board members",
+    "chartLabel": "AVITEK KUKM organization chart",
+    "membersKicker": "Board members",
     "membersTitle": "Board profiles",
-    "membersIntro": "Listed in the order set by the board.",
+    "membersIntro": "The founders, board members, and advisors who run AVITEK KUKM.",
     "count": "{count, plural, one {# person} other {# people}}",
     "pending": "Name to be announced",
+    "exOfficio": "ex officio",
     "roles": {
       "chair": "Chairperson",
       "viceChair": "Vice Chairperson",
       "secretary": "Secretary General",
       "treasurer": "Treasurer",
-      "director": "Director",
-      "deputyDirector": "Deputy Director"
+      "supervisorChair": "Chair, Supervisory Board",
+      "supervisorMember": "Member, Supervisory Board"
+    },
+    "duties": {
+      "chair": "Leads AVITEK KUKM's overall strategic direction and policies.",
+      "secretary": "Responsible for administrative coordination, internal communication, and running the secretariat.",
+      "treasurer": "Manages the association's finances, budget, and financial reporting with accountability and transparency."
     },
     "groups": {
       "core": {
-        "title": "Core board"
+        "title": "Core board",
+        "desc": "The leaders responsible for the association's strategic direction, operational coordination, and resources."
       },
       "patrons": {
         "title": "Board of Patrons",
-        "desc": "Provides direction and strategic counsel to the board."
+        "desc": "Officials of the relevant ministries, serving ex officio, who keep the association's work aligned with government policy on technology-driven development of cooperatives and SMEs.",
+        "chartSub": "Ex officio, Ministry of Cooperatives and Ministry of MSMEs",
+        "note": "Board of Patrons membership is ex officio and follows structural positions in the relevant ministries.",
+        "ministries": [
+          {
+            "name": "Ministry of Cooperatives of the Republic of Indonesia",
+            "posts": [
+              "Deputy Minister for Institutional Affairs and Cooperative Digitalization",
+              "Deputy Secretary"
+            ]
+          },
+          {
+            "name": "Ministry of MSMEs of the Republic of Indonesia",
+            "posts": [
+              "Deputy Minister",
+              "Deputy Secretary"
+            ]
+          }
+        ]
       },
       "supervisors": {
         "title": "Supervisory Board",
-        "desc": "Oversees program delivery and the association's finances."
+        "desc": "Ensures the organization is governed in line with its articles of association and the principles of transparency and accountability, and oversees programs and finances."
       },
       "advisors": {
         "title": "International Honorary Advisors",
-        "desc": "Four advisors from South Korea guide AVITEK's international cooperation."
+        "desc": "Four advisors from South Korea who bring international networks, industry expertise, and cross-border experience.",
+        "chartSub": "Four advisors from South Korea"
       },
       "directorates": {
         "title": "Directorates",
-        "desc": "Directorate names and members to be announced."
+        "desc": "Four complementary directorates, from technology to institutional partnership and advocacy."
       },
       "directorate1": {
-        "title": "Directorate 1"
+        "title": "Directorate 1",
+        "name": "Technology, Innovation & Digital Transformation",
+        "focus": "Smart Factory, AI, IoT, research, standardization"
       },
       "directorate2": {
-        "title": "Directorate 2"
+        "title": "Directorate 2",
+        "name": "Business Development, Investment & International Cooperation",
+        "focus": "Business matching, investment, exports, international partnerships"
       },
       "directorate3": {
-        "title": "Directorate 3"
+        "title": "Directorate 3",
+        "name": "Human Capital, Membership & Cooperative - SME Empowerment",
+        "focus": "Training, certification, membership, mentoring"
       },
       "directorate4": {
-        "title": "Directorate 4"
+        "title": "Directorate 4",
+        "name": "Institutional Partnership, Communication & Advocacy",
+        "focus": "Institutional relations, policy, publications, events"
       },
       "otherFounders": {
         "title": "Other founders",
-        "desc": "Positions to be announced."
+        "desc": "Placement in the structure to be announced."
       },
       "otherMembers": {
         "title": "Other board members",
-        "desc": "Positions to be announced."
+        "desc": "Placement in the structure to be announced."
       }
     }
   },
@@ -692,7 +725,21 @@
     "kicker": "Advisors",
     "title": "International Honorary Advisors",
     "intro": "Four advisors from South Korea guide AVITEK's international cooperation.",
-    "pending": "Advisor profiles will follow once details and consent are complete."
+    "pending": "Advisor profiles will follow once details and consent are complete.",
+    "items": {
+      "kwon-keewoon": {
+        "role": "Smart Manufacturing & Industrial Technology"
+      },
+      "park-nojeong": {
+        "role": "International Business & Market Access"
+      },
+      "kim-heesoon": {
+        "role": "Technology Transfer & Human Capital"
+      },
+      "han-hyejeong": {
+        "role": "Investment & Strategic Partnership"
+      }
+    }
   },
   "programs": {
     "metaTitle": "Programs — AVITEK KUKM",

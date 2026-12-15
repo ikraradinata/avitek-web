@@ -1,17 +1,17 @@
-// Susunan pengurus AVITEK KUKM untuk halaman /tentang/pengurus, mengikuti pola
-// halaman pengurus INOPI: Pengurus Inti, Dewan, lalu Direktorat.
+// Susunan pengurus AVITEK KUKM untuk halaman /tentang/pengurus.
 //
-// Orangnya diambil dari src/config/founders.ts lewat slug, jadi nama tidak
-// ditulis dua kali. Nama jabatan ada di messages board.roles.<role>, nama dan
-// fungsi kelompok di board.groups.<id>.
+// Sumber: materi Rapat Perdana AVITEK KUKM, 14 Desember 2026 (bagan hlm. 10,
+// Dewan Pembina hlm. 11, Dewan Pengawas hlm. 12, Pengurus Inti hlm. 13,
+// Direktorat hlm. 14–15 dan 17, penasihat hlm. 27). Analisis lengkap dan
+// pertanyaan terbuka: docs/11-ANALISIS-MATERI-RAPAT-PERDANA.md §4.
 //
-// STATUS (15 Des 2026): baru Ketua Umum yang pasti. Kursi tanpa `person` tampil
-// sebagai "Nama menyusul"; jumlah kursi dewan dan direktorat masih contoh.
-// Lembar isian: docs/10-DATA-PENGURUS.md. Jangan di-merge ke main sebelum
-// jabatan dan izin tampil dikonfirmasi.
+// Orangnya diambil dari src/config/founders.ts lewat slug. Nama jabatan ada di
+// messages board.roles.<role>, uraian tugas di board.duties.<role>, nama dan
+// fokus kelompok di board.groups.<id>. Jabatan Dewan Pembina (ex officio,
+// tanpa nama orang) ada di messages board.groups.patrons.ministries.
 //
-// Mengisi data: tulis slug orang di `person`. Orang yang sudah duduk di kursi
-// otomatis keluar dari kelompok "lainnya" di bawah halaman.
+// Jangan di-merge ke main sebelum pertanyaan §4 no. 1–6 terjawab dan izin
+// tampil dikonfirmasi.
 
 import { ADVISORS, BOARD_MEMBERS, FOUNDERS, type Founder } from "@/config/founders";
 
@@ -20,11 +20,11 @@ export type BoardRole =
   | "viceChair"
   | "secretary"
   | "treasurer"
-  | "director"
-  | "deputyDirector";
+  | "supervisorChair"
+  | "supervisorMember";
 
 export type BoardSeat = Readonly<{
-  // Kosong untuk anggota dewan (kartunya tanpa label jabatan)
+  // Kosong untuk anggota direktorat dan penasihat (tanpa label jabatan)
   role?: BoardRole;
   // Slug di src/config/founders.ts; kosong = nama menyusul
   person?: string;
@@ -36,55 +36,87 @@ export type BoardGroup = Readonly<{
   seats: readonly BoardSeat[];
 }>;
 
-// Pengurus Inti, urut sesuai bagan: Ketua Umum, Wakil, lalu Sekjen dan Bendahara
+// Pengurus Inti (hlm. 13): Ketua Umum, Sekretaris Jenderal, Bendahara Umum
 export const BOARD_CORE: BoardGroup = {
   id: "core",
   seats: [
-    // Prof. Meyliana tercatat sebagai Ketua di messages founders.items.meyliana
     { role: "chair", person: "meyliana" },
-    { role: "viceChair" },
-    { role: "secretary" },
-    { role: "treasurer" },
+    { role: "secretary", person: "nursidik" },
+    // Ejaan "Pamungkas" dikonfirmasi pemilik 15 Des 2026
+    { role: "treasurer", person: "rinto-pamungkas" },
   ],
 };
 
-// Jumlah Penasihat Kehormatan Internasional (WN Korea Selatan), fakta yang
-// dikunci di CLAUDE.md. Kursi terisi otomatis dari ADVISORS di founders.ts.
-const ADVISOR_TOTAL = 4;
+// Wakil Ketua tampil di kotak Ketua pada bagan (hlm. 10), tetapi namanya
+// belum ada (docs/11 §4 no. 3). Ganti dengan null bila jabatan ini tidak ada.
+export const VICE_CHAIR_SEAT: BoardSeat | null = { role: "viceChair" };
 
-// Dewan dan penasihat: tampil sejajar di kolom samping bagan dan sebagai
-// kelompok kartu
-export const BOARD_COUNCILS: readonly BoardGroup[] = [
-  { id: "patrons", seats: [{}, {}, {}] },
-  { id: "supervisors", seats: [{}, {}, {}] },
+// Dewan Pengawas (hlm. 12)
+export const BOARD_SUPERVISORS: BoardGroup = {
+  id: "supervisors",
+  seats: [
+    { role: "supervisorChair", person: "daniel-asnur" },
+    { role: "supervisorMember", person: "meliadi-sembiring" },
+  ],
+};
+
+// Penasihat Kehormatan Internasional (hlm. 27), urut sesuai founders.ts
+export const BOARD_ADVISORS: BoardGroup = {
+  id: "advisors",
+  seats: ADVISORS.map((advisor) => ({ person: advisor.slug })),
+};
+
+// Direktorat (hlm. 14–15), urutan anggota sesuai materi
+export const BOARD_DIRECTORATES: readonly BoardGroup[] = [
   {
-    id: "advisors",
-    seats: Array.from({ length: ADVISOR_TOTAL }, (_, index) => ({
-      person: ADVISORS[index]?.slug,
-    })),
+    id: "directorate1",
+    seats: [
+      { person: "noerman-taufik" },
+      { person: "kieandy-susanto" },
+      { person: "anindhita-dewabharata" },
+      { person: "ikrar-adinata-arin" },
+    ],
+  },
+  {
+    id: "directorate2",
+    seats: [
+      { person: "subchan-gatot" },
+      { person: "victor-osman" },
+      { person: "idha-kristiana" },
+      { person: "kevin-deniswara" },
+    ],
+  },
+  {
+    id: "directorate3",
+    seats: [
+      { person: "m-afivudin" },
+      { person: "noerlina" },
+      { person: "robby-susanto" },
+      { person: "maydian-sunarlie" },
+    ],
+  },
+  {
+    id: "directorate4",
+    seats: [
+      { person: "andre-mulpyana" },
+      { person: "tutut-handayani" },
+      { person: "sunardi" },
+    ],
   },
 ];
 
-// Direktorat: tiap direktorat berisi 4 orang (arahan pemilik 15 Des 2026):
-// Direktur, Deputi Direktur, dan dua kursi yang jabatannya belum diketahui
-// (tampil tanpa label). Nama direktorat dan orangnya menyusul; jumlah
-// direktorat (4) masih contoh. Saat datanya ada, ganti id dengan kunci baru di
-// messages board.groups (misalnya "partnership").
-export const BOARD_DIRECTORATES: readonly BoardGroup[] = [1, 2, 3, 4].map(
-  (n) => ({
-    id: `directorate${n}`,
-    seats: [{ role: "director" }, { role: "deputyDirector" }, {}, {}],
-  }),
-);
-
 const SEATED = new Set(
-  [BOARD_CORE, ...BOARD_COUNCILS, ...BOARD_DIRECTORATES].flatMap((group) =>
-    group.seats.flatMap((seat) => (seat.person ? [seat.person] : [])),
+  [BOARD_CORE, BOARD_SUPERVISORS, BOARD_ADVISORS, ...BOARD_DIRECTORATES].flatMap(
+    (group) => group.seats.flatMap((seat) => (seat.person ? [seat.person] : [])),
   ),
 );
 
-// Pendiri dan pengurus yang belum punya kursi, urut sesuai daftar pemilik.
-// Kelompok kosong tidak ditampilkan.
+// Total orang yang duduk di struktur (materi hlm. 5: 24 pengurus)
+export const SEATED_TOTAL = SEATED.size;
+
+// Pendiri dan pengurus yang belum ada di struktur resmi, urut sesuai daftar
+// pemilik. Saat ini hanya "Fadzal I." (docs/11 §4 no. 2). Kelompok kosong
+// tidak ditampilkan.
 export const UNSEATED_GROUPS: readonly Readonly<{
   id: "otherFounders" | "otherMembers";
   people: readonly Founder[];

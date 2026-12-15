@@ -209,65 +209,98 @@
   },
   "board": {
     "metaTitle": "Pengurus — AVITEK KUKM",
-    "metaDescription": "Bagan organisasi dan susunan pengurus AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
+    "metaDescription": "Struktur organisasi dan susunan pengurus AVITEK KUKM: Dewan Pembina, Dewan Pengawas, Penasihat Kehormatan Internasional, Pengurus Inti, dan empat direktorat.",
     "kicker": "Struktur organisasi",
     "title": "Pengurus AVITEK KUKM",
-    "intro": "Pengurus inti, dewan, dan direktorat yang bersama-sama menjalankan AVITEK KUKM.",
+    "intro": "Struktur organisasi AVITEK KUKM dirancang untuk memastikan tata kelola yang kuat, akuntabel, dan berorientasi pada hasil.",
     "chartTitle": "Bagan organisasi",
-    "councilsKicker": "Dewan dan Penasihat",
-    "councilsIntro": "Mendampingi, mengawasi, dan memberi arahan kepada pengurus.",
-    "membersKicker": "Para pendiri dan pengurus",
+    "chartLabel": "Bagan organisasi AVITEK KUKM",
+    "membersKicker": "Susunan pengurus",
     "membersTitle": "Profil pengurus",
-    "membersIntro": "Urutan mengikuti susunan yang ditetapkan pengurus.",
+    "membersIntro": "Para pendiri, pengurus, dan penasihat yang menjalankan AVITEK KUKM.",
     "count": "{count, plural, other {# orang}}",
     "pending": "Nama menyusul",
+    "exOfficio": "ex officio",
     "roles": {
       "chair": "Ketua Umum",
-      "viceChair": "Wakil Ketua Umum",
+      "viceChair": "Wakil Ketua",
       "secretary": "Sekretaris Jenderal",
       "treasurer": "Bendahara Umum",
-      "director": "Direktur",
-      "deputyDirector": "Deputi Direktur"
+      "supervisorChair": "Ketua Dewan Pengawas",
+      "supervisorMember": "Anggota Dewan Pengawas"
+    },
+    "duties": {
+      "chair": "Memimpin seluruh arah strategis dan kebijakan organisasi AVITEK KUKM.",
+      "secretary": "Bertanggung jawab atas koordinasi administrasi, komunikasi internal, dan pengelolaan sekretariat organisasi.",
+      "treasurer": "Mengelola keuangan, anggaran, dan pelaporan keuangan asosiasi secara akuntabel dan transparan."
     },
     "groups": {
       "core": {
-        "title": "Pengurus Inti"
+        "title": "Pengurus Inti",
+        "desc": "Pimpinan yang bertanggung jawab atas arah strategis, koordinasi operasional, dan pengelolaan sumber daya asosiasi."
       },
       "patrons": {
         "title": "Dewan Pembina",
-        "desc": "Memberi arahan dan pertimbangan strategis bagi pengurus."
+        "desc": "Pejabat kementerian terkait secara ex officio, yang menjaga sinergi kebijakan antara asosiasi dan agenda pemerintah dalam pengembangan koperasi dan UKM berbasis teknologi.",
+        "chartSub": "Ex officio dari Kementerian Koperasi dan Kementerian UMKM",
+        "note": "Keanggotaan Dewan Pembina bersifat ex officio, mengikuti jabatan struktural di kementerian terkait.",
+        "ministries": [
+          {
+            "name": "Kementerian Koperasi RI",
+            "posts": [
+              "Deputi Menteri Bidang Kelembagaan dan Digitalisasi Koperasi",
+              "Sekretaris Deputi"
+            ]
+          },
+          {
+            "name": "Kementerian UMKM RI",
+            "posts": [
+              "Deputi Menteri",
+              "Sekretaris Deputi"
+            ]
+          }
+        ]
       },
       "supervisors": {
         "title": "Dewan Pengawas",
-        "desc": "Mengawasi pelaksanaan program dan pengelolaan keuangan asosiasi."
+        "desc": "Memastikan tata kelola organisasi berjalan sesuai anggaran dasar, prinsip transparansi, dan akuntabilitas, serta mengawasi pelaksanaan program dan keuangan asosiasi."
       },
       "advisors": {
         "title": "Penasihat Kehormatan Internasional",
-        "desc": "Empat penasihat dari Korea Selatan mendampingi arah kerja sama internasional AVITEK."
+        "desc": "Empat penasihat dari Korea Selatan yang membawa jaringan internasional, keahlian industri, dan pengalaman lintas negara.",
+        "chartSub": "Empat penasihat dari Korea Selatan"
       },
       "directorates": {
         "title": "Direktorat",
-        "desc": "Nama direktorat dan pengurusnya menyusul."
+        "desc": "Empat direktorat yang saling melengkapi, dari teknologi hingga kelembagaan dan advokasi."
       },
       "directorate1": {
-        "title": "Direktorat 1"
+        "title": "Direktorat 1",
+        "name": "Technology, Innovation & Digital Transformation",
+        "focus": "Smart Factory, AI, IoT, riset, standardisasi"
       },
       "directorate2": {
-        "title": "Direktorat 2"
+        "title": "Direktorat 2",
+        "name": "Business Development, Investment & International Cooperation",
+        "focus": "Business matching, investasi, ekspor, kemitraan internasional"
       },
       "directorate3": {
-        "title": "Direktorat 3"
+        "title": "Direktorat 3",
+        "name": "Human Capital, Membership & Cooperative - SME Empowerment",
+        "focus": "Pelatihan, sertifikasi, keanggotaan, pendampingan"
       },
       "directorate4": {
-        "title": "Direktorat 4"
+        "title": "Direktorat 4",
+        "name": "Institutional Partnership, Communication & Advocacy",
+        "focus": "Hubungan kelembagaan, kebijakan, publikasi, acara"
       },
       "otherFounders": {
         "title": "Pendiri lainnya",
-        "desc": "Penempatan jabatan menyusul."
+        "desc": "Penempatan dalam struktur menyusul."
       },
       "otherMembers": {
         "title": "Pengurus lainnya",
-        "desc": "Penempatan jabatan menyusul."
+        "desc": "Penempatan dalam struktur menyusul."
       }
     }
   },
@@ -692,7 +725,21 @@
     "kicker": "Penasihat",
     "title": "Penasihat Kehormatan Internasional",
     "intro": "Empat penasihat dari Korea Selatan mendampingi arah kerja sama internasional AVITEK.",
-    "pending": "Profil penasihat menyusul setelah data dan persetujuan lengkap."
+    "pending": "Profil penasihat menyusul setelah data dan persetujuan lengkap.",
+    "items": {
+      "kwon-keewoon": {
+        "role": "Smart Manufacturing & Industrial Technology"
+      },
+      "park-nojeong": {
+        "role": "International Business & Market Access"
+      },
+      "kim-heesoon": {
+        "role": "Technology Transfer & Human Capital"
+      },
+      "han-hyejeong": {
+        "role": "Investment & Strategic Partnership"
+      }
+    }
   },
   "programs": {
     "metaTitle": "Program — AVITEK KUKM",

@@ -19,6 +19,8 @@ export type Founder = {
   chair?: boolean;
   // Isi setelah foto asli dan izin pendiri diterima, misalnya /founders/meyliana.jpg
   photo?: string;
+  // Nama dalam aksara asli (misalnya Hangeul untuk penasihat Korea)
+  nativeName?: string;
 };
 
 // Jumlah seluruh pendiri. Sumber: Penjelasan Singkat AVITEK KUKM, dikonfirmasi
@@ -87,11 +89,11 @@ const PEOPLE: readonly Founder[] = [
     initials: "N",
   },
   {
-    slug: "rinto-pakungkas",
+    slug: "rinto-pamungkas",
     group: "founder",
     consent: true,
-    name: "Rinto Pakungkas",
-    plainName: "Rinto Pakungkas",
+    name: "Rinto Pamungkas",
+    plainName: "Rinto Pamungkas",
     credentials: "",
     initials: "RP",
   },
@@ -242,6 +244,50 @@ const PEOPLE: readonly Founder[] = [
     plainName: "Fadzal I.",
     credentials: "",
     initials: "FI",
+  },
+  // Penasihat Kehormatan Internasional (WN Korea Selatan). Sumber: materi
+  // Rapat Perdana 14 Des 2026, hlm. 27 (urutan Honorary Advisor 1–4). Fokus
+  // kontribusi ada di messages advisors.items.<slug>.role.
+  // TODO(izin): konfirmasi izin tampil, sapaan, dan urutan sebelum merge.
+  {
+    slug: "kwon-keewoon",
+    group: "advisor",
+    consent: true,
+    name: "Kwon Keewoon",
+    plainName: "Kwon Keewoon",
+    credentials: "",
+    initials: "KK",
+    nativeName: "권기운",
+  },
+  {
+    slug: "park-nojeong",
+    group: "advisor",
+    consent: true,
+    name: "Park Nojeong",
+    plainName: "Park Nojeong",
+    credentials: "",
+    initials: "PN",
+    nativeName: "박노정",
+  },
+  {
+    slug: "kim-heesoon",
+    group: "advisor",
+    consent: true,
+    name: "Kim Heesoon",
+    plainName: "Kim Heesoon",
+    credentials: "",
+    initials: "KH",
+    nativeName: "김희순",
+  },
+  {
+    slug: "han-hyejeong",
+    group: "advisor",
+    consent: true,
+    name: "Han Hyejeong",
+    plainName: "Han Hyejeong",
+    credentials: "",
+    initials: "HH",
+    nativeName: "한혜정",
   },
 ];
 

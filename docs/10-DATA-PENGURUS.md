@@ -1,5 +1,7 @@
 # Data Pengurus AVITEK KUKM
 
+> **Pembaruan 15 Des 2026:** struktur, jabatan, dan anggota direktorat kini mengikuti materi Rapat Perdana 14 Des 2026 (T-52). Bagian A–D di bawah sudah tidak berlaku untuk struktur. Pertanyaan yang masih terbuka ada di `docs/11-ANALISIS-MATERI-RAPAT-PERDANA.md` §4. Lembar ini tetap dipakai untuk foto dan izin tampil (bagian B dan C).
+
 Lembar isian untuk halaman **Pengurus** di `/id/tentang/pengurus` dan `/en/about/board`. Layout halaman ini mengikuti pola halaman pengurus INOPI: bagan organisasi, lalu kartu orang per kelompok. Tempat datanya:
 
 - `src/config/founders.ts`: nama, gelar, inisial, izin tampil. **Urutan di file ini = urutan tampil.**
@@ -53,7 +55,7 @@ Urutan sesuai daftar dari pemilik. Gelar hanya ditulis untuk Prof. Meyliana: S.K
 | 2 | Daniel Asnur | | ☐ | ☐ |
 | 3 | Meliadi Sembiring | | ☐ | ☐ |
 | 4 | Nursidik | | ☐ | ☐ |
-| 5 | Rinto Pakungkas | | ☐ | ☐ |
+| 5 | Rinto Pamungkas | | ☐ | ☐ |
 | 6 | Noerman Taufik | | ☐ | ☐ |
 | 7 | Subchan Gatot | | ☐ | ☐ |
 | 8 | Andre Mulpyana | | ☐ | ☐ |
