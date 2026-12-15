@@ -309,3 +309,54 @@ export function findPerson(slug: string): Founder | undefined {
 export const BOARD_MEMBERS = PEOPLE.filter(
   (person) => person.group === "board" && person.consent,
 );
+
+// Sektor dan institusi pendiri untuk halaman Pendiri. Sumber: materi Rapat
+// Perdana 14 Des 2026, hlm. 2 (Akademisi 3, Pemerintah 3, Industri 9). Pemilik
+// menyetujui tampilan sesuai isi materi (15 Des 2026). Urutan di bawah = urutan
+// tampil di dalam tiap sektor. Institusi adalah nama diri, tidak diterjemahkan.
+// Koreksi pemilik: Ikrar Adinata Arin = Integra Aplikasi Artifisial
+// (materi menulis "Citibank & IAA").
+export type FounderSector = "academia" | "government" | "industry";
+
+export const FOUNDER_SECTORS: readonly FounderSector[] = [
+  "academia",
+  "government",
+  "industry",
+];
+
+type FounderProfile = { slug: string; sector: FounderSector; institution: string };
+
+const FOUNDER_PROFILES: readonly FounderProfile[] = [
+  { slug: "meyliana", sector: "academia", institution: "BINUS" },
+  { slug: "anindhita-dewabharata", sector: "academia", institution: "BINUS" },
+  { slug: "kevin-deniswara", sector: "academia", institution: "BINUS" },
+  { slug: "daniel-asnur", sector: "government", institution: "Kemenkop" },
+  { slug: "nursidik", sector: "government", institution: "KemenUMKM" },
+  { slug: "meliadi-sembiring", sector: "government", institution: "Innobiz" },
+  { slug: "rinto-pamungkas", sector: "industry", institution: "Internex/Wincom" },
+  { slug: "noerman-taufik", sector: "industry", institution: "Indonesia Cloud" },
+  { slug: "subchan-gatot", sector: "industry", institution: "KADIN & APINDO" },
+  { slug: "victor-osman", sector: "industry", institution: "Dreamaxtion" },
+  { slug: "andre-mulpyana", sector: "industry", institution: "KADIN & PII" },
+  { slug: "kieandy-susanto", sector: "industry", institution: "1SGS" },
+  { slug: "ikrar-adinata-arin", sector: "industry", institution: "Integra Aplikasi Artifisial" },
+  { slug: "idha-kristiana", sector: "industry", institution: "V-TEKI" },
+  { slug: "sunardi", sector: "industry", institution: "SUN EDU" },
+];
+
+// Pendiri dalam satu sektor, berurutan sesuai FOUNDER_PROFILES
+export function foundersInSector(sector: FounderSector): Founder[] {
+  return FOUNDER_PROFILES.filter((profile) => profile.sector === sector)
+    .map((profile) => FOUNDERS.find((founder) => founder.slug === profile.slug))
+    .filter((founder): founder is Founder => founder !== undefined);
+}
+
+// Institusi pendiri untuk kartu di halaman Pendiri (kosong jika tidak ada)
+export function institutionOf(slug: string): string {
+  return FOUNDER_PROFILES.find((profile) => profile.slug === slug)?.institution ?? "";
+}
+
+// Pendiri yang belum diberi sektor (misalnya pendiri baru), agar tidak hilang
+export const FOUNDERS_WITHOUT_SECTOR = FOUNDERS.filter(
+  (founder) => !FOUNDER_PROFILES.some((profile) => profile.slug === founder.slug),
+);

@@ -181,7 +181,7 @@
     "metaDescription": "Mengenal para pendiri AVITEK KUKM, Asosiasi Inovasi Teknologi Koperasi dan UKM.",
     "kicker": "Pendiri",
     "title": "Orang-orang di balik AVITEK KUKM",
-    "intro": "Para pendiri AVITEK KUKM berasal dari kalangan akademisi dan pelaku usaha teknologi. Berikut para pendiri AVITEK KUKM.",
+    "intro": "AVITEK KUKM didirikan oleh 15 tokoh terkemuka dari berbagai institusi akademik, pemerintahan, industri, dan asosiasi bisnis, yang bersatu dengan visi bersama untuk mendorong inovasi teknologi bagi koperasi dan UKM Indonesia.",
     "more": "Profil pendiri lainnya akan ditambahkan setelah data dan persetujuannya lengkap.",
     "moreCard": "Pendiri lainnya",
     "moreCardSub": "Profil menyusul",
@@ -198,14 +198,20 @@
       },
       "ikrar-adinata-arin": {
         "role": "Pendiri",
-        "affiliation": "Dosen dan Peneliti, BINUS University"
+        "affiliation": "Integra Aplikasi Artifisial"
       },
       "sunardi": {
         "role": "Pendiri",
         "affiliation": "Salah satu Pendiri & CEO, SUNEDU ID"
       }
     },
-    "roleDefault": "Pendiri"
+    "roleDefault": "Pendiri",
+    "sectors": {
+      "academia": "Akademisi",
+      "government": "Pemerintah",
+      "industry": "Industri"
+    },
+    "sectorCount": "{count, plural, other {# pendiri}}"
   },
   "board": {
     "metaTitle": "Pengurus — AVITEK KUKM",

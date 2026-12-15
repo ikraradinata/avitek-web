@@ -181,7 +181,7 @@
     "metaDescription": "Meet the founders of AVITEK KUKM, the Association of Technology Innovation for Cooperatives and SMEs.",
     "kicker": "Founders",
     "title": "The people behind AVITEK KUKM",
-    "intro": "AVITEK KUKM's founders come from academia and technology businesses. Here are AVITEK KUKM's founders.",
+    "intro": "AVITEK KUKM was founded by 15 leading figures from academic institutions, government, industry, and business associations, united by a shared vision of advancing technology innovation for Indonesian cooperatives and SMEs.",
     "more": "Profiles of the other founders will be added once their details and consent are complete.",
     "moreCard": "Other founders",
     "moreCardSub": "Profiles coming soon",
@@ -198,14 +198,20 @@
       },
       "ikrar-adinata-arin": {
         "role": "Founder",
-        "affiliation": "Lecturer & Researcher, BINUS University"
+        "affiliation": "Integra Aplikasi Artifisial"
       },
       "sunardi": {
         "role": "Founder",
         "affiliation": "Co-Founder & CEO, SUNEDU ID"
       }
     },
-    "roleDefault": "Founder"
+    "roleDefault": "Founder",
+    "sectors": {
+      "academia": "Academia",
+      "government": "Government",
+      "industry": "Industry"
+    },
+    "sectorCount": "{count, plural, one {# founder} other {# founders}}"
   },
   "board": {
     "metaTitle": "Board — AVITEK KUKM",

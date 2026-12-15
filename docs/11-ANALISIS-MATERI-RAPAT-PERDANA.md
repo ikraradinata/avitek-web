@@ -53,7 +53,7 @@ Status: **Fakta** (sudah terjadi atau sudah ditetapkan), **Rencana** (belum berj
 | Dewan Pengawas | 3 kursi | 2 orang | Isi sesuai materi |
 | Penasihat | 4 kursi "Nama menyusul" | 4 nama + fokus kontribusi | Isi setelah izin |
 | Kelompok pendiri | Satu daftar 15 urut | 3 sektor: Akademisi, Pemerintah, Industri | Opsional: kelompokkan per sektor di halaman Pendiri |
-| Teks kartu Anggota awal (pendiri) | "Dari BINUS University, Kementerian Koperasi, Kementerian UMKM, KADIN, APINDO, dan pelaku usaha" | Akademisi, pemerintah, industri; Innobiz, PII, Citibank, dan lain-lain | Sesuaikan, misalnya "Dari kalangan akademisi, pemerintah, dan industri" |
+| Teks kartu Anggota awal (pendiri) | "Dari BINUS University, Kementerian Koperasi, Kementerian UMKM, KADIN, APINDO, dan pelaku usaha" | Akademisi, pemerintah, industri; Innobiz, PII, Integra Aplikasi Artifisial, dan lain-lain | Sesuaikan, misalnya "Dari kalangan akademisi, pemerintah, dan industri" |
 | Total pengurus | Tidak ada | 24 | Opsional: tambah kartu "24 pengurus" |
 | Mengapa AVITEK (Beranda) | 3 kartu: anggota, mitra, Indonesia | 3 kepentingan utama | Ganti atau selaraskan |
 | Program (rencana) | 4 kelompok: kemitraan kelembagaan, business matching, pelatihan, pembiayaan inovasi | Program unggulan per direktorat, Country Desk, target | Susun ulang per direktorat (T-53) |
@@ -86,7 +86,7 @@ Jawaban atas butir 1–6 diperlukan sebelum halaman Pengurus tayang.
     - Target 2027–2029 perlu persetujuan eksplisit untuk dipublikasikan, karena akan dibaca sebagai janji publik.
 
 Catatan lain:
-- Materi menyebut afiliasi Ikrar Adinata Arin "Citibank & IAA". Di messages tersimpan "Dosen dan Peneliti, BINUS University". Saat ini tidak tampil karena instansi disembunyikan, tetapi datanya sebaiknya diseragamkan.
+- Materi menyebut afiliasi Ikrar Adinata Arin "Citibank & IAA". **Dikoreksi pemilik 15 Des 2026: Integra Aplikasi Artifisial** (sudah diperbarui di messages). Saat ini tidak tampil karena instansi disembunyikan.
 - Materi memakai "China"; situs memakai "Tiongkok" untuk teks ID. Usul: tetap "Tiongkok" di teks ID dan "China" di EN, kecuali nama resmi seperti "China Desk".
 
 ## 5. Usulan pembaruan per halaman
