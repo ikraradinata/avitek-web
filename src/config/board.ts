@@ -65,12 +65,15 @@ export const BOARD_COUNCILS: readonly BoardGroup[] = [
   },
 ];
 
-// Direktorat: nama direktorat dan orangnya menyusul. Saat datanya ada, ganti
-// id dengan kunci baru di messages board.groups (misalnya "partnership").
+// Direktorat: tiap direktorat berisi 4 orang (arahan pemilik 15 Des 2026):
+// Direktur, Deputi Direktur, dan dua kursi yang jabatannya belum diketahui
+// (tampil tanpa label). Nama direktorat dan orangnya menyusul; jumlah
+// direktorat (4) masih contoh. Saat datanya ada, ganti id dengan kunci baru di
+// messages board.groups (misalnya "partnership").
 export const BOARD_DIRECTORATES: readonly BoardGroup[] = [1, 2, 3, 4].map(
   (n) => ({
     id: `directorate${n}`,
-    seats: [{ role: "director" }, { role: "deputyDirector" }],
+    seats: [{ role: "director" }, { role: "deputyDirector" }, {}, {}],
   }),
 );
 

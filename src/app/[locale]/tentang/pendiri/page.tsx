@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { AdvisorsSection } from "@/components/sections/AdvisorsSection";
 import { FoundersGrid } from "@/components/sections/FoundersGrid";
+import { FOUNDER_TOTAL, FOUNDERS } from "@/config/founders";
 import { PageHeader } from "@/components/ui/page-header";
 import { pageMetadata } from "@/lib/seo";
 
@@ -29,12 +29,14 @@ export default async function FoundersPage({ params: { locale } }: PageProps) {
       <section aria-label={t("title")} className="section bg-white">
         <div className="wrap">
           <FoundersGrid />
-          <p className="mx-auto mt-14 max-w-[60ch] text-center text-[.93rem] text-slate-muted">
-            {t("more")}
-          </p>
+          {/* Catatan "profil lainnya menyusul" hanya selama belum semua tampil */}
+          {FOUNDERS.length < FOUNDER_TOTAL && (
+            <p className="mx-auto mt-14 max-w-[60ch] text-center text-[.93rem] text-slate-muted">
+              {t("more")}
+            </p>
+          )}
         </div>
       </section>
-      <AdvisorsSection />
     </main>
   );
 }

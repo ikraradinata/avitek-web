@@ -16,7 +16,7 @@ Status: **layout sudah jadi di branch `feat/halaman-pengurus`, belum di-merge.**
 - **Izin:** persetujuan tertulis (email atau pesan) untuk menampilkan nama, gelar, jabatan, instansi, dan foto.
 
 ## A. Struktur pengurus
-Layout memakai pola INOPI: **Pengurus Inti** (bagan), **Dewan Pembina** dan **Dewan Pengawas** (kolom samping), lalu **Direktorat**. Baru Ketua Umum yang pasti. Jumlah kursi dewan (3) dan direktorat (4 × 2) masih contoh tata letak. Tulis nama persis seperti di bagian B atau C.
+Layout memakai pola INOPI: **Pengurus Inti** (bagan), **Dewan Pembina** dan **Dewan Pengawas** (kolom samping), lalu **Direktorat**. Baru Ketua Umum yang pasti. Tiap direktorat berisi 4 orang (arahan pemilik 15 Des 2026): Direktur, Deputi Direktur, dan 2 orang lain yang jabatannya belum diketahui. Jumlah kursi dewan (3) dan jumlah direktorat (4) masih contoh tata letak. Tulis nama persis seperti di bagian B atau C.
 
 **Pengurus Inti**
 
@@ -35,12 +35,12 @@ Layout memakai pola INOPI: **Pengurus Inti** (bagan), **Dewan Pembina** dan **De
 
 **Direktorat** (menyusul)
 
-| No | Nama direktorat (ID) | Nama direktorat (EN, opsional) | Direktur | Deputi Direktur |
-|---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
+| No | Nama direktorat (ID) | Nama direktorat (EN, opsional) | Direktur | Deputi Direktur | Anggota lain (nama dan jabatan) |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
 
 Nama dan orang yang belum ditempatkan tampil di kelompok "Pendiri lainnya" atau "Pengurus lainnya", dan otomatis pindah setelah jabatannya diisi.
 

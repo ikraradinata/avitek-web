@@ -7,7 +7,8 @@ export function FounderCard({ founder }: Readonly<{ founder: Founder }>) {
   const namespace = founder.group === "advisor" ? "advisors" : "founders";
   const t = useTranslations(namespace);
   const item = `items.${founder.slug}`;
-  // Profil tanpa teks peran memakai peran umum ("Pendiri"); instansi boleh kosong
+  // Profil tanpa teks peran memakai peran umum ("Pendiri"). Instansi sengaja
+  // tidak ditampilkan (arahan pemilik 15 Des 2026); datanya tetap di messages.
   const role = t.has(`${item}.role`) ? t(`${item}.role`) : t("roleDefault");
 
   return (
@@ -25,9 +26,6 @@ export function FounderCard({ founder }: Readonly<{ founder: Founder }>) {
       >
         {role}
       </p>
-      {t.has(`${item}.affiliation`) && (
-        <p className="mt-2 text-[.93rem]">{t(`${item}.affiliation`)}</p>
-      )}
     </li>
   );
 }
