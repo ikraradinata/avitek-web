@@ -275,24 +275,16 @@
         "desc": "Four complementary directorates, from technology to institutional partnership and advocacy."
       },
       "directorate1": {
-        "title": "Directorate 1",
-        "name": "Technology, Innovation & Digital Transformation",
-        "focus": "Smart Factory, AI, IoT, research, standardization"
+        "title": "Directorate 1"
       },
       "directorate2": {
-        "title": "Directorate 2",
-        "name": "Business Development, Investment & International Cooperation",
-        "focus": "Business matching, investment, exports, international partnerships"
+        "title": "Directorate 2"
       },
       "directorate3": {
-        "title": "Directorate 3",
-        "name": "Human Capital, Membership & Cooperative - SME Empowerment",
-        "focus": "Training, certification, membership, mentoring"
+        "title": "Directorate 3"
       },
       "directorate4": {
-        "title": "Directorate 4",
-        "name": "Institutional Partnership, Communication & Advocacy",
-        "focus": "Institutional relations, policy, publications, events"
+        "title": "Directorate 4"
       },
       "otherFounders": {
         "title": "Other founders",
@@ -796,6 +788,212 @@
       }
     ],
     "seeAll": "See all programs"
+  },
+  "priorities": {
+    "kicker": "Key priorities",
+    "title": "AVITEK KUKM's three key priorities",
+    "intro": "AVITEK KUKM addresses three fundamental challenges facing Indonesian cooperatives and SMEs: lagging technology adoption, limited access to markets and investment, and few bridges for international collaboration.",
+    "items": [
+      {
+        "title": "Technology Adoption",
+        "text": "Helping cooperatives and SMEs adopt current technologies, including smart factory, AI, IoT, automation, and business process digitalization, to raise productivity and competitiveness."
+      },
+      {
+        "title": "Business Development",
+        "text": "Opening business opportunities, attracting investment, building strategic partnerships, and widening market access for AVITEK's member cooperatives and SMEs."
+      },
+      {
+        "title": "International Collaboration",
+        "text": "Bridging technology and business matching between Indonesia and South Korea, Japan, China, and other ASEAN countries to speed up technology transfer."
+      }
+    ]
+  },
+  "directorates": {
+    "kicker": "Directorates",
+    "title": "Four directorates, one ecosystem",
+    "intro": "AVITEK KUKM's programs are run by four complementary directorates, from technology to institutional partnership and advocacy.",
+    "navLabel": "Jump to a directorate",
+    "goalsTitle": "Goals",
+    "tasksTitle": "Duties and responsibilities",
+    "programsTitle": "Flagship programs",
+    "plannedNote": "All flagship programs below are plans and have not started.",
+    "items": {
+      "directorate1": {
+        "label": "Directorate 1",
+        "name": "Technology, Innovation & Digital Transformation",
+        "focus": "Smart Factory, AI, IoT, research, standardization",
+        "goals": [
+          "Accelerate the adoption of smart factory and intelligent manufacturing technology in cooperatives and SMEs.",
+          "Encourage the use of AI and digital technology to improve operational efficiency and competitiveness.",
+          "Serve as a think tank that develops policy recommendations for the cooperative and SME technology ecosystem."
+        ],
+        "tasks": [
+          "Facilitate the adoption of smart factory, Industry 4.0, IoT, AI, robotics, and automation.",
+          "Assess the technology readiness of cooperatives and SMEs.",
+          "Develop digital transformation roadmaps.",
+          "Conduct applied research and technology innovation.",
+          "Develop a demonstration factory and living lab.",
+          "Facilitate technology transfer with international partners."
+        ],
+        "programs": [
+          {
+            "title": "Smart Factory Adoption Program",
+            "text": "Support for cooperatives and SMEs implementing smart factory technology."
+          },
+          {
+            "title": "AI for Cooperatives & SMEs",
+            "text": "Applying artificial intelligence to improve efficiency and product innovation."
+          },
+          {
+            "title": "Smart Factory & AI Innovation Hub",
+            "text": "An innovation hub for collaborative research and applied technology development."
+          },
+          {
+            "title": "Technology Assessment & Consulting",
+            "text": "Consulting and technology readiness assessments for members."
+          },
+          {
+            "title": "Technology Demonstration & Expo",
+            "text": "Exhibitions and demonstrations of current technology to broaden industry insight."
+          },
+          {
+            "title": "Research & Technology Best Practices",
+            "text": "Research publications and best-practice guides for technology adoption in cooperatives and SMEs."
+          }
+        ]
+      },
+      "directorate2": {
+        "label": "Directorate 2",
+        "name": "Business Development, Investment & International Cooperation",
+        "focus": "Business matching, investment, exports, international partnerships",
+        "goals": [
+          "Make sure technology adoption delivers real economic benefits, higher income, and new business opportunities for members.",
+          "Position AVITEK KUKM as the link between Indonesian cooperatives and SMEs and business partners, associations, and investors abroad."
+        ],
+        "tasks": [
+          "Develop business and investment opportunities for members.",
+          "Organize national and international business matching.",
+          "Build cooperation with cooperative and SME associations in South Korea, Japan, China, and ASEAN.",
+          "Facilitate exports, imports, joint ventures, and technology transfer.",
+          "Develop a database of business opportunities and international partners."
+        ],
+        "programs": [
+          {
+            "title": "Indonesia–Korea Business Matching",
+            "text": ""
+          },
+          {
+            "title": "Indonesia–Japan Business Partnership",
+            "text": ""
+          },
+          {
+            "title": "Indonesia–China Business Connection",
+            "text": ""
+          },
+          {
+            "title": "ASEAN Cooperative & SME Network",
+            "text": ""
+          },
+          {
+            "title": "International Trade Mission",
+            "text": ""
+          },
+          {
+            "title": "Investment & Business Forum",
+            "text": ""
+          },
+          {
+            "title": "AVITEK International Business Directory",
+            "text": ""
+          }
+        ]
+      },
+      "directorate3": {
+        "label": "Directorate 3",
+        "name": "Human Capital, Membership & Cooperative - SME Empowerment",
+        "focus": "Training, certification, membership, mentoring",
+        "goals": [
+          "Build the skills of cooperative and SME staff so they can adopt and operate new technology sustainably.",
+          "Grow an active membership and make sure cooperatives and SMEs gain real benefits from the association."
+        ],
+        "tasks": [
+          "Develop and expand AVITEK KUKM's membership.",
+          "Run training in smart factory, AI, IoT, and digitalization.",
+          "Develop competency certification with authorized institutions.",
+          "Run training of trainers.",
+          "Provide consulting and mentoring for cooperatives and SMEs.",
+          "Develop a digital platform for membership and member services."
+        ],
+        "programs": [
+          {
+            "title": "AVITEK Smart Factory Academy",
+            "text": "Intensive training in applying smart factory technology for cooperative and SME staff."
+          },
+          {
+            "title": "AI for SME Academy",
+            "text": "Artificial intelligence training designed for the needs of small and medium enterprises."
+          },
+          {
+            "title": "Cooperative Digital Leadership",
+            "text": "Digital leadership development for Indonesian cooperative managers."
+          },
+          {
+            "title": "Training of Trainers & International Benchmarking",
+            "text": "Preparing internal facilitators and offering study visits abroad."
+          },
+          {
+            "title": "Cooperative & SME Business Clinic",
+            "text": "Hands-on consulting and mentoring for members who need operational guidance."
+          },
+          {
+            "title": "AVITEK Membership Development & Member Mentoring",
+            "text": "Membership development and structured mentoring to help members grow."
+          }
+        ]
+      },
+      "directorate4": {
+        "label": "Directorate 4",
+        "name": "Institutional Partnership, Communication & Advocacy",
+        "focus": "Institutional relations, policy, publications, events",
+        "goals": [
+          "Build AVITEK KUKM's image, reputation, and network, and widen collaboration with national and international institutions to strengthen the association as a strategic partner of government and industry."
+        ],
+        "tasks": [
+          "Build institutional relations with ministries, local governments, KADIN, universities, and associations.",
+          "Draft policy recommendations on technology for cooperatives and SMEs.",
+          "Develop AVITEK KUKM's communications and branding.",
+          "Manage the website, social media, newsletter, and publications.",
+          "Organize conferences, seminars, expos, and association forums.",
+          "Safeguard the sustainability and replication of the ODA Smart Factory project's results."
+        ],
+        "programs": [
+          {
+            "title": "AVITEK Annual Summit",
+            "text": "An annual forum for consolidation, sharing innovation, and strengthening the members' network."
+          },
+          {
+            "title": "AVITEK Technology Expo",
+            "text": "A national technology expo that brings solution providers and cooperatives and SMEs together."
+          },
+          {
+            "title": "Government & Industry Partnership",
+            "text": "Strategic partnerships with ministries and national industry."
+          },
+          {
+            "title": "Policy Advocacy Forum",
+            "text": "A forum for drafting and delivering policy recommendations to stakeholders."
+          },
+          {
+            "title": "AVITEK Media & Publication",
+            "text": "Managing public communications, social media, and the association's official publications."
+          },
+          {
+            "title": "AVITEK Annual Report",
+            "text": "An annual report for transparency and accountability to all stakeholders."
+          }
+        ]
+      }
+    }
   },
   "training": {
     "kicker": "Smart factory training",

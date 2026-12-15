@@ -80,6 +80,7 @@ function PeopleGroup({
 export function BoardMembers() {
   const t = useTranslations("board");
   const tAdvisors = useTranslations("advisors");
+  const tDirectorates = useTranslations("directorates.items");
   const ministries = t.raw("groups.patrons.ministries") as Ministry[];
 
   return (
@@ -156,10 +157,10 @@ export function BoardMembers() {
                     </span>
                   </h4>
                   <p className="mt-1 text-[1.1rem] font-bold text-navy">
-                    {t(`groups.${group.id}.name`)}
+                    {tDirectorates(`${group.id}.name`)}
                   </p>
                   <p className="mb-5 mt-1 text-[.9rem] text-slate-muted">
-                    {t(`groups.${group.id}.focus`)}
+                    {tDirectorates(`${group.id}.focus`)}
                   </p>
                   <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
                     {group.seats.map((seat, index) => (

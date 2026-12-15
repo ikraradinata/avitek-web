@@ -82,6 +82,7 @@ function SeatLine({ seat, dark = false }: Readonly<{ seat: BoardSeat; dark?: boo
 
 export function OrgChart() {
   const t = useTranslations("board");
+  const tDirectorates = useTranslations("directorates.items");
   const supervisorNames = BOARD_SUPERVISORS.seats.flatMap((seat) => {
     const person = seat.person ? findPerson(seat.person) : undefined;
     return person ? [person.name] : [];
@@ -146,7 +147,7 @@ export function OrgChart() {
                   {t(`groups.${group.id}.title`)}
                 </p>
                 <p className="mt-1 text-[.95rem] font-bold text-navy">
-                  {t(`groups.${group.id}.name`)}
+                  {tDirectorates(`${group.id}.name`)}
                 </p>
                 <p className="mt-2 text-[.82rem] text-slate-muted">
                   {t("count", { count: group.seats.length })}

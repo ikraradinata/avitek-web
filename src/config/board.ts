@@ -6,9 +6,11 @@
 // pertanyaan terbuka: docs/11-ANALISIS-MATERI-RAPAT-PERDANA.md §4.
 //
 // Orangnya diambil dari src/config/founders.ts lewat slug. Nama jabatan ada di
-// messages board.roles.<role>, uraian tugas di board.duties.<role>, nama dan
-// fokus kelompok di board.groups.<id>. Jabatan Dewan Pembina (ex officio,
-// tanpa nama orang) ada di messages board.groups.patrons.ministries.
+// messages board.roles.<role>, uraian tugas di board.duties.<role>, judul dan
+// deskripsi kelompok di board.groups.<id>. Nama resmi dan fokus direktorat ada
+// di messages directorates.items.<id> (dipakai juga di halaman Program).
+// Jabatan Dewan Pembina (ex officio, tanpa nama orang) ada di messages
+// board.groups.patrons.ministries.
 //
 // Jangan di-merge ke main sebelum pertanyaan §4 no. 1–6 terjawab dan izin
 // tampil dikonfirmasi.

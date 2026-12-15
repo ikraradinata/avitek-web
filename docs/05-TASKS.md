@@ -92,7 +92,7 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 ## M12 — Konten resmi Rapat Perdana (14 Des 2026)
 Analisis materi dan pertanyaan terbuka: `docs/11-ANALISIS-MATERI-RAPAT-PERDANA.md`.
 - [x] **T-52** Halaman Pengurus sesuai bagan resmi: Dewan Pembina (ex officio), Dewan Pengawas, Penasihat, Pengurus Inti, 4 direktorat bernama (branch `feat/halaman-pengurus`; masih menunggu §4 no. 2–6 dan izin tampil)
-- [ ] **T-53** Halaman Program per direktorat, Country Desk, target, kemitraan
+- [x] **T-53** Halaman Program per direktorat (kepentingan utama, 4 direktorat, program unggulan). Country Desk, target 2027–2029, dan daftar MoU baru ditunda sampai dijawab pengurus
 - [ ] **T-54** Bagian Penerima manfaat 2024–2026
 - [ ] **T-55** Beranda dan Tentang: 3 kepentingan utama, kartu direktorat, angka pengurus, mitra proyek
 - [ ] **T-56** Halaman Pendiri: per sektor atau dialihkan
