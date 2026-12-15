@@ -12,8 +12,8 @@
     "program": "Programs",
     "partnership": "Partnership",
     "insights": "Insights",
-    "insightsStories": "Beneficiary stories",
-    "insightsStoriesSub": "Cooperatives and SMEs already running smart factories",
+    "insightsStories": "Beneficiaries",
+    "insightsStoriesSub": "ODA project beneficiaries 2024–2026",
     "insightsTrack": "ODA project timeline",
     "insightsTrackSub": "The 2023–2026 journey",
     "join": "Join AVITEK",
@@ -377,7 +377,57 @@
         "name": "KMAC",
         "role": "Project partner"
       }
-    ]
+    ],
+    "allCta": "See all beneficiaries"
+  },
+  "beneficiaries": {
+    "metaTitle": "Smart Factory ODA project beneficiaries 2024–2026 | AVITEK KUKM",
+    "metaDescription": "Cooperatives, SMEs, and a university that benefited from the Korea–Indonesia Smart Factory ODA project, 2024–2026.",
+    "kicker": "Beneficiaries",
+    "title": "Beneficiaries 2024–2026",
+    "intro": "Cooperatives, SMEs, and a university that benefited from the Korea–Indonesia Smart Factory ODA project, 2024–2026.",
+    "summaryTitle": "Beneficiaries at a glance",
+    "summary": {
+      "cooperative": "Cooperatives",
+      "sme": "SMEs",
+      "university": "University"
+    },
+    "categoryNote": "Categories follow the programme's grouping, not the legal form of each entity.",
+    "yearTitle": "{year}",
+    "yearCount": "{count, plural, one {# beneficiary} other {# beneficiaries}}",
+    "columns": {
+      "number": "No.",
+      "name": "Beneficiary",
+      "category": "Programme category",
+      "city": "Location",
+      "sector": "Sector",
+      "partner": "Implementing partner"
+    },
+    "categories": {
+      "cooperative": "Cooperative",
+      "sme": "SME",
+      "university": "University"
+    },
+    "sectors": {
+      "automotive": "Automotive",
+      "automotiveMetal": "Automotive and metal fabrication",
+      "foodBeverage": "Food and beverage",
+      "foodBeverageLivestock": "Food, beverage, and livestock",
+      "food": "Food",
+      "beverage": "Beverage",
+      "textile": "Textile",
+      "electronics": "Electronics",
+      "electronicsMetal": "Electronics and metal fabrication",
+      "metalFabrication": "Metal fabrication",
+      "logistics": "Logistics",
+      "plasticRecycling": "Plastic recycling",
+      "pharma": "Pharmaceuticals",
+      "agriculture": "Agriculture",
+      "smartFarming": "Agriculture (smart farming)",
+      "smartFarmingTractor": "Agriculture (smart farming, tractors)",
+      "cosmetics": "Cosmetics",
+      "medical": "Medical"
+    }
   },
   "partners": {
     "kicker": "Collaboration ecosystem",

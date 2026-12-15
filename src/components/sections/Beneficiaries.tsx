@@ -1,7 +1,9 @@
 import { useTranslations } from "next-intl";
 import { DotGrid } from "@/components/graphics/DotGrid";
+import { buttonVariants } from "@/components/ui/button";
 import { PartnerChip } from "@/components/ui/partner-chip";
 import { SectionHead } from "@/components/ui/section-head";
+import { Link } from "@/i18n/navigation";
 
 type Beneficiary = { loc: string; name: string; text: string };
 type Partner = { name: string; role: string };
@@ -36,6 +38,11 @@ export function Beneficiaries() {
               <p className="text-[.95rem] text-slate-muted">{text}</p>
             </article>
           ))}
+        </div>
+        <div className="relative mt-8">
+          <Link href="/penerima-manfaat" className={buttonVariants({ variant: "ghost" })}>
+            {t("allCta")}
+          </Link>
         </div>
         <div className="mt-14 border-t border-mist pt-9">
           <h3 className="mb-5 text-base font-semibold text-slate-muted">

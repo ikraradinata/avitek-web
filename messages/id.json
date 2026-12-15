@@ -12,8 +12,8 @@
     "program": "Program",
     "partnership": "Kemitraan",
     "insights": "Wawasan",
-    "insightsStories": "Kisah penerima manfaat",
-    "insightsStoriesSub": "Koperasi dan UKM yang sudah menerapkan smart factory",
+    "insightsStories": "Penerima manfaat",
+    "insightsStoriesSub": "Daftar penerima proyek ODA 2024–2026",
     "insightsTrack": "Jejak proyek ODA",
     "insightsTrackSub": "Perjalanan 2023–2026",
     "join": "Gabung AVITEK",
@@ -377,7 +377,57 @@
         "name": "KMAC",
         "role": "Mitra proyek"
       }
-    ]
+    ],
+    "allCta": "Lihat semua penerima manfaat"
+  },
+  "beneficiaries": {
+    "metaTitle": "Penerima manfaat proyek ODA Smart Factory 2024–2026 | AVITEK KUKM",
+    "metaDescription": "Daftar koperasi, UKM, dan perguruan tinggi penerima manfaat proyek ODA Smart Factory Korea–Indonesia 2024–2026.",
+    "kicker": "Penerima manfaat",
+    "title": "Penerima manfaat 2024–2026",
+    "intro": "Koperasi, UKM, dan perguruan tinggi penerima manfaat proyek ODA Smart Factory Korea–Indonesia 2024–2026.",
+    "summaryTitle": "Ringkasan penerima manfaat",
+    "summary": {
+      "cooperative": "Koperasi",
+      "sme": "UKM",
+      "university": "Perguruan tinggi"
+    },
+    "categoryNote": "Kategori mengikuti pengelompokan dalam program, bukan bentuk badan usaha.",
+    "yearTitle": "Tahun {year}",
+    "yearCount": "{count, plural, other {# penerima}}",
+    "columns": {
+      "number": "No.",
+      "name": "Nama penerima",
+      "category": "Kategori program",
+      "city": "Wilayah",
+      "sector": "Bidang",
+      "partner": "Mitra pelaksana"
+    },
+    "categories": {
+      "cooperative": "Koperasi",
+      "sme": "UKM",
+      "university": "Perguruan tinggi"
+    },
+    "sectors": {
+      "automotive": "Otomotif",
+      "automotiveMetal": "Otomotif dan pabrikasi logam",
+      "foodBeverage": "Makanan dan minuman",
+      "foodBeverageLivestock": "Makanan, minuman, dan peternakan",
+      "food": "Makanan",
+      "beverage": "Minuman",
+      "textile": "Tekstil",
+      "electronics": "Elektronik",
+      "electronicsMetal": "Elektronik dan pabrikasi logam",
+      "metalFabrication": "Pabrikasi logam",
+      "logistics": "Logistik",
+      "plasticRecycling": "Daur ulang plastik",
+      "pharma": "Farmasi",
+      "agriculture": "Pertanian",
+      "smartFarming": "Pertanian (smart farming)",
+      "smartFarmingTractor": "Pertanian (smart farming, traktor)",
+      "cosmetics": "Kosmetik",
+      "medical": "Medis"
+    }
   },
   "partners": {
     "kicker": "Ekosistem kolaborasi",

@@ -93,7 +93,7 @@ Detail di `docs/05-TASKS-v0.5.md`. Nomor di sini menggantikan T-25 s/d T-36 di d
 Analisis materi dan pertanyaan terbuka: `docs/11-ANALISIS-MATERI-RAPAT-PERDANA.md`.
 - [x] **T-52** Halaman Pengurus sesuai bagan resmi: Dewan Pembina (ex officio), Dewan Pengawas, Penasihat, Pengurus Inti, 4 direktorat bernama (branch `feat/halaman-pengurus`; masih menunggu §4 no. 2–6 dan izin tampil)
 - [x] **T-53** Halaman Program per direktorat (kepentingan utama, 4 direktorat, program unggulan). Country Desk, target 2027–2029, dan daftar MoU baru ditunda sampai dijawab pengurus
-- [ ] **T-54** Bagian Penerima manfaat 2024–2026
+- [x] **T-54** Halaman Penerima manfaat 2024–2026 (`/penerima-manfaat`, EN `/beneficiaries`): 31 penerima per tahun, data di `src/config/beneficiaries.ts`. Kategori dan ejaan mengikuti materi; §4 no. 7–9 tetap perlu dijawab pengurus
 - [ ] **T-55** Beranda dan Tentang: 3 kepentingan utama, kartu direktorat, angka pengurus, mitra proyek
 - [ ] **T-56** Halaman Pendiri: per sektor atau dialihkan
 - [ ] **T-57** Foto acara 3 Nov (pendiri, penasihat, MoU)
